@@ -1,0 +1,13 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Bakery",
+  "name": "Panisfaire",
+  "description": "Boulangerie artisanale biologique et locale : pains au levain naturel, farines bio de Loire-Atlantique et de Vendée.",
+  "telephone": "+33 2 40 77 65 32",
+  "email": "contact@panisfaire.fr",
+  "address": { "@type": "PostalAddress", "streetAddress": "29, avenue du Général de Gaulle", "postalCode": "44119", "addressLocality": "Grandchamp-des-Fontaines", "addressCountry": "FR" },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Friday"], "opens": "16:30", "closes": "19:00" }
+  ],
+  "sameAs": ["https://www.facebook.com/Panisfaire-ma-boulangerie-grandeur-nature-110432666974107"]
+}

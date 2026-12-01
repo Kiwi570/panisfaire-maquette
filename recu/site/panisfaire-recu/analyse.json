@@ -1,0 +1,6166 @@
+{
+  "dossier": "/Users/paul/Downloads/panisfaire-recu",
+  "date": "2026-12-01T15:43:50.259Z",
+  "detection": "Vision (macOS) + mesures sharp",
+  "planches": [
+    "planche.jpg",
+    "planche-2.jpg",
+    "planche-3.jpg",
+    "planche-4.jpg"
+  ],
+  "legende_planche": "cadre jaune : sujet ; croix rouge : cadrage ; fond rose : à vérifier",
+  "doublons": [
+    {
+      "garder": "univers-produis-boulangers-biologiques.png",
+      "ecarter": "grandchamp-fontaines.png",
+      "type": "doublon",
+      "distance": 4,
+      "ressemblance": 0.99
+    },
+    {
+      "garder": "marche-bouchaud-rue-bouchaud.png",
+      "ecarter": "marche-saint-joseph-porterie.png",
+      "type": "quasi-doublon",
+      "distance": 14,
+      "ressemblance": 0.85
+    }
+  ],
+  "images": [
+    {
+      "fichier": "logo-clair.png",
+      "nom": "logo-clair",
+      "drapeau": "logo",
+      "largeur": 378,
+      "hauteur": 442,
+      "ratio": "0.86",
+      "ratio_valeur": 0.855,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 33176,
+      "transparence": true,
+      "sujet": {
+        "x": 20.9,
+        "y": 6.3,
+        "l": 57.8,
+        "h": 71.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        60
+      ],
+      "cadrage_css": "51% 60%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.86,
+          "ton": "clair",
+          "recouvre_sujet": 0.21
+        },
+        {
+          "cote": "gauche",
+          "score": 0.83,
+          "ton": "clair",
+          "recouvre_sujet": 0.34
+        },
+        {
+          "cote": "droite",
+          "score": 0.79,
+          "ton": "clair",
+          "recouvre_sujet": 0.33
+        },
+        {
+          "cote": "haut",
+          "score": 0.72,
+          "ton": "clair",
+          "recouvre_sujet": 0.47
+        }
+      ],
+      "qualite": {
+        "nettete": 16.2,
+        "bruit": 0.1,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "logo",
+        "a_verifier": false,
+        "texte": "Panisfaire · Boulangerie artisanale · biologique et focale",
+        "blocs": 3,
+        "surface": 32.8,
+        "details": [
+          {
+            "texte": "Panisfaire",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Boulangerie artisanale",
+            "niveau": "marque"
+          },
+          {
+            "texte": "biologique et focale",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "161b1b060c0c0800",
+      "drapeaux": [
+        "logo",
+        "texte du logo",
+        "calme bas/gauche/droite/haut"
+      ]
+    },
+    {
+      "fichier": "logo-clair-2.png",
+      "nom": "logo-clair-2",
+      "drapeau": "logo",
+      "largeur": 735,
+      "hauteur": 676,
+      "ratio": "1.09",
+      "ratio_valeur": 1.087,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 169913,
+      "transparence": true,
+      "sujet": {
+        "x": 19.3,
+        "y": 3.3,
+        "l": 52.9,
+        "h": 77.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        40
+      ],
+      "cadrage_css": "46% 40%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.25,
+          "ton": "clair",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "bas",
+          "score": 0.17,
+          "ton": "clair",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "gauche",
+          "score": 0.13,
+          "ton": "clair",
+          "recouvre_sujet": 0.4
+        },
+        {
+          "cote": "haut",
+          "score": 0.12,
+          "ton": "clair",
+          "recouvre_sujet": 0.48
+        }
+      ],
+      "qualite": {
+        "nettete": 57.1,
+        "bruit": 0.27,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "logo",
+        "a_verifier": false,
+        "texte": "Grenier' · LOIRE-ATLANTIQUE · VENDÉE · Le pain Blo d'ici,",
+        "blocs": 4,
+        "surface": 24.3,
+        "details": [
+          {
+            "texte": "Grenier'",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LOIRE-ATLANTIQUE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "VENDÉE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Le pain Blo d'ici,",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "336b2b2a262a8dbd",
+      "drapeaux": [
+        "logo",
+        "texte du logo"
+      ]
+    },
+    {
+      "fichier": "logo.jpg",
+      "nom": "logo",
+      "drapeau": "logo",
+      "largeur": 640,
+      "hauteur": 628,
+      "ratio": "1:1",
+      "ratio_valeur": 1.019,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 85425,
+      "transparence": false,
+      "sujet": {
+        "x": 5.5,
+        "y": 36.7,
+        "l": 55.9,
+        "h": 26.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        44,
+        49
+      ],
+      "cadrage_css": "44% 49%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 1,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 1,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.64,
+          "ton": "clair",
+          "recouvre_sujet": 0.01
+        },
+        {
+          "cote": "gauche",
+          "score": 0.43,
+          "ton": "clair",
+          "recouvre_sujet": 0.23
+        }
+      ],
+      "qualite": {
+        "nettete": 25.9,
+        "bruit": 0.09,
+        "compression": 0.95,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "logo",
+        "a_verifier": false,
+        "texte": "inbp · Boulangerie · Pâtisserie · Chocolaterie · Traiteur",
+        "blocs": 5,
+        "surface": 13.6,
+        "details": [
+          {
+            "texte": "inbp",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Boulangerie",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Pâtisserie",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Chocolaterie",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Traiteur",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "04024e2f2f160004",
+      "drapeaux": [
+        "logo",
+        "texte du logo",
+        "calme haut/bas"
+      ]
+    },
+    {
+      "fichier": "logo-2.jpg",
+      "nom": "logo-2",
+      "drapeau": "logo",
+      "largeur": 407,
+      "hauteur": 402,
+      "ratio": "1:1",
+      "ratio_valeur": 1.012,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 20556,
+      "transparence": false,
+      "sujet": {
+        "x": 10.5,
+        "y": 11.5,
+        "l": 62,
+        "h": 41.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        38,
+        38
+      ],
+      "cadrage_css": "38% 38%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.44,
+          "ton": "clair",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "haut",
+          "score": 0.37,
+          "ton": "clair",
+          "recouvre_sujet": 0.42
+        },
+        {
+          "cote": "bas",
+          "score": 0.31,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.09,
+          "ton": "clair",
+          "recouvre_sujet": 0.31
+        }
+      ],
+      "qualite": {
+        "nettete": 43.6,
+        "bruit": 0.36,
+        "compression": 1.21,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "logo",
+        "a_verifier": false,
+        "texte": "école · internationale · boulangerie",
+        "blocs": 3,
+        "surface": 18.8,
+        "details": [
+          {
+            "texte": "école",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "internationale",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "boulangerie",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "2e361c3929670700",
+      "drapeaux": [
+        "logo",
+        "texte du logo"
+      ]
+    },
+    {
+      "fichier": "logo-3.png",
+      "nom": "logo-3",
+      "drapeau": "logo",
+      "largeur": 283,
+      "hauteur": 76,
+      "ratio": "3.72",
+      "ratio_valeur": 3.724,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 11632,
+      "transparence": false,
+      "sujet": {
+        "x": 5.8,
+        "y": 36.6,
+        "l": 30.7,
+        "h": 31.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        29,
+        48
+      ],
+      "cadrage_css": "29% 48%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.27,
+          "ton": "clair",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "droite",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.19,
+          "ton": "clair",
+          "recouvre_sujet": 0.24
+        }
+      ],
+      "qualite": {
+        "nettete": 115.3,
+        "bruit": 0.61,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "logo",
+        "a_verifier": false,
+        "texte": "FRANCEACTIVE · Les entrepreneurs engagés · PAYS DE LA LOIRE",
+        "blocs": 3,
+        "surface": 63.6,
+        "details": [
+          {
+            "texte": "FRANCEACTIVE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Les entrepreneurs engagés",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "PAYS DE LA LOIRE",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "c224460804040404",
+      "drapeaux": [
+        "logo",
+        "texte du logo"
+      ]
+    },
+    {
+      "fichier": "logo-sombre.png",
+      "nom": "logo-sombre",
+      "drapeau": "logo",
+      "largeur": 2000,
+      "hauteur": 1292,
+      "ratio": "1.55",
+      "ratio_valeur": 1.548,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 174221,
+      "transparence": true,
+      "sujet": {
+        "x": 36.4,
+        "y": 27.2,
+        "l": 60.6,
+        "h": 52.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        53,
+        58
+      ],
+      "cadrage_css": "53% 58%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.38,
+          "ton": "clair",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "haut",
+          "score": 0.3,
+          "ton": "clair",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "bas",
+          "score": 0.11,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "droite",
+          "score": 0.03,
+          "ton": "clair",
+          "recouvre_sujet": 0.49
+        }
+      ],
+      "qualite": {
+        "nettete": 42.6,
+        "bruit": 0.07,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "logo",
+        "a_verifier": false,
+        "texte": "rel. · entrepreneurs · biO-PAYS DE LA LOIRE",
+        "blocs": 3,
+        "surface": 20.9,
+        "details": [
+          {
+            "texte": "rel.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "entrepreneurs",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "biO-PAYS DE LA LOIRE",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "214d454f0372290d",
+      "drapeaux": [
+        "logo",
+        "texte du logo"
+      ]
+    },
+    {
+      "fichier": "logo-4.png",
+      "nom": "logo-4",
+      "drapeau": "logo",
+      "largeur": 180,
+      "hauteur": 180,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "png",
+      "poids": 47215,
+      "transparence": true,
+      "sujet": {
+        "x": 0.5,
+        "y": 11.6,
+        "l": 98.9,
+        "h": 73,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        45
+      ],
+      "cadrage_css": "48% 45%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.03,
+          "ton": "clair",
+          "recouvre_sujet": 0.72
+        },
+        {
+          "cote": "droite",
+          "score": 0.03,
+          "ton": "clair",
+          "recouvre_sujet": 0.72
+        },
+        {
+          "cote": "bas",
+          "score": 0.03,
+          "ton": "clair",
+          "recouvre_sujet": 0.55
+        },
+        {
+          "cote": "haut",
+          "score": 0.02,
+          "ton": "clair",
+          "recouvre_sujet": 0.66
+        }
+      ],
+      "qualite": {
+        "nettete": 78.1,
+        "bruit": 1.18,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "logo",
+        "a_verifier": false,
+        "texte": "HAND IN HAND · %. Fair: Rapunte",
+        "blocs": 2,
+        "surface": 31.5,
+        "details": [
+          {
+            "texte": "HAND IN HAND",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "%. Fair: Rapunte",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "8e0f4dc3d1590f8e",
+      "drapeaux": [
+        "logo",
+        "texte du logo"
+      ]
+    },
+    {
+      "fichier": "pain-levain.png",
+      "nom": "pain-levain",
+      "drapeau": "plat",
+      "largeur": 2000,
+      "hauteur": 2000,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "png",
+      "poids": 7961893,
+      "transparence": true,
+      "sujet": {
+        "x": 0.4,
+        "y": 6.8,
+        "l": 97.3,
+        "h": 86.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        42
+      ],
+      "cadrage_css": "49% 42%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.1,
+          "ton": "moyen",
+          "recouvre_sujet": 0.79
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.86
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.82
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.78
+        }
+      ],
+      "qualite": {
+        "nettete": 86.7,
+        "bruit": 2.71,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "0e3d393953672f1e",
+      "drapeaux": [
+        "plat"
+      ]
+    },
+    {
+      "fichier": "tranchage-figues-qualite-optimum.jpg",
+      "nom": "tranchage-figues-qualite-optimum",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1360,
+      "ratio": "3:2",
+      "ratio_valeur": 1.471,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 477862,
+      "transparence": false,
+      "sujet": {
+        "x": 20.2,
+        "y": 46.9,
+        "l": 62.3,
+        "h": 52.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        67
+      ],
+      "cadrage_css": "51% 67%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.35,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "haut",
+          "score": 0.24,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.16,
+          "ton": "clair",
+          "recouvre_sujet": 0.3
+        },
+        {
+          "cote": "bas",
+          "score": 0.07,
+          "ton": "clair",
+          "recouvre_sujet": 0.61
+        }
+      ],
+      "qualite": {
+        "nettete": 26.4,
+        "bruit": 0.89,
+        "compression": 1.22,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "595b1c0c0e138f9c",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "biscuits.jpg",
+      "nom": "biscuits",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1264,
+      "ratio": "16:10",
+      "ratio_valeur": 1.582,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 468329,
+      "transparence": false,
+      "sujet": {
+        "x": 25,
+        "y": 14.7,
+        "l": 42.6,
+        "h": 48.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        39
+      ],
+      "cadrage_css": "46% 39%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.39,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.26,
+          "ton": "sombre",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "haut",
+          "score": 0.24,
+          "ton": "clair",
+          "recouvre_sujet": 0.25
+        },
+        {
+          "cote": "droite",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 0.09
+        }
+      ],
+      "qualite": {
+        "nettete": 32.7,
+        "bruit": 1,
+        "compression": 1.15,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "9d3e3b75d5ccb46e",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "logo-ab-francais-europeen.jpg",
+      "nom": "logo-ab-francais-europeen",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1207,
+      "ratio": "1.66",
+      "ratio_valeur": 1.657,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 161955,
+      "transparence": false,
+      "sujet": {
+        "x": 0.2,
+        "y": 26,
+        "l": 84.8,
+        "h": 64.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        34,
+        57
+      ],
+      "cadrage_css": "34% 57%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.26,
+          "ton": "moyen",
+          "recouvre_sujet": 0.22
+        },
+        {
+          "cote": "droite",
+          "score": 0.25,
+          "ton": "moyen",
+          "recouvre_sujet": 0.4
+        },
+        {
+          "cote": "bas",
+          "score": 0.01,
+          "ton": "clair",
+          "recouvre_sujet": 0.62
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.64
+        }
+      ],
+      "qualite": {
+        "nettete": 28.5,
+        "bruit": 0.19,
+        "compression": 1.44,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "AGRICULTURE · BIOLOGIQUE · CERTIFIE PAR CERTIPAQ BIO — FR-BIO-09 · AGRICULTURE UE",
+        "blocs": 4,
+        "surface": 14.3,
+        "details": [
+          {
+            "texte": "AGRICULTURE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "BIOLOGIQUE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "CERTIFIE PAR CERTIPAQ BIO — FR-BIO-09",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "AGRICULTURE UE",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "45c99391c1495bb1",
+      "drapeaux": [
+        "autre",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "fournil-panisfaire.jpg",
+      "nom": "fournil-panisfaire",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 2000,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 96380,
+      "transparence": false,
+      "sujet": {
+        "x": 14.3,
+        "y": 30.9,
+        "l": 81.3,
+        "h": 39.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        48
+      ],
+      "cadrage_css": "52% 48%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.91,
+          "ton": "clair",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "bas",
+          "score": 0.81,
+          "ton": "clair",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "droite",
+          "score": 0.4,
+          "ton": "clair",
+          "recouvre_sujet": 0.35
+        },
+        {
+          "cote": "gauche",
+          "score": 0.37,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        }
+      ],
+      "qualite": {
+        "nettete": 37.1,
+        "bruit": 0.13,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "INTERBIO · PAYS DE LA LOIRE",
+        "blocs": 2,
+        "surface": 17.4,
+        "details": [
+          {
+            "texte": "INTERBIO",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "PAYS DE LA LOIRE",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "02201b4f59250502",
+      "drapeaux": [
+        "autre",
+        "texte décoratif",
+        "calme haut/bas"
+      ]
+    },
+    {
+      "fichier": "roland-lamoureux-christophe-nevoux.jpg",
+      "nom": "roland-lamoureux-christophe-nevoux",
+      "drapeau": "portrait",
+      "largeur": 1922,
+      "hauteur": 2000,
+      "ratio": "0.96",
+      "ratio_valeur": 0.961,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 730086,
+      "transparence": false,
+      "sujet": {
+        "x": 0.7,
+        "y": 7,
+        "l": 97.4,
+        "h": 91.7,
+        "source": "corps"
+      },
+      "visages": 2,
+      "cadrage": [
+        53,
+        35
+      ],
+      "cadrage_css": "53% 35%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.02,
+          "ton": "moyen",
+          "recouvre_sujet": 0.9
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.87
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.78
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.94
+        }
+      ],
+      "qualite": {
+        "nettete": 36.9,
+        "bruit": 0.82,
+        "compression": 0.98,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "882fcfc7c6c62633",
+      "drapeaux": [
+        "portrait",
+        "2 visages"
+      ]
+    },
+    {
+      "fichier": "artisans-boulangers-biologiques.jpg",
+      "nom": "artisans-boulangers-biologiques",
+      "drapeau": "autre",
+      "largeur": 1920,
+      "hauteur": 1080,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 229438,
+      "transparence": false,
+      "sujet": {
+        "x": 47.1,
+        "y": 50,
+        "l": 14.7,
+        "h": 20.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        60
+      ],
+      "cadrage_css": "54% 60%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.34,
+          "ton": "moyen",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "droite",
+          "score": 0.33,
+          "ton": "sombre",
+          "recouvre_sujet": 0.01
+        },
+        {
+          "cote": "gauche",
+          "score": 0.31,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.31,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 20.3,
+        "bruit": 0.5,
+        "compression": 1.58,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "f0c50561717071e8",
+      "drapeaux": [
+        "autre",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "fournil-panisfaire-2.jpg",
+      "nom": "fournil-panisfaire-2",
+      "drapeau": "autre",
+      "largeur": 1920,
+      "hauteur": 1080,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 265477,
+      "transparence": false,
+      "sujet": {
+        "x": 38.2,
+        "y": 25,
+        "l": 48.5,
+        "h": 45.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        61,
+        49
+      ],
+      "cadrage_css": "61% 49%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.78,
+          "ton": "moyen",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "gauche",
+          "score": 0.54,
+          "ton": "moyen",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "droite",
+          "score": 0.3,
+          "ton": "moyen",
+          "recouvre_sujet": 0.3
+        },
+        {
+          "cote": "bas",
+          "score": 0.28,
+          "ton": "moyen",
+          "recouvre_sujet": 0.08
+        }
+      ],
+      "qualite": {
+        "nettete": 42.5,
+        "bruit": 0.62,
+        "compression": 1.31,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "e8d4f0dacee6e6e0",
+      "drapeaux": [
+        "autre",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "fournil-panisfaire-3.png",
+      "nom": "fournil-panisfaire-3",
+      "drapeau": "autre",
+      "largeur": 1422,
+      "hauteur": 1422,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "png",
+      "poids": 43948,
+      "transparence": false,
+      "sujet": {
+        "x": 9.7,
+        "y": 37.7,
+        "l": 72.9,
+        "h": 27,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        52
+      ],
+      "cadrage_css": "49% 52%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 1,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 1,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.58,
+          "ton": "sombre",
+          "recouvre_sujet": 0.2
+        },
+        {
+          "cote": "droite",
+          "score": 0.57,
+          "ton": "sombre",
+          "recouvre_sujet": 0.15
+        }
+      ],
+      "qualite": {
+        "nettete": 34.9,
+        "bruit": 0.03,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Camani · Films · L'humain, donc l'émotion",
+        "blocs": 3,
+        "surface": 9.4,
+        "details": [
+          {
+            "texte": "Camani",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Films",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "L'humain, donc l'émotion",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "008054d0d8669000",
+      "drapeaux": [
+        "autre",
+        "texte décoratif",
+        "calme haut/bas"
+      ]
+    },
+    {
+      "fichier": "bienvenue.jpg",
+      "nom": "bienvenue",
+      "drapeau": "autre",
+      "largeur": 1300,
+      "hauteur": 1500,
+      "ratio": "0.87",
+      "ratio_valeur": 0.867,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 353148,
+      "transparence": false,
+      "sujet": {
+        "x": 21,
+        "y": 8.6,
+        "l": 51.5,
+        "h": 65.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        58
+      ],
+      "cadrage_css": "51% 58%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.21,
+          "ton": "clair",
+          "recouvre_sujet": 0.21
+        },
+        {
+          "cote": "bas",
+          "score": 0.15,
+          "ton": "clair",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "gauche",
+          "score": 0.14,
+          "ton": "clair",
+          "recouvre_sujet": 0.31
+        },
+        {
+          "cote": "haut",
+          "score": 0.1,
+          "ton": "clair",
+          "recouvre_sujet": 0.39
+        }
+      ],
+      "qualite": {
+        "nettete": 55.1,
+        "bruit": 0.08,
+        "compression": 1.13,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "Panisfaire · Boulangerie artisanale · biologique et focale",
+        "blocs": 3,
+        "surface": 27.5,
+        "details": [
+          {
+            "texte": "Panisfaire",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Boulangerie artisanale",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "biologique et focale",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "0e1337060e4c5733",
+      "drapeaux": [
+        "autre",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "fournil-panisfaire-4.png",
+      "nom": "fournil-panisfaire-4",
+      "drapeau": "autre",
+      "largeur": 1195,
+      "hauteur": 1135,
+      "ratio": "1.05",
+      "ratio_valeur": 1.053,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 28424,
+      "transparence": false,
+      "sujet": {
+        "x": 9.9,
+        "y": 12.8,
+        "l": 74.7,
+        "h": 74.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        53
+      ],
+      "cadrage_css": "48% 53%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.23,
+          "ton": "clair",
+          "recouvre_sujet": 0.47
+        },
+        {
+          "cote": "droite",
+          "score": 0.04,
+          "ton": "clair",
+          "recouvre_sujet": 0.46
+        },
+        {
+          "cote": "bas",
+          "score": 0.04,
+          "ton": "clair",
+          "recouvre_sujet": 0.47
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.56
+        }
+      ],
+      "qualite": {
+        "nettete": 72.4,
+        "bruit": 0.08,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "1195 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Rnlte ee Bin · - PAYS DE LA LOIRE · VOIR • COMPRENDRE•AGIR",
+        "blocs": 3,
+        "surface": 27.8,
+        "details": [
+          {
+            "texte": "Rnlte ee Bin",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "- PAYS DE LA LOIRE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "VOIR • COMPRENDRE•AGIR",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "2c8d8f0f5555554d",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "circuitcourt-territoire-sans-fond.png",
+      "nom": "circuitcourt-territoire-sans-fond",
+      "drapeau": "autre",
+      "largeur": 1280,
+      "hauteur": 800,
+      "ratio": "16:10",
+      "ratio_valeur": 1.6,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 175972,
+      "transparence": true,
+      "sujet": {
+        "x": 39.7,
+        "y": 27.9,
+        "l": 20.6,
+        "h": 29.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        42
+      ],
+      "cadrage_css": "50% 42%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.44,
+          "ton": "clair",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "droite",
+          "score": 0.21,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 14.8,
+        "bruit": 0.06,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "1a1a3a26361e3949",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "bienvenue-2.jpg",
+      "nom": "bienvenue-2",
+      "drapeau": "autre",
+      "largeur": 1280,
+      "hauteur": 720,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 91558,
+      "transparence": false,
+      "sujet": {
+        "x": 27.9,
+        "y": 19.1,
+        "l": 22.1,
+        "h": 38.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        39,
+        38
+      ],
+      "cadrage_css": "39% 38%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.86,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.57,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.54,
+          "ton": "moyen",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "haut",
+          "score": 0.44,
+          "ton": "clair",
+          "recouvre_sujet": 0.1
+        }
+      ],
+      "qualite": {
+        "nettete": 9.3,
+        "bruit": 0.46,
+        "compression": 1.99,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "38c0c6d690b0b0b8",
+      "drapeaux": [
+        "autre",
+        "compression visible",
+        "calme bas"
+      ]
+    },
+    {
+      "fichier": "bienvenue-3.png",
+      "nom": "bienvenue-3",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 260,
+      "ratio": "7.69",
+      "ratio_valeur": 7.692,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 118752,
+      "transparence": true,
+      "sujet": {
+        "x": 8.8,
+        "y": 17.6,
+        "l": 64.7,
+        "h": 51.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        42,
+        43
+      ],
+      "cadrage_css": "42% 43%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.31,
+          "ton": "clair",
+          "recouvre_sujet": 0.17
+        },
+        {
+          "cote": "bas",
+          "score": 0.29,
+          "ton": "clair",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "haut",
+          "score": 0.21,
+          "ton": "clair",
+          "recouvre_sujet": 0.32
+        },
+        {
+          "cote": "gauche",
+          "score": 0.17,
+          "ton": "clair",
+          "recouvre_sujet": 0.4
+        }
+      ],
+      "qualite": {
+        "nettete": 27.5,
+        "bruit": 0.27,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Mieux que le Label Tradition, · nous nous imposons une garantie nutrition!",
+        "blocs": 2,
+        "surface": 100.5,
+        "details": [
+          {
+            "texte": "Mieux que le Label Tradition,",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "nous nous imposons une garantie nutrition!",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "8c8dccb191952523",
+      "drapeaux": [
+        "autre",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "shdbottom-03f16293.png",
+      "nom": "shdbottom-03f16293",
+      "drapeau": "autre",
+      "largeur": 1598,
+      "hauteur": 194,
+      "ratio": "8.24",
+      "ratio_valeur": 8.237,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 20905,
+      "transparence": true,
+      "sujet": {
+        "x": 39.7,
+        "y": 27.9,
+        "l": 20.6,
+        "h": 29.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        42
+      ],
+      "cadrage_css": "50% 42%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.86,
+          "ton": "clair",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "gauche",
+          "score": 0.56,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.56,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.37,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 1.6,
+        "bruit": 0.12,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "floue"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "0001014141414541",
+      "drapeaux": [
+        "autre",
+        "floue",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "brioche-levain.png",
+      "nom": "brioche-levain",
+      "drapeau": "autre",
+      "largeur": 500,
+      "hauteur": 250,
+      "ratio": "2:1",
+      "ratio_valeur": 2,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 201313,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 92.5,
+        "h": 78.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        43
+      ],
+      "cadrage_css": "54% 43%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.34,
+          "ton": "moyen",
+          "recouvre_sujet": 0.36
+        },
+        {
+          "cote": "droite",
+          "score": 0.24,
+          "ton": "moyen",
+          "recouvre_sujet": 0.64
+        },
+        {
+          "cote": "gauche",
+          "score": 0.06,
+          "ton": "moyen",
+          "recouvre_sujet": 0.79
+        },
+        {
+          "cote": "haut",
+          "score": 0.06,
+          "ton": "moyen",
+          "recouvre_sujet": 0.93
+        }
+      ],
+      "qualite": {
+        "nettete": 17.1,
+        "bruit": 1.31,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "500 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "b1e1e3828864e430",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "partenaires-panisfaire.jpg",
+      "nom": "partenaires-panisfaire",
+      "drapeau": "autre",
+      "largeur": 1500,
+      "hauteur": 2000,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 432048,
+      "transparence": false,
+      "sujet": {
+        "x": 21.7,
+        "y": 2,
+        "l": 29,
+        "h": 98,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        39,
+        46
+      ],
+      "cadrage_css": "39% 46%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.59,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.28,
+          "ton": "moyen",
+          "recouvre_sujet": 0.29
+        },
+        {
+          "cote": "haut",
+          "score": 0.23,
+          "ton": "moyen",
+          "recouvre_sujet": 0.27
+        },
+        {
+          "cote": "gauche",
+          "score": 0.14,
+          "ton": "moyen",
+          "recouvre_sujet": 0.45
+        }
+      ],
+      "qualite": {
+        "nettete": 21.7,
+        "bruit": 0.59,
+        "compression": 1.02,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "a1694bd393d39434",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "partenaires-panisfaire-2.png",
+      "nom": "partenaires-panisfaire-2",
+      "drapeau": "autre",
+      "largeur": 1200,
+      "hauteur": 1600,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 3197360,
+      "transparence": false,
+      "sujet": {
+        "x": 39.4,
+        "y": 29,
+        "l": 19.1,
+        "h": 18.9,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        49,
+        37
+      ],
+      "cadrage_css": "49% 37%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.74,
+          "ton": "sombre",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "gauche",
+          "score": 0.29,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.27,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.25,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 82.9,
+        "bruit": 1.87,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "1200 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "GIRAUDINEAU · MATIRE MEUN ER · Petits · Moulins de · France",
+        "blocs": 5,
+        "surface": 1.2,
+        "details": [
+          {
+            "texte": "GIRAUDINEAU",
+            "niveau": "marque"
+          },
+          {
+            "texte": "MATIRE MEUN ER",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Petits",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Moulins de",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "France",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "09322a4956dae155",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "petite",
+        "filigrane ou marque",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "partenaires-panisfaire-3.jpg",
+      "nom": "partenaires-panisfaire-3",
+      "drapeau": "autre",
+      "largeur": 1333,
+      "hauteur": 1401,
+      "ratio": "0.95",
+      "ratio_valeur": 0.951,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 1360370,
+      "transparence": false,
+      "sujet": {
+        "x": 0.1,
+        "y": 4.3,
+        "l": 67.9,
+        "h": 67.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        43,
+        34
+      ],
+      "cadrage_css": "43% 34%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.43,
+          "ton": "moyen",
+          "recouvre_sujet": 0.6
+        },
+        {
+          "cote": "droite",
+          "score": 0.32,
+          "ton": "clair",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "bas",
+          "score": 0.26,
+          "ton": "moyen",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "gauche",
+          "score": 0.03,
+          "ton": "moyen",
+          "recouvre_sujet": 0.67
+        }
+      ],
+      "qualite": {
+        "nettete": 41.8,
+        "bruit": 1.25,
+        "compression": 0.96,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "Grenien · BIO · leil · LOIRE-ATLANTIQUE · VENDÉE · Lẽ pain bio dici,",
+        "blocs": 6,
+        "surface": 5,
+        "details": [
+          {
+            "texte": "Grenien",
+            "niveau": "marque"
+          },
+          {
+            "texte": "BIO",
+            "niveau": "marque"
+          },
+          {
+            "texte": "leil",
+            "niveau": "marque"
+          },
+          {
+            "texte": "LOIRE-ATLANTIQUE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "VENDÉE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Lẽ pain bio dici,",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "4346c5f088c642ea",
+      "drapeaux": [
+        "autre",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "partenaires-panisfaire-4.jpg",
+      "nom": "partenaires-panisfaire-4",
+      "drapeau": "autre",
+      "largeur": 1333,
+      "hauteur": 1401,
+      "ratio": "0.95",
+      "ratio_valeur": 0.951,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 273089,
+      "transparence": false,
+      "sujet": {
+        "x": 23.1,
+        "y": 2.5,
+        "l": 51,
+        "h": 97.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        47,
+        40
+      ],
+      "cadrage_css": "47% 40%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.25,
+          "ton": "moyen",
+          "recouvre_sujet": 0.34
+        },
+        {
+          "cote": "haut",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0.47
+        },
+        {
+          "cote": "gauche",
+          "score": 0.17,
+          "ton": "moyen",
+          "recouvre_sujet": 0.41
+        },
+        {
+          "cote": "bas",
+          "score": 0.07,
+          "ton": "moyen",
+          "recouvre_sujet": 0.51
+        }
+      ],
+      "qualite": {
+        "nettete": 33.2,
+        "bruit": 0.53,
+        "compression": 0.99,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "CFitydel · PRODUCTEURS DE SEL DE GUERANDE",
+        "blocs": 2,
+        "surface": 3.1,
+        "details": [
+          {
+            "texte": "CFitydel",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "PRODUCTEURS DE SEL DE GUERANDE",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "f3fb63b04cc62e88",
+      "drapeaux": [
+        "autre",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "partenaires-panisfaire-5.jpg",
+      "nom": "partenaires-panisfaire-5",
+      "drapeau": "autre",
+      "largeur": 1000,
+      "hauteur": 1303,
+      "ratio": "3:4",
+      "ratio_valeur": 0.767,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 1456974,
+      "transparence": false,
+      "sujet": {
+        "x": 17.1,
+        "y": 46.1,
+        "l": 48.3,
+        "h": 29.2,
+        "source": "visage"
+      },
+      "visages": 2,
+      "cadrage": [
+        41,
+        59
+      ],
+      "cadrage_css": "41% 59%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.21,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "bas",
+          "score": 0.15,
+          "ton": "clair",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "gauche",
+          "score": 0.14,
+          "ton": "clair",
+          "recouvre_sujet": 0.17
+        }
+      ],
+      "qualite": {
+        "nettete": 47.9,
+        "bruit": 1.13,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "1000 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "MIELS · BIOLOGIQUES · LOCAUX · AGRICULTURE · Ferme des Rosiers · BIOLOGIQUE · Vigneux de Bretagne · Amalid et Vincent",
+        "blocs": 8,
+        "surface": 15.7,
+        "details": [
+          {
+            "texte": "MIELS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "BIOLOGIQUES",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LOCAUX",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "AGRICULTURE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Ferme des Rosiers",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "BIOLOGIQUE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Vigneux de Bretagne",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Amalid et Vincent",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "6151920956664908",
+      "drapeaux": [
+        "autre",
+        "2 visages",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "partenaires-panisfaire-6.jpg",
+      "nom": "partenaires-panisfaire-6",
+      "drapeau": "autre",
+      "largeur": 1000,
+      "hauteur": 1000,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 1171458,
+      "transparence": false,
+      "sujet": {
+        "x": 7.8,
+        "y": 36.2,
+        "l": 20,
+        "h": 26.4,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        18,
+        48
+      ],
+      "cadrage_css": "18% 48%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.21,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.15,
+          "ton": "moyen",
+          "recouvre_sujet": 0.13
+        }
+      ],
+      "qualite": {
+        "nettete": 95.8,
+        "bruit": 1.19,
+        "compression": 0.98,
+        "faible": true,
+        "raisons": [
+          "1000 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "BRASSERIE ARTISANALE BIOLOGIQUE · aiearte Artisanalo · L'OLIFANT · L'OLIFANT · PROCRASTINE · LA CUIVRÉE · L'APNÉS · L'HANNIBAL · L'OLIFANT · L'OLIFANT · L'OLIFA",
+        "blocs": 19,
+        "surface": 13.2,
+        "details": [
+          {
+            "texte": "BRASSERIE ARTISANALE BIOLOGIQUE",
+            "niveau": "marque"
+          },
+          {
+            "texte": "aiearte Artisanalo",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "L'OLIFANT",
+            "niveau": "marque"
+          },
+          {
+            "texte": "L'OLIFANT",
+            "niveau": "marque"
+          },
+          {
+            "texte": "PROCRASTINE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LA CUIVRÉE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "L'APNÉS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "L'HANNIBAL",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "L'OLIFANT",
+            "niveau": "marque"
+          },
+          {
+            "texte": "L'OLIFANT",
+            "niveau": "marque"
+          },
+          {
+            "texte": "L'OLIFANT",
+            "niveau": "marque"
+          },
+          {
+            "texte": "L'OLIFAI",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "8e3561141c1c7800",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "petite",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "recolte-ble.jpg",
+      "nom": "recolte-ble",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 1003773,
+      "transparence": false,
+      "sujet": {
+        "x": 35.3,
+        "y": 22.1,
+        "l": 29.4,
+        "h": 42.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        43
+      ],
+      "cadrage_css": "50% 43%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.29,
+          "ton": "moyen",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "bas",
+          "score": 0.28,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.26,
+          "ton": "moyen",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "haut",
+          "score": 0.26,
+          "ton": "moyen",
+          "recouvre_sujet": 0.11
+        }
+      ],
+      "qualite": {
+        "nettete": 119.2,
+        "bruit": 2.5,
+        "compression": 1.05,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "449e9f0f8b224253",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "univers-produis-boulangers-biologiques.png",
+      "nom": "univers-produis-boulangers-biologiques",
+      "drapeau": "autre",
+      "largeur": 1058,
+      "hauteur": 1054,
+      "ratio": "1:1",
+      "ratio_valeur": 1.004,
+      "orientation": "carre",
+      "format": "png",
+      "poids": 2399706,
+      "transparence": true,
+      "sujet": {
+        "x": 11.7,
+        "y": 3.9,
+        "l": 83.9,
+        "h": 96.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        55
+      ],
+      "cadrage_css": "49% 55%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.03,
+          "ton": "moyen",
+          "recouvre_sujet": 0.68
+        },
+        {
+          "cote": "haut",
+          "score": 0.01,
+          "ton": "moyen",
+          "recouvre_sujet": 0.75
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.86
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.84
+        }
+      ],
+      "qualite": {
+        "nettete": 46.5,
+        "bruit": 1.47,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "1058 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "Panisfaire",
+        "blocs": 1,
+        "surface": 3.7,
+        "details": [
+          {
+            "texte": "Panisfaire",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "e8e47416d4d8cac9",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "contact-panisfaire.webp",
+      "nom": "contact-panisfaire",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 11032,
+      "transparence": false,
+      "sujet": {
+        "x": 20.8,
+        "y": 16.8,
+        "l": 26.4,
+        "h": 79,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        37,
+        47
+      ],
+      "cadrage_css": "37% 47%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.88,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.8,
+          "ton": "clair",
+          "recouvre_sujet": 0.23
+        },
+        {
+          "cote": "haut",
+          "score": 0.74,
+          "ton": "clair",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "gauche",
+          "score": 0.67,
+          "ton": "clair",
+          "recouvre_sujet": 0.38
+        }
+      ],
+      "qualite": {
+        "nettete": 14.2,
+        "bruit": 0.2,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Rue Suzanne Valadon",
+        "blocs": 1,
+        "surface": 15.9,
+        "details": [
+          {
+            "texte": "Rue Suzanne Valadon",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "71302a195a1a5dd8",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme droite/bas/haut/gauche"
+      ]
+    },
+    {
+      "fichier": "contact-panisfaire-2.webp",
+      "nom": "contact-panisfaire-2",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 6338,
+      "transparence": false,
+      "sujet": {
+        "x": 58.9,
+        "y": 0.8,
+        "l": 41.1,
+        "h": 47.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        83,
+        26
+      ],
+      "cadrage_css": "83% 26%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.98,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.92,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.72,
+          "ton": "clair",
+          "recouvre_sujet": 0.4
+        },
+        {
+          "cote": "droite",
+          "score": 0.62,
+          "ton": "clair",
+          "recouvre_sujet": 0.48
+        }
+      ],
+      "qualite": {
+        "nettete": 14.6,
+        "bruit": 0.11,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Rue des Roches",
+        "blocs": 1,
+        "surface": 8.5,
+        "details": [
+          {
+            "texte": "Rue des Roches",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "4145407230800010",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme gauche/bas/haut"
+      ]
+    },
+    {
+      "fichier": "contact-panisfaire-3.webp",
+      "nom": "contact-panisfaire-3",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 13638,
+      "transparence": false,
+      "sujet": {
+        "x": 0.2,
+        "y": 0,
+        "l": 17.4,
+        "h": 50.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        13,
+        38
+      ],
+      "cadrage_css": "13% 38%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.85,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.81,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.78,
+          "ton": "clair",
+          "recouvre_sujet": 0.17
+        },
+        {
+          "cote": "gauche",
+          "score": 0.72,
+          "ton": "clair",
+          "recouvre_sujet": 0.22
+        }
+      ],
+      "qualite": {
+        "nettete": 25,
+        "bruit": 0.28,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "All. des Fontaines · Cèdres",
+        "blocs": 2,
+        "surface": 14.8,
+        "details": [
+          {
+            "texte": "All. des Fontaines",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Cèdres",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "e5e3eac23607850d",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme droite/bas/haut/gauche"
+      ]
+    },
+    {
+      "fichier": "contact-panisfaire-4.webp",
+      "nom": "contact-panisfaire-4",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 17938,
+      "transparence": false,
+      "sujet": {
+        "x": 48.8,
+        "y": 40.2,
+        "l": 44.5,
+        "h": 46.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        60,
+        58
+      ],
+      "cadrage_css": "60% 58%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.8,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.7,
+          "ton": "clair",
+          "recouvre_sujet": 0.39
+        },
+        {
+          "cote": "gauche",
+          "score": 0.67,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.65,
+          "ton": "clair",
+          "recouvre_sujet": 0.28
+        }
+      ],
+      "qualite": {
+        "nettete": 28.2,
+        "bruit": 0.29,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "soeau du font · avray · Le Davray",
+        "blocs": 3,
+        "surface": 22.1,
+        "details": [
+          {
+            "texte": "soeau du font",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "avray",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Le Davray",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "326664ecda3569c3",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme haut/droite/gauche/bas"
+      ]
+    },
+    {
+      "fichier": "contact-panisfaire-5.webp",
+      "nom": "contact-panisfaire-5",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 15660,
+      "transparence": false,
+      "sujet": {
+        "x": 2.7,
+        "y": 32.9,
+        "l": 75.9,
+        "h": 37.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        52
+      ],
+      "cadrage_css": "48% 52%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.78,
+          "ton": "clair",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "haut",
+          "score": 0.74,
+          "ton": "clair",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "droite",
+          "score": 0.69,
+          "ton": "clair",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "gauche",
+          "score": 0.65,
+          "ton": "clair",
+          "recouvre_sujet": 0.35
+        }
+      ],
+      "qualite": {
+        "nettete": 21.6,
+        "bruit": 0.26,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Curette · D326 · Médiathèque · Victor Hugo",
+        "blocs": 4,
+        "surface": 6,
+        "details": [
+          {
+            "texte": "Curette",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "D326",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Médiathèque",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Victor Hugo",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "818ff9cd81b34b40",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme bas/haut/droite/gauche"
+      ]
+    },
+    {
+      "fichier": "contact-panisfaire-6.webp",
+      "nom": "contact-panisfaire-6",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 20550,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 34.8,
+        "l": 68.8,
+        "h": 61.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        37,
+        56
+      ],
+      "cadrage_css": "37% 56%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.72,
+          "ton": "clair",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "haut",
+          "score": 0.72,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.55,
+          "ton": "clair",
+          "recouvre_sujet": 0.61
+        },
+        {
+          "cote": "gauche",
+          "score": 0.45,
+          "ton": "clair",
+          "recouvre_sujet": 0.61
+        }
+      ],
+      "qualite": {
+        "nettete": 26.3,
+        "bruit": 0.34,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "ue de Jarlan · • Ô Nuances · Imp. des pensées · Cimetièro · Parking · Rue (",
+        "blocs": 6,
+        "surface": 14.4,
+        "details": [
+          {
+            "texte": "ue de Jarlan",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• Ô Nuances",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Imp. des pensées",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Cimetièro",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Parking",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue (",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "9775d692999999d0",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme droite/haut"
+      ]
+    },
+    {
+      "fichier": "contact-panisfaire-7.webp",
+      "nom": "contact-panisfaire-7",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 13514,
+      "transparence": false,
+      "sujet": {
+        "x": 28.3,
+        "y": 48,
+        "l": 67.8,
+        "h": 27.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        57
+      ],
+      "cadrage_css": "54% 57%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.98,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.84,
+          "ton": "clair",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "droite",
+          "score": 0.76,
+          "ton": "clair",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "bas",
+          "score": 0.72,
+          "ton": "clair",
+          "recouvre_sujet": 0.2
+        }
+      ],
+      "qualite": {
+        "nettete": 16.6,
+        "bruit": 0.19,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "SIEF KEBAB · Turque · Carrei",
+        "blocs": 3,
+        "surface": 3.1,
+        "details": [
+          {
+            "texte": "SIEF KEBAB",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Turque",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Carrei",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "aa8981548818d9cd",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme haut/gauche/droite/bas"
+      ]
+    },
+    {
+      "fichier": "contact-panisfaire-8.webp",
+      "nom": "contact-panisfaire-8",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 13090,
+      "transparence": false,
+      "sujet": {
+        "x": 30.1,
+        "y": 20.8,
+        "l": 67.3,
+        "h": 79.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        58
+      ],
+      "cadrage_css": "54% 58%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.78,
+          "ton": "clair",
+          "recouvre_sujet": 0.2
+        },
+        {
+          "cote": "haut",
+          "score": 0.77,
+          "ton": "clair",
+          "recouvre_sujet": 0.27
+        },
+        {
+          "cote": "bas",
+          "score": 0.57,
+          "ton": "clair",
+          "recouvre_sujet": 0.67
+        },
+        {
+          "cote": "droite",
+          "score": 0.5,
+          "ton": "clair",
+          "recouvre_sujet": 0.74
+        }
+      ],
+      "qualite": {
+        "nettete": 22.2,
+        "bruit": 0.25,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Rue du Perray · Rue l · Edouard Manet",
+        "blocs": 3,
+        "surface": 19,
+        "details": [
+          {
+            "texte": "Rue du Perray",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue l",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Edouard Manet",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "e091c575198d6312",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme gauche/haut"
+      ]
+    },
+    {
+      "fichier": "contact-panisfaire-9.webp",
+      "nom": "contact-panisfaire-9",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 26758,
+      "transparence": false,
+      "sujet": {
+        "x": 37.7,
+        "y": 33.9,
+        "l": 40.2,
+        "h": 65.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        57,
+        50
+      ],
+      "cadrage_css": "57% 50%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.68,
+          "ton": "clair",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "haut",
+          "score": 0.64,
+          "ton": "clair",
+          "recouvre_sujet": 0.01
+        },
+        {
+          "cote": "bas",
+          "score": 0.59,
+          "ton": "clair",
+          "recouvre_sujet": 0.4
+        },
+        {
+          "cote": "droite",
+          "score": 0.48,
+          "ton": "clair",
+          "recouvre_sujet": 0.29
+        }
+      ],
+      "qualite": {
+        "nettete": 26.4,
+        "bruit": 0.46,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "ice le clos des arts · I. des Écoliers · du Frêne · Rue du Pe · Salle d · Repair Café · Grandcham · Rue du Frên",
+        "blocs": 8,
+        "surface": 22.6,
+        "details": [
+          {
+            "texte": "ice le clos des arts",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "I. des Écoliers",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "du Frêne",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue du Pe",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Salle d",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Repair Café",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Grandcham",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue du Frên",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "b697c72393d27a5b",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme gauche"
+      ]
+    },
+    {
+      "fichier": "contact-panisfaire-10.webp",
+      "nom": "contact-panisfaire-10",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 15970,
+      "transparence": false,
+      "sujet": {
+        "x": 18.9,
+        "y": 9.9,
+        "l": 35.7,
+        "h": 28.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        38,
+        20
+      ],
+      "cadrage_css": "38% 20%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.96,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.8,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.78,
+          "ton": "clair",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "haut",
+          "score": 0.57,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        }
+      ],
+      "qualite": {
+        "nettete": 25.6,
+        "bruit": 0.26,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "enle Giraua · et Morgane · Rue du Perray · Résider",
+        "blocs": 4,
+        "surface": 17.8,
+        "details": [
+          {
+            "texte": "enle Giraua",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "et Morgane",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue du Perray",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Résider",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "32988e23980c8889",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme bas/droite/gauche"
+      ]
+    },
+    {
+      "fichier": "contact-panisfaire-11.webp",
+      "nom": "contact-panisfaire-11",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 14922,
+      "transparence": false,
+      "sujet": {
+        "x": 24.7,
+        "y": 12.5,
+        "l": 56.3,
+        "h": 64.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        37
+      ],
+      "cadrage_css": "51% 37%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.73,
+          "ton": "clair",
+          "recouvre_sujet": 0.25
+        },
+        {
+          "cote": "droite",
+          "score": 0.65,
+          "ton": "clair",
+          "recouvre_sujet": 0.34
+        },
+        {
+          "cote": "haut",
+          "score": 0.63,
+          "ton": "clair",
+          "recouvre_sujet": 0.36
+        },
+        {
+          "cote": "bas",
+          "score": 0.61,
+          "ton": "clair",
+          "recouvre_sujet": 0.19
+        }
+      ],
+      "qualite": {
+        "nettete": 35.8,
+        "bruit": 0.23,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "LOFT Coiffure · © grandchamp carrosserie",
+        "blocs": 2,
+        "surface": 9.4,
+        "details": [
+          {
+            "texte": "LOFT Coiffure",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "© grandchamp carrosserie",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "278617232b2b4139",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "filigrane ou marque",
+        "calme gauche/droite"
+      ]
+    },
+    {
+      "fichier": "contact-panisfaire-12.webp",
+      "nom": "contact-panisfaire-12",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 11472,
+      "transparence": false,
+      "sujet": {
+        "x": 5.1,
+        "y": 0.9,
+        "l": 80.4,
+        "h": 98.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        42,
+        45
+      ],
+      "cadrage_css": "42% 45%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.69,
+          "ton": "clair",
+          "recouvre_sujet": 0.63
+        },
+        {
+          "cote": "bas",
+          "score": 0.59,
+          "ton": "clair",
+          "recouvre_sujet": 0.79
+        },
+        {
+          "cote": "haut",
+          "score": 0.54,
+          "ton": "clair",
+          "recouvre_sujet": 0.78
+        },
+        {
+          "cote": "gauche",
+          "score": 0.52,
+          "ton": "clair",
+          "recouvre_sujet": 0.86
+        }
+      ],
+      "qualite": {
+        "nettete": 23.3,
+        "bruit": 0.22,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "que des Platanes · Rue des Platar",
+        "blocs": 2,
+        "surface": 24.8,
+        "details": [
+          {
+            "texte": "que des Platanes",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue des Platar",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "852b5916285858d8",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme droite"
+      ]
+    },
+    {
+      "fichier": "contact-panisfaire-13.webp",
+      "nom": "contact-panisfaire-13",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 8606,
+      "transparence": false,
+      "sujet": {
+        "x": 23.8,
+        "y": 0.7,
+        "l": 26.4,
+        "h": 70.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        37,
+        37
+      ],
+      "cadrage_css": "37% 37%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.98,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.89,
+          "ton": "clair",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "haut",
+          "score": 0.78,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "gauche",
+          "score": 0.73,
+          "ton": "clair",
+          "recouvre_sujet": 0.29
+        }
+      ],
+      "qualite": {
+        "nettete": 14.8,
+        "bruit": 0.17,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Rue des Cèdres Rue des",
+        "blocs": 1,
+        "surface": 20.8,
+        "details": [
+          {
+            "texte": "Rue des Cèdres Rue des",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "8b9b56143ca82868",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme droite/bas/haut/gauche"
+      ]
+    },
+    {
+      "fichier": "contact-panisfaire-14.webp",
+      "nom": "contact-panisfaire-14",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 11360,
+      "transparence": false,
+      "sujet": {
+        "x": 10.3,
+        "y": 30.9,
+        "l": 44.1,
+        "h": 23.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        31,
+        43
+      ],
+      "cadrage_css": "31% 43%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.9,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.89,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.86,
+          "ton": "clair",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "gauche",
+          "score": 0.76,
+          "ton": "clair",
+          "recouvre_sujet": 0.17
+        }
+      ],
+      "qualite": {
+        "nettete": 16,
+        "bruit": 0.16,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "es Frênes · p-des-Fontaines",
+        "blocs": 2,
+        "surface": 3.7,
+        "details": [
+          {
+            "texte": "es Frênes",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "p-des-Fontaines",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "919bc9aaa5d74209",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme bas/droite/haut/gauche"
+      ]
+    },
+    {
+      "fichier": "contact-panisfaire-15.webp",
+      "nom": "contact-panisfaire-15",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 11806,
+      "transparence": false,
+      "sujet": {
+        "x": 31.8,
+        "y": 3.1,
+        "l": 65.9,
+        "h": 47.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        74,
+        36
+      ],
+      "cadrage_css": "74% 36%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.89,
+          "ton": "clair",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "bas",
+          "score": 0.89,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.62,
+          "ton": "clair",
+          "recouvre_sujet": 0.45
+        },
+        {
+          "cote": "haut",
+          "score": 0.59,
+          "ton": "clair",
+          "recouvre_sujet": 0.6
+        }
+      ],
+      "qualite": {
+        "nettete": 17,
+        "bruit": 0.22,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Ate Berthe Note · Rue de",
+        "blocs": 2,
+        "surface": 12.4,
+        "details": [
+          {
+            "texte": "Ate Berthe Note",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue de",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "0f89991944420ac9",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme gauche/bas"
+      ]
+    },
+    {
+      "fichier": "contact-panisfaire-16.webp",
+      "nom": "contact-panisfaire-16",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 16280,
+      "transparence": false,
+      "sujet": {
+        "x": 71.7,
+        "y": 32.1,
+        "l": 18.2,
+        "h": 64.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        76,
+        48
+      ],
+      "cadrage_css": "76% 48%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.77,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.72,
+          "ton": "clair",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "haut",
+          "score": 0.71,
+          "ton": "clair",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "droite",
+          "score": 0.61,
+          "ton": "clair",
+          "recouvre_sujet": 0.29
+        }
+      ],
+      "qualite": {
+        "nettete": 24.8,
+        "bruit": 0.28,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "De Jeux · Rue de · Chem. de la Bonne Vierge",
+        "blocs": 3,
+        "surface": 20.9,
+        "details": [
+          {
+            "texte": "De Jeux",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue de",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Chem. de la Bonne Vierge",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "d67624f0f9195b12",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme gauche/bas/haut"
+      ]
+    },
+    {
+      "fichier": "contact-panisfaire-17.webp",
+      "nom": "contact-panisfaire-17",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 18526,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 9.9,
+        "l": 88.7,
+        "h": 50.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        47,
+        35
+      ],
+      "cadrage_css": "47% 35%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.9,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.65,
+          "ton": "clair",
+          "recouvre_sujet": 0.36
+        },
+        {
+          "cote": "gauche",
+          "score": 0.6,
+          "ton": "clair",
+          "recouvre_sujet": 0.51
+        },
+        {
+          "cote": "haut",
+          "score": 0.48,
+          "ton": "clair",
+          "recouvre_sujet": 0.64
+        }
+      ],
+      "qualite": {
+        "nettete": 23.1,
+        "bruit": 0.29,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Docteur Céline de · Tonquédec - cabinet... · le Jarlan",
+        "blocs": 3,
+        "surface": 9,
+        "details": [
+          {
+            "texte": "Docteur Céline de",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Tonquédec - cabinet...",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "le Jarlan",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "89d5d5dd9302aa02",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme bas/droite"
+      ]
+    },
+    {
+      "fichier": "contact-panisfaire-18.webp",
+      "nom": "contact-panisfaire-18",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 14344,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 45.9,
+        "l": 91.3,
+        "h": 33.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        53,
+        58
+      ],
+      "cadrage_css": "53% 58%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.89,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.79,
+          "ton": "clair",
+          "recouvre_sujet": 0.34
+        },
+        {
+          "cote": "bas",
+          "score": 0.65,
+          "ton": "clair",
+          "recouvre_sujet": 0.38
+        },
+        {
+          "cote": "droite",
+          "score": 0.58,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        }
+      ],
+      "qualite": {
+        "nettete": 25.8,
+        "bruit": 0.21,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "SYDEGO · Charging Station · Imp. du Liquidambar",
+        "blocs": 3,
+        "surface": 12.2,
+        "details": [
+          {
+            "texte": "SYDEGO",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Charging Station",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Imp. du Liquidambar",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "41617400c0ec2c20",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme haut/gauche/bas"
+      ]
+    },
+    {
+      "fichier": "contact-panisfaire-19.webp",
+      "nom": "contact-panisfaire-19",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 15752,
+      "transparence": false,
+      "sujet": {
+        "x": 6.2,
+        "y": 14.6,
+        "l": 81.4,
+        "h": 65.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        50
+      ],
+      "cadrage_css": "46% 50%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.62,
+          "ton": "clair",
+          "recouvre_sujet": 0.45
+        },
+        {
+          "cote": "haut",
+          "score": 0.56,
+          "ton": "clair",
+          "recouvre_sujet": 0.47
+        },
+        {
+          "cote": "gauche",
+          "score": 0.54,
+          "ton": "clair",
+          "recouvre_sujet": 0.55
+        },
+        {
+          "cote": "bas",
+          "score": 0.51,
+          "ton": "clair",
+          "recouvre_sujet": 0.34
+        }
+      ],
+      "qualite": {
+        "nettete": 29.4,
+        "bruit": 0.32,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "ue au Ferray · Rue de la bezir · Rue des l · © TRANSPORTS BRODU · D39",
+        "blocs": 5,
+        "surface": 36.2,
+        "details": [
+          {
+            "texte": "ue au Ferray",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue de la bezir",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue des l",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "© TRANSPORTS BRODU",
+            "niveau": "marque"
+          },
+          {
+            "texte": "D39",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "62369b4c6663eb19",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "contact-panisfaire-20.webp",
+      "nom": "contact-panisfaire-20",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 19766,
+      "transparence": false,
+      "sujet": {
+        "x": 18.7,
+        "y": 4,
+        "l": 36.1,
+        "h": 41.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        44,
+        33
+      ],
+      "cadrage_css": "44% 33%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.77,
+          "ton": "clair",
+          "recouvre_sujet": 0.22
+        },
+        {
+          "cote": "droite",
+          "score": 0.73,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.69,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.61,
+          "ton": "clair",
+          "recouvre_sujet": 0.32
+        }
+      ],
+      "qualite": {
+        "nettete": 25.8,
+        "bruit": 0.34,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Rue des Cèdres · Av. du General a · boulang · Bastien · D26 · aston Launay",
+        "blocs": 6,
+        "surface": 21.2,
+        "details": [
+          {
+            "texte": "Rue des Cèdres",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Av. du General a",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "boulang",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Bastien",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "D26",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "aston Launay",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "8a6c8c0c6c8d6dc5",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme gauche/droite/bas"
+      ]
+    },
+    {
+      "fichier": "contact-panisfaire-21.webp",
+      "nom": "contact-panisfaire-21",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 13488,
+      "transparence": false,
+      "sujet": {
+        "x": 48.2,
+        "y": 10.8,
+        "l": 33.7,
+        "h": 88,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        58,
+        57
+      ],
+      "cadrage_css": "58% 57%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.87,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.73,
+          "ton": "clair",
+          "recouvre_sujet": 0.23
+        },
+        {
+          "cote": "bas",
+          "score": 0.69,
+          "ton": "clair",
+          "recouvre_sujet": 0.33
+        },
+        {
+          "cote": "droite",
+          "score": 0.61,
+          "ton": "clair",
+          "recouvre_sujet": 0.48
+        }
+      ],
+      "qualite": {
+        "nettete": 16.2,
+        "bruit": 0.25,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "our Contact",
+        "blocs": 1,
+        "surface": 1.9,
+        "details": [
+          {
+            "texte": "our Contact",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "a3c194a6adc3a383",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme gauche/haut/bas"
+      ]
+    },
+    {
+      "fichier": "infos-allergenes.jpg",
+      "nom": "infos-allergenes",
+      "drapeau": "autre",
+      "largeur": 400,
+      "hauteur": 600,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 94664,
+      "transparence": false,
+      "sujet": {
+        "x": 36.8,
+        "y": 44.1,
+        "l": 22.1,
+        "h": 35.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        62
+      ],
+      "cadrage_css": "48% 62%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.21,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "bas",
+          "score": 0.19,
+          "ton": "sombre",
+          "recouvre_sujet": 0.09
+        }
+      ],
+      "qualite": {
+        "nettete": 62.3,
+        "bruit": 1.92,
+        "compression": 1.09,
+        "faible": true,
+        "raisons": [
+          "400 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "f09287998590999d",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "peut-nous-voir-travailler.jpg",
+      "nom": "peut-nous-voir-travailler",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1335,
+      "ratio": "3:2",
+      "ratio_valeur": 1.498,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 359213,
+      "transparence": false,
+      "sujet": {
+        "x": 41.9,
+        "y": 32.1,
+        "l": 7.9,
+        "h": 15.7,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        46,
+        39
+      ],
+      "cadrage_css": "46% 39%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.48,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.38,
+          "ton": "clair",
+          "recouvre_sujet": 0.01
+        },
+        {
+          "cote": "droite",
+          "score": 0.25,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.25,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 18.6,
+        "bruit": 0.63,
+        "compression": 1.38,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "zill · Danist",
+        "blocs": 2,
+        "surface": 44.8,
+        "details": [
+          {
+            "texte": "zill",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Danist",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "496cecacbdf2b57f",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "pains-levain-naturel.jpg",
+      "nom": "pains-levain-naturel",
+      "drapeau": "plat",
+      "largeur": 2000,
+      "hauteur": 2000,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 758127,
+      "transparence": false,
+      "sujet": {
+        "x": 32.4,
+        "y": 11.8,
+        "l": 38.2,
+        "h": 47.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        35
+      ],
+      "cadrage_css": "52% 35%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.24,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.21,
+          "ton": "moyen",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "haut",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0.25
+        },
+        {
+          "cote": "gauche",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.09
+        }
+      ],
+      "qualite": {
+        "nettete": 27.6,
+        "bruit": 0.87,
+        "compression": 1.16,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "d1b8319dcdf3f77d",
+      "drapeaux": [
+        "plat"
+      ]
+    },
+    {
+      "fichier": "defense-circuit-court-territoire.png",
+      "nom": "defense-circuit-court-territoire",
+      "drapeau": "lieu",
+      "largeur": 1280,
+      "hauteur": 800,
+      "ratio": "16:10",
+      "ratio_valeur": 1.6,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 179279,
+      "transparence": false,
+      "sujet": {
+        "x": 14.3,
+        "y": 27.8,
+        "l": 56.6,
+        "h": 64.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        42,
+        52
+      ],
+      "cadrage_css": "42% 52%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.7,
+          "ton": "moyen",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "droite",
+          "score": 0.55,
+          "ton": "moyen",
+          "recouvre_sujet": 0.17
+        },
+        {
+          "cote": "gauche",
+          "score": 0.3,
+          "ton": "moyen",
+          "recouvre_sujet": 0.41
+        },
+        {
+          "cote": "bas",
+          "score": 0.16,
+          "ton": "moyen",
+          "recouvre_sujet": 0.44
+        }
+      ],
+      "qualite": {
+        "nettete": 9,
+        "bruit": 0.06,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Circuit · Court · et territoire durable",
+        "blocs": 3,
+        "surface": 45.5,
+        "details": [
+          {
+            "texte": "Circuit",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Court",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "et territoire durable",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "12983a26361e3949",
+      "drapeaux": [
+        "lieu",
+        "texte décoratif",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "commandes-ligne.gif",
+      "nom": "commandes-ligne",
+      "drapeau": "autre",
+      "largeur": 1080,
+      "hauteur": 1080,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "gif",
+      "poids": 243152,
+      "transparence": true,
+      "sujet": {
+        "x": 13.1,
+        "y": 12.3,
+        "l": 74,
+        "h": 76.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        51
+      ],
+      "cadrage_css": "49% 51%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.37,
+          "ton": "clair",
+          "recouvre_sujet": 0.52
+        },
+        {
+          "cote": "gauche",
+          "score": 0.36,
+          "ton": "clair",
+          "recouvre_sujet": 0.52
+        },
+        {
+          "cote": "haut",
+          "score": 0.35,
+          "ton": "clair",
+          "recouvre_sujet": 0.48
+        },
+        {
+          "cote": "bas",
+          "score": 0.35,
+          "ton": "clair",
+          "recouvre_sujet": 0.51
+        }
+      ],
+      "qualite": {
+        "nettete": 53.3,
+        "bruit": 0.48,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "1080 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "Formule · Engagée · Cagette.net",
+        "blocs": 3,
+        "surface": 15.7,
+        "details": [
+          {
+            "texte": "Formule",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Engagée",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Cagette.net",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "4c0f2b3b3b33074d",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "commandes-ligne-2.jpg",
+      "nom": "commandes-ligne-2",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 381,
+      "ratio": "5.25",
+      "ratio_valeur": 5.249,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 50127,
+      "transparence": false,
+      "sujet": {
+        "x": 10.4,
+        "y": 18.3,
+        "l": 44.9,
+        "h": 45.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        35,
+        48
+      ],
+      "cadrage_css": "35% 48%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.6,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.58,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.51,
+          "ton": "moyen",
+          "recouvre_sujet": 0.21
+        },
+        {
+          "cote": "gauche",
+          "score": 0.48,
+          "ton": "moyen",
+          "recouvre_sujet": 0.34
+        }
+      ],
+      "qualite": {
+        "nettete": 33.8,
+        "bruit": 0.15,
+        "compression": 1.05,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "SOLIDAIRE · PRATIQUE · ECOLOGIQUE",
+        "blocs": 3,
+        "surface": 4.8,
+        "details": [
+          {
+            "texte": "SOLIDAIRE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "PRATIQUE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ECOLOGIQUE",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "4996b2b2b296b6b6",
+      "drapeaux": [
+        "autre",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "marche-bouchaud-rue-bouchaud.png",
+      "nom": "marche-bouchaud-rue-bouchaud",
+      "drapeau": "autre",
+      "largeur": 640,
+      "hauteur": 640,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "png",
+      "poids": 73149,
+      "transparence": false,
+      "sujet": {
+        "x": 11.8,
+        "y": 17.6,
+        "l": 42.6,
+        "h": 41.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        31,
+        36
+      ],
+      "cadrage_css": "31% 36%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.48,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.23,
+          "ton": "clair",
+          "recouvre_sujet": 0.21
+        },
+        {
+          "cote": "bas",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.1,
+          "ton": "clair",
+          "recouvre_sujet": 0.29
+        }
+      ],
+      "qualite": {
+        "nettete": 63.2,
+        "bruit": 0.19,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "640 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "mon · marché · Bouchaud",
+        "blocs": 3,
+        "surface": 27.4,
+        "details": [
+          {
+            "texte": "mon",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "marché",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Bouchaud",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "52586e26696c6d55",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "marche-saint-joseph-porterie.png",
+      "nom": "marche-saint-joseph-porterie",
+      "drapeau": "lieu",
+      "largeur": 640,
+      "hauteur": 640,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "png",
+      "poids": 70340,
+      "transparence": false,
+      "sujet": {
+        "x": 17.4,
+        "y": 10.6,
+        "l": 33.5,
+        "h": 25.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        33,
+        28
+      ],
+      "cadrage_css": "33% 28%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.61,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.22,
+          "ton": "clair",
+          "recouvre_sujet": 0.23
+        },
+        {
+          "cote": "bas",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.15,
+          "ton": "clair",
+          "recouvre_sujet": 0.15
+        }
+      ],
+      "qualite": {
+        "nettete": 57.9,
+        "bruit": 0.18,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "640 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "mon · marché · Saint Jo'",
+        "blocs": 3,
+        "surface": 27.4,
+        "details": [
+          {
+            "texte": "mon",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "marché",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Saint Jo'",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "52586e266a635337",
+      "doublon_de": {
+        "fichier": "marche-bouchaud-rue-bouchaud.png",
+        "type": "quasi-doublon",
+        "distance": 14,
+        "ressemblance": 0.85
+      },
+      "drapeaux": [
+        "lieu",
+        "petite",
+        "texte décoratif",
+        "quasi-doublon de marche-bouchaud-rue-bouchaud.png"
+      ]
+    },
+    {
+      "fichier": "marche-petit-chantilly-rue.png",
+      "nom": "marche-petit-chantilly-rue",
+      "drapeau": "autre",
+      "largeur": 640,
+      "hauteur": 640,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "png",
+      "poids": 84348,
+      "transparence": false,
+      "sujet": {
+        "x": 17.1,
+        "y": 9.1,
+        "l": 31.1,
+        "h": 26.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        40,
+        29
+      ],
+      "cadrage_css": "40% 29%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.23,
+          "ton": "clair",
+          "recouvre_sujet": 0.23
+        },
+        {
+          "cote": "droite",
+          "score": 0.22,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.15,
+          "ton": "clair",
+          "recouvre_sujet": 0.15
+        }
+      ],
+      "qualite": {
+        "nettete": 62,
+        "bruit": 0.22,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "640 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "mon · marché · Petit · Chantilly",
+        "blocs": 4,
+        "surface": 35.3,
+        "details": [
+          {
+            "texte": "mon",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "marché",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Petit",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Chantilly",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "52584e2665635b1b",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "grandchamp-fontaines.png",
+      "nom": "grandchamp-fontaines",
+      "drapeau": "autre",
+      "largeur": 400,
+      "hauteur": 400,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "png",
+      "poids": 375946,
+      "transparence": true,
+      "sujet": {
+        "x": 31.7,
+        "y": 5,
+        "l": 64.8,
+        "h": 72.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        48
+      ],
+      "cadrage_css": "54% 48%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.22,
+          "ton": "moyen",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "bas",
+          "score": 0.21,
+          "ton": "moyen",
+          "recouvre_sujet": 0.22
+        },
+        {
+          "cote": "haut",
+          "score": 0.08,
+          "ton": "moyen",
+          "recouvre_sujet": 0.56
+        },
+        {
+          "cote": "droite",
+          "score": 0.03,
+          "ton": "moyen",
+          "recouvre_sujet": 0.66
+        }
+      ],
+      "qualite": {
+        "nettete": 83.4,
+        "bruit": 2.64,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "400 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "Panisfaire",
+        "blocs": 1,
+        "surface": 1.7,
+        "details": [
+          {
+            "texte": "Panisfaire",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "e8e57516d4d9c8c9",
+      "doublon_de": {
+        "fichier": "univers-produis-boulangers-biologiques.png",
+        "type": "doublon",
+        "distance": 4,
+        "ressemblance": 0.99
+      },
+      "drapeaux": [
+        "autre",
+        "petite",
+        "filigrane ou marque",
+        "doublon de univers-produis-boulangers-biologiques.png"
+      ]
+    },
+    {
+      "fichier": "manger-pain.jpg",
+      "nom": "manger-pain",
+      "drapeau": "plat",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 259365,
+      "transparence": false,
+      "sujet": {
+        "x": 8.3,
+        "y": 2.2,
+        "l": 55,
+        "h": 88.1,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        36,
+        49
+      ],
+      "cadrage_css": "36% 49%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.4,
+          "ton": "clair",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "haut",
+          "score": 0.25,
+          "ton": "clair",
+          "recouvre_sujet": 0.52
+        },
+        {
+          "cote": "bas",
+          "score": 0.09,
+          "ton": "moyen",
+          "recouvre_sujet": 0.4
+        },
+        {
+          "cote": "gauche",
+          "score": 0.06,
+          "ton": "moyen",
+          "recouvre_sujet": 0.7
+        }
+      ],
+      "qualite": {
+        "nettete": 14.9,
+        "bruit": 0.55,
+        "compression": 1.3,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "f498ebfae8e8bab8",
+      "drapeaux": [
+        "plat",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "pain-campagne-noix-figues.jpg",
+      "nom": "pain-campagne-noix-figues",
+      "drapeau": "plat",
+      "largeur": 1500,
+      "hauteur": 2000,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 612042,
+      "transparence": false,
+      "sujet": {
+        "x": 0.6,
+        "y": 11.8,
+        "l": 93.9,
+        "h": 73,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        45,
+        42
+      ],
+      "cadrage_css": "45% 42%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.06,
+          "ton": "moyen",
+          "recouvre_sujet": 0.53
+        },
+        {
+          "cote": "droite",
+          "score": 0.03,
+          "ton": "moyen",
+          "recouvre_sujet": 0.63
+        },
+        {
+          "cote": "haut",
+          "score": 0.02,
+          "ton": "moyen",
+          "recouvre_sujet": 0.62
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.72
+        }
+      ],
+      "qualite": {
+        "nettete": 40.4,
+        "bruit": 1.39,
+        "compression": 0.98,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "4ef190dc6431173d",
+      "drapeaux": [
+        "plat"
+      ]
+    },
+    {
+      "fichier": "petit-epeautre-pur.jpg",
+      "nom": "petit-epeautre-pur",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 788392,
+      "transparence": false,
+      "sujet": {
+        "x": 8.3,
+        "y": 5.9,
+        "l": 89.8,
+        "h": 68,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        55,
+        36
+      ],
+      "cadrage_css": "55% 36%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.56,
+          "ton": "moyen",
+          "recouvre_sujet": 0.23
+        },
+        {
+          "cote": "gauche",
+          "score": 0.06,
+          "ton": "moyen",
+          "recouvre_sujet": 0.54
+        },
+        {
+          "cote": "droite",
+          "score": 0.04,
+          "ton": "moyen",
+          "recouvre_sujet": 0.65
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.75
+        }
+      ],
+      "qualite": {
+        "nettete": 87.9,
+        "bruit": 2.39,
+        "compression": 1.07,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "7065a6a6a60818a1",
+      "drapeaux": [
+        "produit"
+      ]
+    },
+    {
+      "fichier": "pain-campagne-brioche-huile.jpg",
+      "nom": "pain-campagne-brioche-huile",
+      "drapeau": "plat",
+      "largeur": 2000,
+      "hauteur": 2000,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 891582,
+      "transparence": false,
+      "sujet": {
+        "x": 80.9,
+        "y": 4.4,
+        "l": 17.6,
+        "h": 19.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        90,
+        14
+      ],
+      "cadrage_css": "90% 14%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.28,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.28,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.25,
+          "ton": "moyen",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "haut",
+          "score": 0.24,
+          "ton": "moyen",
+          "recouvre_sujet": 0.1
+        }
+      ],
+      "qualite": {
+        "nettete": 40.2,
+        "bruit": 1.43,
+        "compression": 1.18,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "CAMP · AU LEVAI · HE EN",
+        "blocs": 3,
+        "surface": 1,
+        "details": [
+          {
+            "texte": "CAMP",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "AU LEVAI",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "HE EN",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "26ecccc9296373ee",
+      "drapeaux": [
+        "plat",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "sechskornbrot-pain-seigle-6.jpg",
+      "nom": "sechskornbrot-pain-seigle-6",
+      "drapeau": "plat",
+      "largeur": 2000,
+      "hauteur": 2000,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 1103991,
+      "transparence": false,
+      "sujet": {
+        "x": 8.8,
+        "y": 16.2,
+        "l": 67.6,
+        "h": 52.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        45
+      ],
+      "cadrage_css": "46% 45%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.22,
+          "ton": "moyen",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "droite",
+          "score": 0.16,
+          "ton": "moyen",
+          "recouvre_sujet": 0.22
+        },
+        {
+          "cote": "gauche",
+          "score": 0.11,
+          "ton": "moyen",
+          "recouvre_sujet": 0.41
+        },
+        {
+          "cote": "haut",
+          "score": 0.11,
+          "ton": "moyen",
+          "recouvre_sujet": 0.36
+        }
+      ],
+      "qualite": {
+        "nettete": 63.3,
+        "bruit": 1.93,
+        "compression": 1.09,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "054324a40a4c5d13",
+      "drapeaux": [
+        "plat"
+      ]
+    },
+    {
+      "fichier": "pain-riz-sarrasin-naturellement.jpg",
+      "nom": "pain-riz-sarrasin-naturellement",
+      "drapeau": "plat",
+      "largeur": 2000,
+      "hauteur": 2000,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 1027480,
+      "transparence": false,
+      "sujet": {
+        "x": 10.6,
+        "y": 5.6,
+        "l": 66,
+        "h": 58.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        44,
+        29
+      ],
+      "cadrage_css": "44% 29%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.26,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.13,
+          "ton": "moyen",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "gauche",
+          "score": 0.09,
+          "ton": "moyen",
+          "recouvre_sujet": 0.43
+        },
+        {
+          "cote": "haut",
+          "score": 0.07,
+          "ton": "moyen",
+          "recouvre_sujet": 0.55
+        }
+      ],
+      "qualite": {
+        "nettete": 65.7,
+        "bruit": 2,
+        "compression": 1.1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "9628a8f9c90feb02",
+      "drapeaux": [
+        "plat"
+      ]
+    },
+    {
+      "fichier": "pain-campagne-semi-complet.jpg",
+      "nom": "pain-campagne-semi-complet",
+      "drapeau": "plat",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 655251,
+      "transparence": false,
+      "sujet": {
+        "x": 5.8,
+        "y": 3.3,
+        "l": 83.7,
+        "h": 96.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        45,
+        42
+      ],
+      "cadrage_css": "45% 42%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.21,
+          "ton": "moyen",
+          "recouvre_sujet": 0.83
+        },
+        {
+          "cote": "bas",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 0.84
+        },
+        {
+          "cote": "droite",
+          "score": 0.12,
+          "ton": "moyen",
+          "recouvre_sujet": 0.71
+        },
+        {
+          "cote": "haut",
+          "score": 0.08,
+          "ton": "moyen",
+          "recouvre_sujet": 0.76
+        }
+      ],
+      "qualite": {
+        "nettete": 44.9,
+        "bruit": 1.78,
+        "compression": 1.13,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "fc9fcb47131f064e",
+      "drapeaux": [
+        "plat"
+      ]
+    },
+    {
+      "fichier": "boule-pain-campagne-nature.jpg",
+      "nom": "boule-pain-campagne-nature",
+      "drapeau": "plat",
+      "largeur": 2000,
+      "hauteur": 2000,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 1154881,
+      "transparence": false,
+      "sujet": {
+        "x": 4.9,
+        "y": 0,
+        "l": 86,
+        "h": 93.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        47,
+        40
+      ],
+      "cadrage_css": "47% 40%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.82
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.72
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.86
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.71
+        }
+      ],
+      "qualite": {
+        "nettete": 68.7,
+        "bruit": 1.93,
+        "compression": 1.08,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "f1b04c5c78b68cd9",
+      "drapeaux": [
+        "plat"
+      ]
+    },
+    {
+      "fichier": "meteil-seigle-froment.jpg",
+      "nom": "meteil-seigle-froment",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 797188,
+      "transparence": false,
+      "sujet": {
+        "x": 2,
+        "y": 10.2,
+        "l": 95.6,
+        "h": 74.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        39
+      ],
+      "cadrage_css": "51% 39%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.47,
+          "ton": "clair",
+          "recouvre_sujet": 0.53
+        },
+        {
+          "cote": "gauche",
+          "score": 0.04,
+          "ton": "moyen",
+          "recouvre_sujet": 0.7
+        },
+        {
+          "cote": "haut",
+          "score": 0.01,
+          "ton": "moyen",
+          "recouvre_sujet": 0.68
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.7
+        }
+      ],
+      "qualite": {
+        "nettete": 70.5,
+        "bruit": 1.84,
+        "compression": 1.1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "4260377161636bfc",
+      "drapeaux": [
+        "produit"
+      ]
+    },
+    {
+      "fichier": "pain-campagne-graines.jpg",
+      "nom": "pain-campagne-graines",
+      "drapeau": "plat",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 581869,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 13,
+        "l": 57.8,
+        "h": 60.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        40,
+        34
+      ],
+      "cadrage_css": "40% 34%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.53,
+          "ton": "clair",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "droite",
+          "score": 0.26,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.11,
+          "ton": "moyen",
+          "recouvre_sujet": 0.36
+        },
+        {
+          "cote": "gauche",
+          "score": 0.06,
+          "ton": "moyen",
+          "recouvre_sujet": 0.61
+        }
+      ],
+      "qualite": {
+        "nettete": 55.4,
+        "bruit": 1.44,
+        "compression": 1.13,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "c58f86c68e9f3483",
+      "drapeaux": [
+        "plat"
+      ]
+    },
+    {
+      "fichier": "brioche-levain-2.jpg",
+      "nom": "brioche-levain-2",
+      "drapeau": "produit",
+      "largeur": 1867,
+      "hauteur": 1748,
+      "ratio": "1.07",
+      "ratio_valeur": 1.068,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 771066,
+      "transparence": false,
+      "sujet": {
+        "x": 19.1,
+        "y": 4.4,
+        "l": 63.2,
+        "h": 58.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        32
+      ],
+      "cadrage_css": "50% 32%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.29,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.25,
+          "ton": "moyen",
+          "recouvre_sujet": 0.31
+        },
+        {
+          "cote": "droite",
+          "score": 0.16,
+          "ton": "moyen",
+          "recouvre_sujet": 0.33
+        },
+        {
+          "cote": "haut",
+          "score": 0.11,
+          "ton": "moyen",
+          "recouvre_sujet": 0.55
+        }
+      ],
+      "qualite": {
+        "nettete": 38.2,
+        "bruit": 0.69,
+        "compression": 0.98,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "699666139cce5b39",
+      "drapeaux": [
+        "produit"
+      ]
+    },
+    {
+      "fichier": "croquant-cantuccini-italie-se.jpg",
+      "nom": "croquant-cantuccini-italie-se",
+      "drapeau": "produit",
+      "largeur": 1515,
+      "hauteur": 1605,
+      "ratio": "0.94",
+      "ratio_valeur": 0.944,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 834243,
+      "transparence": false,
+      "sujet": {
+        "x": 39.7,
+        "y": 29.4,
+        "l": 25,
+        "h": 27.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        43
+      ],
+      "cadrage_css": "52% 43%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.3,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.28,
+          "ton": "moyen",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "bas",
+          "score": 0.28,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.25,
+          "ton": "moyen",
+          "recouvre_sujet": 0.03
+        }
+      ],
+      "qualite": {
+        "nettete": 29.1,
+        "bruit": 1.4,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "3c632d70b3992a1e",
+      "drapeaux": [
+        "produit"
+      ]
+    },
+    {
+      "fichier": "lundi-vendredi-16h30-19h.jpg",
+      "nom": "lundi-vendredi-16h30-19h",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1125,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 530946,
+      "transparence": false,
+      "sujet": {
+        "x": 17.7,
+        "y": 22.2,
+        "l": 80.3,
+        "h": 46.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        40
+      ],
+      "cadrage_css": "54% 40%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.32,
+          "ton": "moyen",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "droite",
+          "score": 0.16,
+          "ton": "moyen",
+          "recouvre_sujet": 0.44
+        },
+        {
+          "cote": "gauche",
+          "score": 0.11,
+          "ton": "moyen",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "haut",
+          "score": 0.1,
+          "ton": "moyen",
+          "recouvre_sujet": 0.29
+        }
+      ],
+      "qualite": {
+        "nettete": 64.4,
+        "bruit": 1.72,
+        "compression": 1.14,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "070c6e4a1b3b0fc3",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "lundi-vendredi-16h30-19h-2.jpg",
+      "nom": "lundi-vendredi-16h30-19h-2",
+      "drapeau": "autre",
+      "largeur": 1366,
+      "hauteur": 1317,
+      "ratio": "1.04",
+      "ratio_valeur": 1.037,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 1944015,
+      "transparence": false,
+      "sujet": {
+        "x": 56,
+        "y": 6.4,
+        "l": 23.3,
+        "h": 31.9,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        68,
+        20
+      ],
+      "cadrage_css": "68% 20%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.32,
+          "ton": "clair",
+          "recouvre_sujet": 0.19
+        },
+        {
+          "cote": "gauche",
+          "score": 0.29,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.29,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.18,
+          "ton": "clair",
+          "recouvre_sujet": 0.15
+        }
+      ],
+      "qualite": {
+        "nettete": 18.2,
+        "bruit": 1.42,
+        "compression": 1.01,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "nis · 5,806",
+        "blocs": 2,
+        "surface": 0.2,
+        "details": [
+          {
+            "texte": "nis",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "5,806",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "630b3119344e0dcc",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "texte décoratif"
+      ]
+    }
+  ]
+}

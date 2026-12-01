@@ -1,0 +1,2378 @@
+{
+  "ouverture-four": {
+    "nom": "ouverture-four",
+    "source": "recu/etalonne/lundi-vendredi-16h30-19h.jpg",
+    "role": "ouverture",
+    "alt": "Miches au levain grignées qui finissent de cuire dans le four du fournil",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "49978811df0940a0",
+    "ratio": null,
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "1:1",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "52% 41%"
+    },
+    "cadrage": "46% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1125
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "ouverture-four-640.webp",
+      "ouverture-four-1280.webp",
+      "ouverture-four-1920.webp",
+      "ouverture-four-mobile-640.webp",
+      "ouverture-four-mobile-1080.webp"
+    ],
+    "poids": {
+      "ouverture-four-640.webp": 49210,
+      "ouverture-four-1280.webp": 177854,
+      "ouverture-four-1920.webp": 271674,
+      "ouverture-four-mobile-640.webp": 93284,
+      "ouverture-four-mobile-1080.webp": 215910
+    },
+    "media": "c.media({ nom: 'ouverture-four', alt: \"Miches au levain grignées qui finissent de cuire dans le four du fournil\", cadrage: '46% 45%', cadrageMobile: '52% 41%', sizes: '100vw', priorite: true })"
+  },
+  "marche-etal": {
+    "nom": "marche-etal",
+    "source": "recu/etalonne/lundi-vendredi-16h30-19h-2.jpg",
+    "role": "ouverture",
+    "alt": "Le boulanger de Panisfaire, tablier jaune, sert un client à l'étal du marché",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "28856c520a56a1cd",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      1000
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "51% 30%"
+    },
+    "cadrage": "51% 30%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 312,
+      "top": 0,
+      "width": 1054,
+      "height": 1317,
+      "source": [
+        1366,
+        1317
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "marche-etal-640.webp",
+      "marche-etal-1000.webp",
+      "marche-etal-mobile-640.webp",
+      "marche-etal-mobile-1080.webp"
+    ],
+    "poids": {
+      "marche-etal-640.webp": 61824,
+      "marche-etal-1000.webp": 109486,
+      "marche-etal-mobile-640.webp": 61824,
+      "marche-etal-mobile-1080.webp": 116960
+    },
+    "media": "c.media({ nom: 'marche-etal', alt: \"Le boulanger de Panisfaire, tablier jaune, sert un client à l'étal du marché\", cadrage: '51% 30%', cadrageMobile: '51% 30%', sizes: '100vw', priorite: true })"
+  },
+  "fondateurs": {
+    "nom": "fondateurs",
+    "source": "recu/etalonne/roland-lamoureux-christophe-nevoux.jpg",
+    "role": "portrait",
+    "alt": "Roland Lamoureux et Christophe Nevoux, cofondateurs, au fournil devant les pains du jour",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "e4f320aae4cea6af",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      960,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "50% 52%",
+    "sujet": {
+      "x": 0,
+      "y": 3.1,
+      "l": 100,
+      "h": 96.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 180,
+      "top": 0,
+      "width": 1600,
+      "height": 2000,
+      "source": [
+        1922,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "fondateurs-640.webp",
+      "fondateurs-960.webp",
+      "fondateurs-1280.webp"
+    ],
+    "poids": {
+      "fondateurs-640.webp": 77414,
+      "fondateurs-960.webp": 151726,
+      "fondateurs-1280.webp": 232296
+    },
+    "media": "c.media({ nom: 'fondateurs', alt: \"Roland Lamoureux et Christophe Nevoux, cofondateurs, au fournil devant les pains du jour\", cadrage: '50% 52%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "pains-ouverture": {
+    "nom": "pains-ouverture",
+    "source": "recu/etalonne/pains-levain-naturel.jpg",
+    "role": "ouverture",
+    "alt": "Miches au levain aux grignes en épi et en spirale, sorties du four",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "0cbb7c331780d9d7",
+    "ratio": "1:1",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "1:1",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "46% 47%"
+    },
+    "cadrage": "46% 47%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 2000,
+      "source": [
+        2000,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "pains-ouverture-640.webp",
+      "pains-ouverture-1280.webp",
+      "pains-ouverture-1920.webp",
+      "pains-ouverture-mobile-640.webp",
+      "pains-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "pains-ouverture-640.webp": 85674,
+      "pains-ouverture-1280.webp": 239332,
+      "pains-ouverture-1920.webp": 290956,
+      "pains-ouverture-mobile-640.webp": 85674,
+      "pains-ouverture-mobile-1080.webp": 189364
+    },
+    "media": "c.media({ nom: 'pains-ouverture', alt: \"Miches au levain aux grignes en épi et en spirale, sorties du four\", cadrage: '46% 47%', cadrageMobile: '46% 47%', sizes: '100vw', priorite: true })"
+  },
+  "boule-sourire": {
+    "nom": "boule-sourire",
+    "source": "recu/etalonne/boule-pain-campagne-nature.jpg",
+    "role": "section-fond",
+    "alt": "Boule de campagne farinée dont les coups de lame dessinent un sourire",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "b0b1efe4de6097f6",
+    "ratio": "1:1",
+    "largeurs": [
+      640,
+      960,
+      1440
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 50%"
+    },
+    "cadrage": "48% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 2000,
+      "source": [
+        2000,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "boule-sourire-640.webp",
+      "boule-sourire-960.webp",
+      "boule-sourire-1440.webp",
+      "boule-sourire-mobile-640.webp",
+      "boule-sourire-mobile-1080.webp"
+    ],
+    "poids": {
+      "boule-sourire-640.webp": 143212,
+      "boule-sourire-960.webp": 288114,
+      "boule-sourire-1440.webp": 359892,
+      "boule-sourire-mobile-640.webp": 239960,
+      "boule-sourire-mobile-1080.webp": 333754
+    },
+    "media": "c.media({ nom: 'boule-sourire', alt: \"Boule de campagne farinée dont les coups de lame dessinent un sourire\", cadrage: '48% 50%', cadrageMobile: '50% 50%', sizes: '100vw' })"
+  },
+  "geste-figues": {
+    "nom": "geste-figues",
+    "source": "recu/etalonne/tranchage-figues-qualite-optimum.jpg",
+    "role": "galerie",
+    "alt": "Figues tranchées au coupe-pâte sur le plan de travail en bois",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "12d3241534a9dbca",
+    "ratio": "3:2",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "56% 51%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 96.9,
+      "h": 97.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.09,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1360
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "geste-figues-1024.webp",
+      "geste-figues-1168.webp",
+      "geste-figues-1600.webp"
+    ],
+    "poids": {
+      "geste-figues-1024.webp": 80726,
+      "geste-figues-1168.webp": 96712,
+      "geste-figues-1600.webp": 158496
+    },
+    "media": "c.media({ nom: 'geste-figues', alt: \"Figues tranchées au coupe-pâte sur le plan de travail en bois\", cadrage: '56% 51%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "ble-recolte": {
+    "nom": "ble-recolte",
+    "source": "recu/etalonne/recolte-ble.jpg",
+    "role": "galerie",
+    "alt": "Épis de blé mûrs fraîchement récoltés",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "7c92e381ece5eb5f",
+    "ratio": "3:2",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "56% 52%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "ble-recolte-1024.webp",
+      "ble-recolte-1168.webp",
+      "ble-recolte-1600.webp"
+    ],
+    "poids": {
+      "ble-recolte-1024.webp": 284294,
+      "ble-recolte-1168.webp": 306572,
+      "ble-recolte-1600.webp": 404450
+    },
+    "media": "c.media({ nom: 'ble-recolte', alt: \"Épis de blé mûrs fraîchement récoltés\", cadrage: '56% 52%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "vitrine-fournil": {
+    "nom": "vitrine-fournil",
+    "source": "recu/etalonne/peut-nous-voir-travailler.jpg",
+    "role": "galerie",
+    "alt": "Les boulangers au travail, vus à travers la vitrine du fournil",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "0ee78ce138206d5f",
+    "ratio": "3:2",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "40% 40%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.12,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.01,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1335
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "vitrine-fournil-1024.webp",
+      "vitrine-fournil-1168.webp",
+      "vitrine-fournil-1600.webp"
+    ],
+    "poids": {
+      "vitrine-fournil-1024.webp": 56260,
+      "vitrine-fournil-1168.webp": 66668,
+      "vitrine-fournil-1600.webp": 102152
+    },
+    "media": "c.media({ nom: 'vitrine-fournil', alt: \"Les boulangers au travail, vus à travers la vitrine du fournil\", cadrage: '40% 40%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "epi-vert": {
+    "nom": "epi-vert",
+    "source": "recu/etalonne/partenaires-panisfaire.jpg",
+    "role": "vignette",
+    "alt": "Épi de blé encore vert, en gros plan",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "34e81e5bc3706e6c",
+    "ratio": "3:4",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "38% 52%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 79.2,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.4,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.08,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.04,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "epi-vert-640.webp",
+      "epi-vert-800.webp"
+    ],
+    "poids": {
+      "epi-vert-640.webp": 64376,
+      "epi-vert-800.webp": 83880
+    },
+    "media": "c.media({ nom: 'epi-vert', alt: \"Épi de blé encore vert, en gros plan\", cadrage: '38% 52%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 4' })"
+  },
+  "mains-farine": {
+    "nom": "mains-farine",
+    "source": "recu/etalonne/artisans-boulangers-biologiques.jpg",
+    "role": "vignette",
+    "alt": "Mains qui versent l'eau dans la fontaine de farine",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "960e2440c84296cd",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 58%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 88.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.1,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.01,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 259,
+      "top": 0,
+      "width": 1440,
+      "height": 1080,
+      "source": [
+        1920,
+        1080
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "compression visible"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "mains-farine-640.webp",
+      "mains-farine-800.webp"
+    ],
+    "poids": {
+      "mains-farine-640.webp": 30520,
+      "mains-farine-800.webp": 40280
+    },
+    "media": "c.media({ nom: 'mains-farine', alt: \"Mains qui versent l'eau dans la fontaine de farine\", cadrage: '50% 58%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "p-graines": {
+    "nom": "p-graines",
+    "source": "recu/etalonne/pain-campagne-graines.jpg",
+    "role": "produit",
+    "alt": "Pain de campagne aux graines tranché, mie parsemée de graines",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "2c32b8aaa187d766",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "50% 40%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 91.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.3,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 210,
+      "top": 0,
+      "width": 1500,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "p-graines-480.webp",
+      "p-graines-800.webp",
+      "p-graines-1200.webp"
+    ],
+    "poids": {
+      "p-graines-480.webp": 43316,
+      "p-graines-800.webp": 106568,
+      "p-graines-1200.webp": 203002
+    },
+    "media": "c.media({ nom: 'p-graines', alt: \"Pain de campagne aux graines tranché, mie parsemée de graines\", cadrage: '50% 40%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-semi-complet": {
+    "nom": "p-semi-complet",
+    "source": "recu/etalonne/pain-campagne-semi-complet.jpg",
+    "role": "produit",
+    "alt": "Pain de campagne semi-complet entamé, tranches à la mie brune",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "41348a38dc71e0e0",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "50% 44%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.12,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.1,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 470,
+      "top": 0,
+      "width": 1500,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "p-semi-complet-480.webp",
+      "p-semi-complet-800.webp",
+      "p-semi-complet-1200.webp"
+    ],
+    "poids": {
+      "p-semi-complet-480.webp": 45540,
+      "p-semi-complet-800.webp": 119858,
+      "p-semi-complet-1200.webp": 233766
+    },
+    "media": "c.media({ nom: 'p-semi-complet', alt: \"Pain de campagne semi-complet entamé, tranches à la mie brune\", cadrage: '50% 44%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-brioche-huile": {
+    "nom": "p-brioche-huile",
+    "source": "recu/etalonne/pain-campagne-brioche-huile.jpg",
+    "role": "produit",
+    "alt": "Pains de campagne briochés à l'huile, moulés et tranchés",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "2a8167b92c480251",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "54% 43%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 2000,
+      "source": [
+        2000,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "p-brioche-huile-480.webp",
+      "p-brioche-huile-800.webp",
+      "p-brioche-huile-1200.webp"
+    ],
+    "poids": {
+      "p-brioche-huile-480.webp": 59242,
+      "p-brioche-huile-800.webp": 143130,
+      "p-brioche-huile-1200.webp": 269574
+    },
+    "media": "c.media({ nom: 'p-brioche-huile', alt: \"Pains de campagne briochés à l'huile, moulés et tranchés\", cadrage: '54% 43%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-noix-figues": {
+    "nom": "p-noix-figues",
+    "source": "recu/etalonne/pain-campagne-noix-figues.jpg",
+    "role": "produit",
+    "alt": "Tranche de pain aux noix, figues et raisins",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "908b065b3348da08",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "48% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 230,
+      "width": 1500,
+      "height": 1500,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "p-noix-figues-480.webp",
+      "p-noix-figues-800.webp",
+      "p-noix-figues-1200.webp"
+    ],
+    "poids": {
+      "p-noix-figues-480.webp": 57268,
+      "p-noix-figues-800.webp": 124934,
+      "p-noix-figues-1200.webp": 217924
+    },
+    "media": "c.media({ nom: 'p-noix-figues', alt: \"Tranche de pain aux noix, figues et raisins\", cadrage: '48% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-meteil": {
+    "nom": "p-meteil",
+    "source": "recu/etalonne/meteil-seigle-froment.jpg",
+    "role": "produit",
+    "alt": "Méteil seigle et froment coupé en deux, croûte très cuite",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "3408b90ef9fec2b3",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "50% 35%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 87.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.43,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 310,
+      "top": 0,
+      "width": 1500,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "p-meteil-480.webp",
+      "p-meteil-800.webp",
+      "p-meteil-1200.webp"
+    ],
+    "poids": {
+      "p-meteil-480.webp": 56862,
+      "p-meteil-800.webp": 145134,
+      "p-meteil-1200.webp": 283474
+    },
+    "media": "c.media({ nom: 'p-meteil', alt: \"Méteil seigle et froment coupé en deux, croûte très cuite\", cadrage: '50% 35%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-sechskorn": {
+    "nom": "p-sechskorn",
+    "source": "recu/etalonne/sechskornbrot-pain-seigle-6.jpg",
+    "role": "produit",
+    "alt": "Sechskornbrot, pains moulés couverts de graines",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "86dc67b52c0b192c",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "52% 48%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 2000,
+      "source": [
+        2000,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "p-sechskorn-480.webp",
+      "p-sechskorn-800.webp",
+      "p-sechskorn-1200.webp"
+    ],
+    "poids": {
+      "p-sechskorn-480.webp": 78304,
+      "p-sechskorn-800.webp": 191442,
+      "p-sechskorn-1200.webp": 301616
+    },
+    "media": "c.media({ nom: 'p-sechskorn', alt: \"Sechskornbrot, pains moulés couverts de graines\", cadrage: '52% 48%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-petit-epeautre": {
+    "nom": "p-petit-epeautre",
+    "source": "recu/etalonne/petit-epeautre-pur.jpg",
+    "role": "produit",
+    "alt": "Pain de petit-épeautre pur, entier et entamé",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "a6d99d9726149a13",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "50% 27%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 75
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.52,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 210,
+      "top": 0,
+      "width": 1500,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "p-petit-epeautre-480.webp",
+      "p-petit-epeautre-800.webp",
+      "p-petit-epeautre-1200.webp"
+    ],
+    "poids": {
+      "p-petit-epeautre-480.webp": 61386,
+      "p-petit-epeautre-800.webp": 160842,
+      "p-petit-epeautre-1200.webp": 269030
+    },
+    "media": "c.media({ nom: 'p-petit-epeautre', alt: \"Pain de petit-épeautre pur, entier et entamé\", cadrage: '50% 27%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-riz-sarrasin": {
+    "nom": "p-riz-sarrasin",
+    "source": "recu/etalonne/pain-riz-sarrasin-naturellement.jpg",
+    "role": "produit",
+    "alt": "Pain riz-sarrasin coupé, mie claire et fondante",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "4f399a972446bcda",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "55% 51%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 2000,
+      "source": [
+        2000,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "p-riz-sarrasin-480.webp",
+      "p-riz-sarrasin-800.webp",
+      "p-riz-sarrasin-1200.webp"
+    ],
+    "poids": {
+      "p-riz-sarrasin-480.webp": 61814,
+      "p-riz-sarrasin-800.webp": 154376,
+      "p-riz-sarrasin-1200.webp": 252304
+    },
+    "media": "c.media({ nom: 'p-riz-sarrasin', alt: \"Pain riz-sarrasin coupé, mie claire et fondante\", cadrage: '55% 51%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-boule": {
+    "nom": "p-boule",
+    "source": "recu/etalonne/boule-pain-campagne-nature.jpg",
+    "role": "produit",
+    "alt": "Boule de campagne nature farinée et grignée",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "9ba87971e8e78069",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "48% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 2000,
+      "source": [
+        2000,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "p-boule-480.webp",
+      "p-boule-800.webp",
+      "p-boule-1200.webp"
+    ],
+    "poids": {
+      "p-boule-480.webp": 84404,
+      "p-boule-800.webp": 212400,
+      "p-boule-1200.webp": 300924
+    },
+    "media": "c.media({ nom: 'p-boule', alt: \"Boule de campagne nature farinée et grignée\", cadrage: '48% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-brioche": {
+    "nom": "p-brioche",
+    "source": "recu/etalonne/brioche-levain-2.jpg",
+    "role": "produit",
+    "alt": "Brioches au levain dorées sur la grille",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "f113a6fa65acdf2a",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "57% 61%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 119,
+      "top": 0,
+      "width": 1748,
+      "height": 1748,
+      "source": [
+        1867,
+        1748
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "p-brioche-480.webp",
+      "p-brioche-800.webp",
+      "p-brioche-1200.webp"
+    ],
+    "poids": {
+      "p-brioche-480.webp": 49000,
+      "p-brioche-800.webp": 105680,
+      "p-brioche-1200.webp": 180076
+    },
+    "media": "c.media({ nom: 'p-brioche', alt: \"Brioches au levain dorées sur la grille\", cadrage: '57% 61%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-cantuccini": {
+    "nom": "p-cantuccini",
+    "source": "recu/etalonne/croquant-cantuccini-italie-se.jpg",
+    "role": "produit",
+    "alt": "Cantuccini aux amandes, tranchés en biais",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "8547c4c3b8d5d48f",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "54% 52%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 96.8,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 90,
+      "width": 1515,
+      "height": 1515,
+      "source": [
+        1515,
+        1605
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "p-cantuccini-480.webp",
+      "p-cantuccini-800.webp",
+      "p-cantuccini-1200.webp"
+    ],
+    "poids": {
+      "p-cantuccini-480.webp": 68010,
+      "p-cantuccini-800.webp": 166028,
+      "p-cantuccini-1200.webp": 296660
+    },
+    "media": "c.media({ nom: 'p-cantuccini', alt: \"Cantuccini aux amandes, tranchés en biais\", cadrage: '54% 52%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-seigle-choco": {
+    "nom": "p-seigle-choco",
+    "source": "recu/etalonne/biscuits.jpg",
+    "role": "produit",
+    "alt": "Biscuits ronds bruns du fournil, en tas",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "4ea8b1f7764fb244",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "50% 38%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.05,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 388,
+      "top": 0,
+      "width": 1264,
+      "height": 1264,
+      "source": [
+        2000,
+        1264
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "p-seigle-choco-480.webp",
+      "p-seigle-choco-800.webp",
+      "p-seigle-choco-1200.webp"
+    ],
+    "poids": {
+      "p-seigle-choco-480.webp": 50516,
+      "p-seigle-choco-800.webp": 108292,
+      "p-seigle-choco-1200.webp": 179868
+    },
+    "media": "c.media({ nom: 'p-seigle-choco', alt: \"Biscuits ronds bruns du fournil, en tas\", cadrage: '50% 38%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "logo-clair": {
+    "nom": "logo-clair",
+    "source": "recu/site/panisfaire-recu/logo-clair.png",
+    "role": "logo",
+    "alt": "Panisfaire, boulangerie artisanale biologique et locale",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "17b7ca55e5e63b8e",
+    "ratio": null,
+    "largeurs": [
+      240
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-clair-240.webp"
+    ],
+    "poids": {
+      "logo-clair-240.webp": 15446
+    },
+    "media": "c.media({ nom: 'logo-clair', alt: \"Panisfaire, boulangerie artisanale biologique et locale\", sizes: '240px' })"
+  },
+  "logo-ab": {
+    "nom": "logo-ab",
+    "source": "recu/site/panisfaire-recu/logo-ab-francais-europeen.jpg",
+    "role": "logo",
+    "alt": "Logo AB et logo bio européen, certifié par Certipaq Bio FR-BIO-09",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "147f908e0f943ada",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-ab-240.webp",
+      "logo-ab-480.webp"
+    ],
+    "poids": {
+      "logo-ab-240.webp": 5770,
+      "logo-ab-480.webp": 12256
+    },
+    "media": "c.media({ nom: 'logo-ab', alt: \"Logo AB et logo bio européen, certifié par Certipaq Bio FR-BIO-09\", sizes: '240px' })"
+  },
+  "grok/fournil-ouverture": {
+    "nom": "grok/fournil-ouverture",
+    "source": "recu/grok/fournil-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Champ de blé mûr au lever du jour, entre les haies du bocage",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "9bec402a30b4360f",
+    "ratio": null,
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "49% 53%"
+    },
+    "cadrage": "52% 48%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.51,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.13,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,11 fois (source de 1728 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/fournil-ouverture-640.webp",
+      "grok/fournil-ouverture-1280.webp",
+      "grok/fournil-ouverture-1920.webp",
+      "grok/fournil-ouverture-mobile-640.webp",
+      "grok/fournil-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/fournil-ouverture-640.webp": 39680,
+      "grok/fournil-ouverture-1280.webp": 130692,
+      "grok/fournil-ouverture-1920.webp": 209562,
+      "grok/fournil-ouverture-mobile-640.webp": 112166,
+      "grok/fournil-ouverture-mobile-1080.webp": 245198
+    },
+    "media": "c.media({ nom: 'grok/fournil-ouverture', alt: \"Champ de blé mûr au lever du jour, entre les haies du bocage\", cadrage: '52% 48%', cadrageMobile: '49% 53%', sizes: '100vw', priorite: true })"
+  },
+  "grok/champ": {
+    "nom": "grok/champ",
+    "source": "recu/grok/champ.jpg",
+    "role": "galerie",
+    "alt": "Épis de blé mûrs au soleil du soir, haie bocagère en arrière-plan",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "412f3e551c8cd6b2",
+    "ratio": "3:2",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "54% 42%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.05,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.02,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/champ-1024.webp",
+      "grok/champ-1168.webp",
+      "grok/champ-1600.webp"
+    ],
+    "poids": {
+      "grok/champ-1024.webp": 90588,
+      "grok/champ-1168.webp": 110020,
+      "grok/champ-1600.webp": 166282
+    },
+    "media": "c.media({ nom: 'grok/champ', alt: \"Épis de blé mûrs au soleil du soir, haie bocagère en arrière-plan\", cadrage: '54% 42%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "grok/meule": {
+    "nom": "grok/meule",
+    "source": "recu/grok/meule.jpg",
+    "role": "galerie",
+    "alt": "Farine fraîchement moulue sur une planche, à côté de grains de blé",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "c404b4aed201a45e",
+    "ratio": "3:2",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "49% 54%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.01,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/meule-1024.webp",
+      "grok/meule-1168.webp",
+      "grok/meule-1600.webp"
+    ],
+    "poids": {
+      "grok/meule-1024.webp": 102212,
+      "grok/meule-1168.webp": 124284,
+      "grok/meule-1600.webp": 185472
+    },
+    "media": "c.media({ nom: 'grok/meule', alt: \"Farine fraîchement moulue sur une planche, à côté de grains de blé\", cadrage: '49% 54%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "grok/levain": {
+    "nom": "grok/levain",
+    "source": "recu/grok/levain.jpg",
+    "role": "section-fond",
+    "alt": "Bocal de levain naturel plein de bulles sur le plan de travail fariné",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "f8d189aa3d8d0fc5",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 55%"
+    },
+    "cadrage": "31% 55%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 93.8,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.36,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "droite",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/levain-640.webp",
+      "grok/levain-1280.webp",
+      "grok/levain-1920.webp",
+      "grok/levain-2560.webp",
+      "grok/levain-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/levain-640.webp": 33396,
+      "grok/levain-1280.webp": 104008,
+      "grok/levain-1920.webp": 169130,
+      "grok/levain-2560.webp": 234516,
+      "grok/levain-mobile-640.webp": 71542
+    },
+    "media": "c.media({ nom: 'grok/levain', alt: \"Bocal de levain naturel plein de bulles sur le plan de travail fariné\", cadrage: '31% 55%', cadrageMobile: '50% 55%', sizes: '100vw' })"
+  },
+  "grok/faconnage": {
+    "nom": "grok/faconnage",
+    "source": "recu/grok/faconnage.jpg",
+    "role": "galerie",
+    "alt": "Mains d'un boulanger qui façonnent une boule de pâte crue sur le plan fariné",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "d5b65d413ab26ab7",
+    "ratio": "3:2",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "48% 47%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.07,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.02,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/faconnage-1024.webp",
+      "grok/faconnage-1168.webp",
+      "grok/faconnage-1600.webp"
+    ],
+    "poids": {
+      "grok/faconnage-1024.webp": 80906,
+      "grok/faconnage-1168.webp": 97482,
+      "grok/faconnage-1600.webp": 145426
+    },
+    "media": "c.media({ nom: 'grok/faconnage', alt: \"Mains d'un boulanger qui façonnent une boule de pâte crue sur le plan fariné\", cadrage: '48% 47%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "grok/sel": {
+    "nom": "grok/sel",
+    "source": "recu/grok/sel.jpg",
+    "role": "galerie",
+    "alt": "Marais salant au soir, petit tas de sel gris au bord d'un œillet",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "13570cfb96c2462e",
+    "ratio": "3:2",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "47% 34%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.08,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.05,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/sel-1024.webp",
+      "grok/sel-1168.webp",
+      "grok/sel-1600.webp"
+    ],
+    "poids": {
+      "grok/sel-1024.webp": 81424,
+      "grok/sel-1168.webp": 98004,
+      "grok/sel-1600.webp": 146764
+    },
+    "media": "c.media({ nom: 'grok/sel', alt: \"Marais salant au soir, petit tas de sel gris au bord d'un œillet\", cadrage: '47% 34%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "grok/pros-ouverture": {
+    "nom": "grok/pros-ouverture",
+    "source": "recu/grok/pros-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Passe de cuisine d'un restaurant d'entreprise, corbeilles à pain en lin prêtes",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "c433675dabde36c4",
+    "ratio": null,
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "48% 68%"
+    },
+    "cadrage": "58% 52%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.13,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.07,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.04,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,11 fois (source de 1728 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/pros-ouverture-640.webp",
+      "grok/pros-ouverture-1280.webp",
+      "grok/pros-ouverture-1920.webp",
+      "grok/pros-ouverture-mobile-640.webp",
+      "grok/pros-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/pros-ouverture-640.webp": 29562,
+      "grok/pros-ouverture-1280.webp": 89534,
+      "grok/pros-ouverture-1920.webp": 144656,
+      "grok/pros-ouverture-mobile-640.webp": 67476,
+      "grok/pros-ouverture-mobile-1080.webp": 136602
+    },
+    "media": "c.media({ nom: 'grok/pros-ouverture', alt: \"Passe de cuisine d'un restaurant d'entreprise, corbeilles à pain en lin prêtes\", cadrage: '58% 52%', cadrageMobile: '48% 68%', sizes: '100vw', priorite: true })"
+  },
+  "grok/epicerie": {
+    "nom": "grok/epicerie",
+    "source": "recu/grok/epicerie.jpg",
+    "role": "galerie",
+    "alt": "Étagères d'épicerie : miel, confitures, sacs de farine et œufs",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "7fb335dce5886716",
+    "ratio": "3:2",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "40% 49%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 96.9,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/epicerie-1024.webp",
+      "grok/epicerie-1168.webp",
+      "grok/epicerie-1600.webp"
+    ],
+    "poids": {
+      "grok/epicerie-1024.webp": 86486,
+      "grok/epicerie-1168.webp": 102062,
+      "grok/epicerie-1600.webp": 153546
+    },
+    "media": "c.media({ nom: 'grok/epicerie', alt: \"Étagères d'épicerie : miel, confitures, sacs de farine et œufs\", cadrage: '40% 49%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "grok/page-404": {
+    "nom": "grok/page-404",
+    "source": "recu/grok/page-404.jpg",
+    "role": "404",
+    "alt": "Panier de pousse vide et fariné, la pâte est déjà partie",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "286036d91cc300f3",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": null,
+    "cadrage": "63% 67%",
+    "sujet": {
+      "x": 21.9,
+      "y": 33.3,
+      "l": 78.1,
+      "h": 55.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.78,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.42,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.16,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.13,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "haut",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/page-404-640.webp",
+      "grok/page-404-1280.webp",
+      "grok/page-404-1920.webp"
+    ],
+    "poids": {
+      "grok/page-404-640.webp": 20038,
+      "grok/page-404-1280.webp": 60890,
+      "grok/page-404-1920.webp": 100466
+    },
+    "media": "c.media({ nom: 'grok/page-404', alt: \"Panier de pousse vide et fariné, la pâte est déjà partie\", cadrage: '63% 67%', sizes: '100vw', ratio: '16 / 9' })"
+  },
+  "logo-circuit": {
+    "nom": "logo-circuit",
+    "source": "recu/site/panisfaire-recu/circuitcourt-territoire-sans-fond.png",
+    "role": "logo",
+    "alt": "Label Circuit court et territoire durable",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "e86c8f3c345312f5",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-circuit-240.webp",
+      "logo-circuit-480.webp"
+    ],
+    "poids": {
+      "logo-circuit-240.webp": 8048,
+      "logo-circuit-480.webp": 21246
+    },
+    "media": "c.media({ nom: 'logo-circuit', alt: \"Label Circuit court et territoire durable\", sizes: '240px' })"
+  }
+}

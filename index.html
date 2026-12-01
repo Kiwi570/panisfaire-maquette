@@ -1,0 +1,607 @@
+<!doctype html>
+<html lang="fr" data-v="1" data-curseur>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Panisfaire : boulangerie bio au levain à Grandchamp-des-Fontaines</title>
+<meta name="description" content="Pains au levain naturel, farines bio de Loire-Atlantique et de Vendée, sel de Guérande. Au fournil de Grandchamp-des-Fontaines et sur six marchés autour de l’Erdre.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://panisfaire-maquette.vercel.app/">
+<style>:root{--fond:#F6F0E4;--texte:#2A1E16;--voile-fond:#2A1E16;--ouverture-fond:#2A1E16;--menu-fond:#F6F0E4}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<script>(function(){var D={"f":[1,2,3,5],"j":{"0":"dimanche","1":"lundi","2":"mardi","3":"mercredi","4":"jeudi","5":"vendredi","6":"samedi"},"m":{"2":["Sucé-sur-Erdre"],"5":["Nort-sur-Erdre","La Chapelle-sur-Erdre"],"6":["Nantes, Saint-Joseph-de-Porterie"]},"t":{"ouvert":"Fournil ouvert jusqu’à 19 h","bientot":"Fournil ouvert ce soir dès 16 h 30","demain":"Le fournil vous attend demain dès 16 h 30","plusTard":"Le fournil vous attend {jour} dès 16 h 30","ferie":"Jour férié : appelez le fournil pour les horaires","marcheMatin":"Ce matin au marché de {ville}"}};
+function paris(){var p={};new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Paris',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23',weekday:'short'}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});var wd={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[p.weekday];return{a:+p.year,mo:+p.month,d:+p.day,h:+p.hour,mi:+p.minute,j:wd}}
+function paques(a){var b=a%19,c=Math.floor(a/100),d=a%100,e=Math.floor(c/4),f=c%4,g=Math.floor((c+8)/25),h=Math.floor((c-g+1)/3),i=(19*b+c-e-h+15)%30,k=Math.floor(d/4),l=d%4,m=(32+2*f+2*k-i-l)%7,n=Math.floor((b+11*i+22*m)/451),mo=Math.floor((i+m-7*n+114)/31),j=((i+m-7*n+114)%31)+1;return Date.UTC(a,mo-1,j)}
+function ferie(t){var x=Date.UTC(t.a,t.mo-1,t.d),fixes=['1-1','5-1','5-8','7-14','8-15','11-1','11-11','12-25'];if(fixes.indexOf(t.mo+'-'+t.d)>=0)return true;var p=paques(t.a),jr=864e5;return [1,39,50].some(function(n){return x===p+n*jr})}
+window.panisJour=function(){return paris().j};
+window.panisStatut=function(el){if(!el)return;var t=paris(),m=t.h*60+t.mi,s='',ouvert=false,fo=D.f.indexOf(t.j)>=0;
+if(ferie(t)){s=D.t.ferie}else if(fo&&m>=990&&m<1140){s=D.t.ouvert;ouvert=true}else if(D.m[t.j]&&m<780){s=D.t.marcheMatin.replace('{ville}',D.m[t.j][0])}else if(fo&&m<990){s=D.t.bientot}else{for(var k=1;k<8;k++){var n=(t.j+k)%7;if(D.f.indexOf(n)>=0){s=k===1?D.t.demain:D.t.plusTard.replace('{jour}',D.j[n]);break}}}
+var tx=el.querySelector('[data-statut-texte]');if(tx&&s)tx.textContent=s;el.classList.toggle('statut--ouvert',ouvert)};})();</script>
+<link rel="preload" href="/assets/polices/fraunces-latin-soft-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#F6F0E4">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Panisfaire">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Panisfaire : boulangerie bio au levain à Grandchamp-des-Fontaines">
+<meta property="og:description" content="Pains au levain naturel, farines bio de Loire-Atlantique et de Vendée, sel de Guérande. Au fournil de Grandchamp-des-Fontaines et sur six marchés autour de l’Erdre.">
+<meta property="og:url" content="https://panisfaire-maquette.vercel.app/">
+<meta property="og:image" content="https://panisfaire-maquette.vercel.app/assets/partage/accueil-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Panisfaire, ma boulangerie grandeur Nature : miches au levain dans le four">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Bakery","name":"Panisfaire","description":"Boulangerie artisanale biologique et locale : pains au levain naturel, farines bio de Loire-Atlantique et de Vendée.","telephone":"+33 2 40 77 65 32","email":"contact@panisfaire.fr","address":{"@type":"PostalAddress","streetAddress":"29, avenue du Général de Gaulle","postalCode":"44119","addressLocality":"Grandchamp-des-Fontaines","addressCountry":"FR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Friday"],"opens":"16:30","closes":"19:00"}],"sameAs":["https://www.facebook.com/Panisfaire-ma-boulangerie-grandeur-nature-110432666974107"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/repere.svg" alt="" width="54" height="72"><span data-voile-libelle>Accueil</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <span class="ouverture-chute"><img class="ouverture-logo" src="/assets/images/repere.svg" alt="" width="96" height="127" data-ouverture-objet></span>
+  <span class="ouverture-ombre"></span>
+  <p class="ouverture-nom">Panisfaire</p>
+  <p class="ouverture-ligne">Boulangerie bio au levain</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" data-libelle="Accueil" aria-label="Panisfaire, retour à l’accueil" aria-current="page">
+      <img src="/assets/images/repere.svg" alt="" width="30" height="40"><span>Panisfaire</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/pains" data-libelle="Nos pains">Nos pains</a></li><li><a href="/marches" data-libelle="Marchés et commande">Marchés et commande</a></li><li><a href="/fournil" data-libelle="Le fournil">Le fournil</a></li><li><a href="/professionnels" data-libelle="Professionnels">Professionnels</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/marches#commander" data-libelle="Marchés et commande">Commander</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil" aria-current="page">Accueil</a></li><li style="--i:1"><a href="/pains" class="menu-lien" data-libelle="Nos pains">Nos pains</a></li><li style="--i:2"><a href="/marches" class="menu-lien" data-libelle="Marchés et commande">Marchés et commande</a></li><li style="--i:3"><a href="/fournil" class="menu-lien" data-libelle="Le fournil">Le fournil</a></li><li style="--i:4"><a href="/professionnels" class="menu-lien" data-libelle="Professionnels">Professionnels</a></li><li style="--i:5"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p class="menu-actions"><a class="bouton" href="/marches#commander" data-libelle="Marchés et commande">Commander</a> <a class="bouton bouton--contour" href="tel:+33240776532">Appeler 02 40 77 65 32</a></p>
+  <p class="menu-adresse">29, avenue du Général de Gaulle, 44119 Grandchamp-des-Fontaines<br>Fournil ouvert lundi, mardi, mercredi et vendredi, de 16 h 30 à 19 h.</p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="hero" id="debut">
+  <div class="hero-photo" style="background-image:url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA0JCgsKCA0LCgsODg0PEyAVExISEyccHhcgLikxMC4pLSwzOko+MzZGNywtQFdBRkxOUlNSMj5aYVpQYEpRUk//2wBDAQ4ODhMREyYVFSZPNS01T09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0//wAARCAAOABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwBl1qHiC9kMM2rxRqoycIFB+nrWUYL+5u2MmpTzwxDB29c+nXFdBbWljrNq81ubm32naV3ZGfoc1UvNBvbJWeO7jeNl7qVYD8M1ztSavc3i4Xs0JBp93JplxLYX00csKmUI2AGA7fWiqljDKEldLhwVU9SetFYRbV09TeUU9Vof/9k=)">
+    <figure class="media hero-media" data-effet="four" style="--cadrage:46% 45%;--cadrage-mobile:52% 41%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/ouverture-four-mobile-640.webp 640w, /assets/images/ouverture-four-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/ouverture-four-1280.webp" srcset="/assets/images/ouverture-four-640.webp 640w, /assets/images/ouverture-four-1280.webp 1280w, /assets/images/ouverture-four-1920.webp 1920w" sizes="100vw" alt="Miches au levain grignées qui finissent de cuire dans le four du fournil" width="1280" height="720" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure>
+    <span class="hero-chaleur" aria-hidden="true" data-effet="chaleur"></span>
+    <span class="hero-cible" data-iris-centre aria-hidden="true"></span>
+  </div>
+  <div class="hero-texte conteneur">
+    <p class="surtitre masque-ecran-tres-bas" data-anime>Boulangerie bio au levain · Grandchamp-des-Fontaines</p>
+    <h1 class="hero-titre" data-anime="lignes"><span class="hero-l1">Ma boulangerie</span> <span class="hero-l2">grandeur <em>Nature</em></span></h1>
+    <p class="hero-intro masque-ecran-bas" data-anime>Des pains au levain naturel, des farines bio de Loire-Atlantique et de Vendée, du sel de Guérande. Pétris au fournil, vendus au fournil et sur les marchés de l’Erdre.</p>
+    <p class="actions" data-anime>
+      <a class="bouton" href="#semaine" data-action-principale data-survol="magnetique">Où trouver le pain</a>
+      <a href="/marches#commander" class="bouton bouton--contour bouton--clair" data-libelle="Marchés et commande">Commander en ligne</a>
+    </p>
+    <p class="hero-statut"><span class="statut statut--clair" data-statut data-info-cle><span class="statut-point" aria-hidden="true"></span><span data-statut-texte>Fournil ouvert lundi, mardi, mercredi et vendredi, de 16 h 30 à 19 h.</span></span><script>window.panisStatut&&panisStatut(document.currentScript.previousElementSibling)</script></p>
+  </div>
+</section>
+<section class="promesse" id="promesse">
+  <div class="conteneur">
+    <h2 class="surtitre" data-anime>Ce qu’il y a dans nos pains</h2>
+    <blockquote class="promesse-citation">
+      <p data-anime="mots">Moins de sel, moins de sucre, moins de gluten, mais toujours plus de gourmandises !</p>
+      <footer data-anime>Roland et Christophe, boulangers</footer>
+    </blockquote>
+    <ul class="trois" data-anime="cascade">
+      <li class="trois-item trois-item--levain">
+        <div class="trois-visuel bulles" data-effet="levain" data-visuel aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+        <h3>Le levain naturel</h3><p>Fait maison au fournil, il fait lever tous nos pains, en prenant son temps.</p>
+      </li>
+      <li class="trois-item">
+        <figure class="media trois-media" style="--cadrage:56% 52%">
+  <picture>
+    <img src="/assets/images/ble-recolte-1600.webp" srcset="/assets/images/ble-recolte-1024.webp 1024w, /assets/images/ble-recolte-1168.webp 1168w, /assets/images/ble-recolte-1600.webp 1600w" sizes="(max-width: 760px) 40vw, 14vw" alt="Épis de blé mûrs fraîchement récoltés" width="1600" height="1066" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <h3>Le blé bio d’ici</h3><p>Des farines bio de Loire-Atlantique et de Vendée, sans OGM ni intrants chimiques, de la culture à la mouture.</p>
+      </li>
+      <li class="trois-item">
+        <figure class="media trois-media" data-grok style="--cadrage:47% 34%">
+  <picture>
+    <img src="/assets/images/grok/sel-1600.webp" srcset="/assets/images/grok/sel-1024.webp 1024w, /assets/images/grok/sel-1168.webp 1168w, /assets/images/grok/sel-1600.webp 1600w" sizes="(max-width: 760px) 40vw, 14vw" alt="Marais salant au soir, petit tas de sel gris au bord d&#39;un œillet" width="1600" height="1067" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+        <h3>Le sel de Guérande</h3><p>Sel marin IGP de Guérande, de Saint-Molf, et une eau nano-filtrée.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="vitrine" id="vitrine" data-vitrine>
+  <div class="conteneur vitrine-tete">
+    <div>
+      <p class="surtitre" data-anime>La vitrine</p>
+      <h2 class="titre-section" data-anime="lignes">Neuf pains, une brioche, <em>des biscuits</em></h2>
+    </div>
+    <div>
+      <p data-anime>Une gamme courte, au levain naturel, qui ne limite pas la gourmandise.</p>
+      <p data-anime><a href="/pains#catalogue" class="lien-fleche" data-libelle="Nos pains">Voir les douze recettes</a></p>
+    </div>
+  </div>
+  <div class="vitrine-fenetre" tabindex="0" role="region" aria-label="Vitrine des pains, faites glisser" data-galerie>
+    <ul class="vitrine-piste" data-effet="vitrine">
+      <li class="pain" data-fx="vitesse" data-fx-force="2">
+        <a class="pain-lien" href="/pains#pain-graines" data-libelle="Nos pains">
+          <figure class="media pain-media" style="--cadrage:50% 40%">
+  <picture>
+    <img src="/assets/images/p-graines-1200.webp" srcset="/assets/images/p-graines-480.webp 480w, /assets/images/p-graines-800.webp 800w, /assets/images/p-graines-1200.webp 1200w" sizes="(max-width: 760px) 70vw, 24vw" alt="Pain de campagne aux graines tranché, mie parsemée de graines" width="1200" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="pain-cat">Pains de campagne</span>
+          <h3>Campagne aux graines</h3>
+          <p>Lin, courge et tournesol : des arômes grillés, une mie entre croquant et moelleux. Le pain à tout faire.</p>
+        </a>
+      </li><li class="pain" data-fx="vitesse" data-fx-force="2">
+        <a class="pain-lien" href="/pains#pain-semi-complet" data-libelle="Nos pains">
+          <figure class="media pain-media" style="--cadrage:50% 44%">
+  <picture>
+    <img src="/assets/images/p-semi-complet-1200.webp" srcset="/assets/images/p-semi-complet-480.webp 480w, /assets/images/p-semi-complet-800.webp 800w, /assets/images/p-semi-complet-1200.webp 1200w" sizes="(max-width: 760px) 70vw, 24vw" alt="Pain de campagne semi-complet entamé, tranches à la mie brune" width="1200" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="pain-cat">Pains de campagne</span>
+          <h3>Campagne semi-complet</h3>
+          <p>Farine T80 et son de blé : une mie plus brune, un goût franc de céréale.</p>
+        </a>
+      </li><li class="pain" data-fx="vitesse" data-fx-force="2">
+        <a class="pain-lien" href="/pains#pain-brioche-huile" data-libelle="Nos pains">
+          <figure class="media pain-media" style="--cadrage:54% 43%">
+  <picture>
+    <img src="/assets/images/p-brioche-huile-1200.webp" srcset="/assets/images/p-brioche-huile-480.webp 480w, /assets/images/p-brioche-huile-800.webp 800w, /assets/images/p-brioche-huile-1200.webp 1200w" sizes="(max-width: 760px) 70vw, 24vw" alt="Pains de campagne briochés à l&#39;huile, moulés et tranchés" width="1200" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="pain-cat">Pains de campagne</span>
+          <h3>Campagne brioché à l’huile</h3>
+          <p>Huile d’olive fruitée de Calabre et une pointe de sucre de canne : un pain de mie qui reste moelleux. Idéal en croque-monsieur.</p>
+        </a>
+      </li><li class="pain" data-fx="vitesse" data-fx-force="2">
+        <a class="pain-lien" href="/pains#pain-noix-figues" data-libelle="Nos pains">
+          <figure class="media pain-media" style="--cadrage:48% 50%">
+  <picture>
+    <img src="/assets/images/p-noix-figues-1200.webp" srcset="/assets/images/p-noix-figues-480.webp 480w, /assets/images/p-noix-figues-800.webp 800w, /assets/images/p-noix-figues-1200.webp 1200w" sizes="(max-width: 760px) 70vw, 24vw" alt="Tranche de pain aux noix, figues et raisins" width="1200" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="pain-cat">Pains de campagne</span>
+          <h3>Noix, figues, raisins</h3>
+          <p>Noix du Périgord, figues et raisins de Corinthe : le pain d’automne, pour le fromage et le sucré-salé.</p>
+        </a>
+      </li><li class="pain" data-fx="vitesse" data-fx-force="2">
+        <a class="pain-lien" href="/pains#pain-meteil" data-libelle="Nos pains">
+          <figure class="media pain-media" style="--cadrage:50% 35%">
+  <picture>
+    <img src="/assets/images/p-meteil-1200.webp" srcset="/assets/images/p-meteil-480.webp 480w, /assets/images/p-meteil-800.webp 800w, /assets/images/p-meteil-1200.webp 1200w" sizes="(max-width: 760px) 70vw, 24vw" alt="Méteil seigle et froment coupé en deux, croûte très cuite" width="1200" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="pain-cat">Pains de caractère</span>
+          <h3>Méteil seigle et froment</h3>
+          <p>Seigle T150 et froment : un pain de caractère, du terroir ligérien, qui aime les produits de la mer.</p>
+        </a>
+      </li><li class="pain" data-fx="vitesse" data-fx-force="2">
+        <a class="pain-lien" href="/pains#pain-sechskorn" data-libelle="Nos pains">
+          <figure class="media pain-media" style="--cadrage:52% 48%">
+  <picture>
+    <img src="/assets/images/p-sechskorn-1200.webp" srcset="/assets/images/p-sechskorn-480.webp 480w, /assets/images/p-sechskorn-800.webp 800w, /assets/images/p-sechskorn-1200.webp 1200w" sizes="(max-width: 760px) 70vw, 24vw" alt="Sechskornbrot, pains moulés couverts de graines" width="1200" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="pain-cat">Pains de caractère</span>
+          <h3>Sechskornbrot</h3>
+          <p>Le pain aux graines de tradition allemande : lin, courge, tournesol et avoine, jusque sur la croûte.</p>
+        </a>
+      </li><li class="pain" data-fx="vitesse" data-fx-force="2">
+        <a class="pain-lien" href="/pains#pain-petit-epeautre" data-libelle="Nos pains">
+          <figure class="media pain-media" style="--cadrage:50% 27%">
+  <picture>
+    <img src="/assets/images/p-petit-epeautre-1200.webp" srcset="/assets/images/p-petit-epeautre-480.webp 480w, /assets/images/p-petit-epeautre-800.webp 800w, /assets/images/p-petit-epeautre-1200.webp 1200w" sizes="(max-width: 760px) 70vw, 24vw" alt="Pain de petit-épeautre pur, entier et entamé" width="1200" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="pain-cat">Pains de caractère</span>
+          <h3>Petit-épeautre pur</h3>
+          <p>Petit-épeautre semi-complet et son propre levain : un pain très aromatique, qui accompagne le foie gras.</p>
+        </a>
+      </li><li class="pain" data-fx="vitesse" data-fx-force="2">
+        <a class="pain-lien" href="/pains#pain-riz-sarrasin" data-libelle="Nos pains">
+          <figure class="media pain-media" style="--cadrage:55% 51%">
+  <picture>
+    <img src="/assets/images/p-riz-sarrasin-1200.webp" srcset="/assets/images/p-riz-sarrasin-480.webp 480w, /assets/images/p-riz-sarrasin-800.webp 800w, /assets/images/p-riz-sarrasin-1200.webp 1200w" sizes="(max-width: 760px) 70vw, 24vw" alt="Pain riz-sarrasin coupé, mie claire et fondante" width="1200" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="pain-cat">Sans blé</span>
+          <h3>Riz-sarrasin</h3>
+          <p>Farines de riz et de sarrasin, levain de riz : une mie humide et fondante, sans farine de blé.</p>
+        </a>
+      </li><li class="pain" data-fx="vitesse" data-fx-force="2">
+        <a class="pain-lien" href="/pains#pain-brioche" data-libelle="Nos pains">
+          <figure class="media pain-media" style="--cadrage:57% 61%">
+  <picture>
+    <img src="/assets/images/p-brioche-1200.webp" srcset="/assets/images/p-brioche-480.webp 480w, /assets/images/p-brioche-800.webp 800w, /assets/images/p-brioche-1200.webp 1200w" sizes="(max-width: 760px) 70vw, 24vw" alt="Brioches au levain dorées sur la grille" width="1200" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="pain-cat">Brioche et biscuits</span>
+          <h3>Brioche nature au levain</h3>
+          <p>Beurre, œufs frais et sucre de canne, sur levain : moelleuse et de bonne garde, pour le petit-déjeuner ou le goûter.</p>
+        </a>
+      </li><li class="pain" data-fx="vitesse" data-fx-force="2">
+        <a class="pain-lien" href="/pains#pain-cantuccini" data-libelle="Nos pains">
+          <figure class="media pain-media" style="--cadrage:54% 52%">
+  <picture>
+    <img src="/assets/images/p-cantuccini-1200.webp" srcset="/assets/images/p-cantuccini-480.webp 480w, /assets/images/p-cantuccini-800.webp 800w, /assets/images/p-cantuccini-1200.webp 1200w" sizes="(max-width: 760px) 70vw, 24vw" alt="Cantuccini aux amandes, tranchés en biais" width="1200" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="pain-cat">Brioche et biscuits</span>
+          <h3>Cantuccini</h3>
+          <p>Amandes, beurre et sucre de canne complet : le biscuit croquant à l’italienne, fait ici.</p>
+        </a>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="filiere" id="filiere">
+  <div class="conteneur">
+    <div class="filiere-tete">
+      <p class="surtitre" data-anime>Du champ au fournil</p>
+      <h2 class="titre-section" data-anime="lignes">Un pain qui a <em>très peu voyagé</em></h2>
+      <p data-anime>Une filière agri-artisanale : des producteurs bio d’ici, une farine sans additif, un levain maison et un fournil que l’on voit depuis la vitrine.</p>
+    </div>
+    <div class="filiere-etapes">
+      <span class="filiere-fil" aria-hidden="true"><span class="filiere-fil-trace" data-effet="filiere"></span></span>
+      <article class="etape">
+        <figure class="media etape-media" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:54% 42%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/grok/champ-1600.webp" srcset="/assets/images/grok/champ-1024.webp 1024w, /assets/images/grok/champ-1168.webp 1168w, /assets/images/grok/champ-1600.webp 1600w" sizes="(max-width: 560px) 100vw, (max-width: 900px) 50vw, 24vw" alt="Épis de blé mûrs au soleil du soir, haie bocagère en arrière-plan" width="1600" height="1067" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+        <div class="etape-texte">
+          <span class="etape-num" aria-hidden="true">01</span>
+          <h3 data-anime="lignes">Le champ</h3>
+          <p data-anime>Le blé pousse chez les producteurs bio de Grenier Bio d’Ici, en Loire-Atlantique et en Vendée.</p>
+        </div>
+      </article><article class="etape">
+        <figure class="media etape-media" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:49% 54%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/grok/meule-1600.webp" srcset="/assets/images/grok/meule-1024.webp 1024w, /assets/images/grok/meule-1168.webp 1168w, /assets/images/grok/meule-1600.webp 1600w" sizes="(max-width: 560px) 100vw, (max-width: 900px) 50vw, 24vw" alt="Farine fraîchement moulue sur une planche, à côté de grains de blé" width="1600" height="1067" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+        <div class="etape-texte">
+          <span class="etape-num" aria-hidden="true">02</span>
+          <h3 data-anime="lignes">La farine</h3>
+          <p data-anime>Biologique, sans OGM ni intrants chimiques, de la culture à la mouture.</p>
+        </div>
+      </article><article class="etape">
+        <figure class="media etape-media" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:31% 55%;aspect-ratio:4 / 5;--cadrage-mobile:50% 55%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/levain-mobile-640.webp 640w" sizes="(max-width: 560px) 100vw, (max-width: 900px) 50vw, 24vw">
+    <img src="/assets/images/grok/levain-1280.webp" srcset="/assets/images/grok/levain-640.webp 640w, /assets/images/grok/levain-1280.webp 1280w, /assets/images/grok/levain-1920.webp 1920w, /assets/images/grok/levain-2560.webp 2560w" sizes="(max-width: 560px) 100vw, (max-width: 900px) 50vw, 24vw" alt="Bocal de levain naturel plein de bulles sur le plan de travail fariné" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+        <div class="etape-texte">
+          <span class="etape-num" aria-hidden="true">03</span>
+          <h3 data-anime="lignes">Le levain</h3>
+          <p data-anime>Notre levain naturel, fait maison : il donne au pain son goût et sa tenue.</p>
+        </div>
+      </article><article class="etape">
+        <figure class="media etape-media" data-fx="parallaxe" data-fx-force="8" style="--cadrage:40% 40%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/vitrine-fournil-1600.webp" srcset="/assets/images/vitrine-fournil-1024.webp 1024w, /assets/images/vitrine-fournil-1168.webp 1168w, /assets/images/vitrine-fournil-1600.webp 1600w" sizes="(max-width: 560px) 100vw, (max-width: 900px) 50vw, 24vw" alt="Les boulangers au travail, vus à travers la vitrine du fournil" width="1600" height="1066" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div class="etape-texte">
+          <span class="etape-num" aria-hidden="true">04</span>
+          <h3 data-anime="lignes">Le fournil</h3>
+          <p data-anime>Pétrir, façonner, grigner, cuire : tout se fait sous vos yeux, derrière la vitrine.</p>
+        </div>
+      </article>
+    </div>
+    <p class="filiere-lien" data-anime><a href="/fournil" class="bouton bouton--contour" data-libelle="Le fournil">L’histoire du fournil</a></p>
+  </div>
+</section>
+<section class="semaine sombre" id="semaine" data-semaine data-grille="manipuler">
+  <div class="conteneur semaine-grille">
+    <div class="semaine-texte">
+      <p class="surtitre" data-anime>Fournil et marchés</p>
+      <h2 class="titre-section" data-anime="lignes">Où trouver le pain <em>cette semaine</em></h2>
+      <p data-anime>Le fournil de Grandchamp-des-Fontaines et six marchés autour de l’Erdre. Choisissez un jour.</p>
+      <div class="semaine-jours" role="group" aria-label="Jours de la semaine" data-anime="cascade">
+        <button type="button" class="jour" data-jour-bouton="1" aria-pressed="false" aria-controls="semaine-jour-1"><span class="jour-court" aria-hidden="true">Lun</span><span class="visuellement-cache">Lundi</span><span class="jour-aujourdhui" aria-hidden="true">Aujourd’hui</span></button><button type="button" class="jour" data-jour-bouton="2" aria-pressed="false" aria-controls="semaine-jour-2"><span class="jour-court" aria-hidden="true">Mar</span><span class="visuellement-cache">Mardi</span><span class="jour-aujourdhui" aria-hidden="true">Aujourd’hui</span></button><button type="button" class="jour" data-jour-bouton="3" aria-pressed="false" aria-controls="semaine-jour-3"><span class="jour-court" aria-hidden="true">Mer</span><span class="visuellement-cache">Mercredi</span><span class="jour-aujourdhui" aria-hidden="true">Aujourd’hui</span></button><button type="button" class="jour jour--vide" data-jour-bouton="4" aria-pressed="false" aria-controls="semaine-jour-4"><span class="jour-court" aria-hidden="true">Jeu</span><span class="visuellement-cache">Jeudi</span><span class="jour-aujourdhui" aria-hidden="true">Aujourd’hui</span></button><button type="button" class="jour" data-jour-bouton="5" aria-pressed="false" aria-controls="semaine-jour-5"><span class="jour-court" aria-hidden="true">Ven</span><span class="visuellement-cache">Vendredi</span><span class="jour-aujourdhui" aria-hidden="true">Aujourd’hui</span></button><button type="button" class="jour" data-jour-bouton="6" aria-pressed="false" aria-controls="semaine-jour-6"><span class="jour-court" aria-hidden="true">Sam</span><span class="visuellement-cache">Samedi</span><span class="jour-aujourdhui" aria-hidden="true">Aujourd’hui</span></button><button type="button" class="jour jour--vide" data-jour-bouton="0" aria-pressed="false" aria-controls="semaine-jour-0"><span class="jour-court" aria-hidden="true">Dim</span><span class="visuellement-cache">Dimanche</span><span class="jour-aujourdhui" aria-hidden="true">Aujourd’hui</span></button>
+      </div>
+      <div class="semaine-panneaux">
+        <div class="semaine-jour" id="semaine-jour-1" data-jour="1" data-lieux="fournil">
+          <h3 class="jour-titre">Lundi</h3>
+          <ul class="rdv-liste"><li class="rdv rdv--fournil">
+            <span class="rdv-moment">de 16 h 30 à 19 h</span>
+            <span class="rdv-lieu"><strong>Le fournil</strong><span>29, avenue du Général de Gaulle, Grandchamp-des-Fontaines</span></span>
+            <a class="rdv-commande" href="https://app.cagette.net/group/14933" target="_blank" rel="noopener">Commander pour ce lieu<span class="visuellement-cache"> : Le fournil (nouvel onglet)</span></a>
+          </li></ul>
+        </div><div class="semaine-jour" id="semaine-jour-2" data-jour="2" data-lieux="suce bouchaud fournil">
+          <h3 class="jour-titre">Mardi</h3>
+          <ul class="rdv-liste"><li class="rdv">
+            <span class="rdv-moment">le matin</span>
+            <span class="rdv-lieu"><strong>Marché de Sucé-sur-Erdre</strong><span>Sucé-sur-Erdre</span></span>
+          </li><li class="rdv">
+            <span class="rdv-moment">le soir</span>
+            <span class="rdv-lieu"><strong>Marché de Bouchaud</strong><span>rue Bouchaud, Nantes, Bouchaud – Croix-Rouge</span></span>
+            <a class="rdv-commande" href="https://app.cagette.net/group/19339" target="_blank" rel="noopener">Commander pour ce lieu<span class="visuellement-cache"> : Marché de Bouchaud (nouvel onglet)</span></a>
+          </li><li class="rdv rdv--fournil">
+            <span class="rdv-moment">de 16 h 30 à 19 h</span>
+            <span class="rdv-lieu"><strong>Le fournil</strong><span>29, avenue du Général de Gaulle, Grandchamp-des-Fontaines</span></span>
+            <a class="rdv-commande" href="https://app.cagette.net/group/14933" target="_blank" rel="noopener">Commander pour ce lieu<span class="visuellement-cache"> : Le fournil (nouvel onglet)</span></a>
+          </li></ul>
+        </div><div class="semaine-jour" id="semaine-jour-3" data-jour="3" data-lieux="fournil">
+          <h3 class="jour-titre">Mercredi</h3>
+          <ul class="rdv-liste"><li class="rdv rdv--fournil">
+            <span class="rdv-moment">de 16 h 30 à 19 h</span>
+            <span class="rdv-lieu"><strong>Le fournil</strong><span>29, avenue du Général de Gaulle, Grandchamp-des-Fontaines</span></span>
+            <a class="rdv-commande" href="https://app.cagette.net/group/14933" target="_blank" rel="noopener">Commander pour ce lieu<span class="visuellement-cache"> : Le fournil (nouvel onglet)</span></a>
+          </li></ul>
+        </div><div class="semaine-jour" id="semaine-jour-4" data-jour="4" data-lieux="">
+          <h3 class="jour-titre">Jeudi</h3>
+          <p class="rdv-aucun">Pas de vente ce jour-là : le fournil prépare la suite.</p>
+        </div><div class="semaine-jour" id="semaine-jour-5" data-jour="5" data-lieux="nort chapelle suce chantilly fournil">
+          <h3 class="jour-titre">Vendredi</h3>
+          <ul class="rdv-liste"><li class="rdv">
+            <span class="rdv-moment">le matin</span>
+            <span class="rdv-lieu"><strong>Marché de Nort-sur-Erdre</strong><span>Nort-sur-Erdre</span></span>
+          </li><li class="rdv">
+            <span class="rdv-moment">le matin</span>
+            <span class="rdv-lieu"><strong>Marché de La Chapelle-sur-Erdre</strong><span>La Chapelle-sur-Erdre</span></span>
+          </li><li class="rdv">
+            <span class="rdv-moment">le soir</span>
+            <span class="rdv-lieu"><strong>Marché de Sucé-sur-Erdre</strong><span>Sucé-sur-Erdre</span></span>
+          </li><li class="rdv">
+            <span class="rdv-moment">le soir</span>
+            <span class="rdv-lieu"><strong>Marché du Petit-Chantilly</strong><span>rue de Kindia, Orvault, Petit-Chantilly</span></span>
+            <a class="rdv-commande" href="https://app.cagette.net/group/19340" target="_blank" rel="noopener">Commander pour ce lieu<span class="visuellement-cache"> : Marché du Petit-Chantilly (nouvel onglet)</span></a>
+          </li><li class="rdv rdv--fournil">
+            <span class="rdv-moment">de 16 h 30 à 19 h</span>
+            <span class="rdv-lieu"><strong>Le fournil</strong><span>29, avenue du Général de Gaulle, Grandchamp-des-Fontaines</span></span>
+            <a class="rdv-commande" href="https://app.cagette.net/group/14933" target="_blank" rel="noopener">Commander pour ce lieu<span class="visuellement-cache"> : Le fournil (nouvel onglet)</span></a>
+          </li></ul>
+        </div><div class="semaine-jour" id="semaine-jour-6" data-jour="6" data-lieux="porterie">
+          <h3 class="jour-titre">Samedi</h3>
+          <ul class="rdv-liste"><li class="rdv">
+            <span class="rdv-moment">le matin</span>
+            <span class="rdv-lieu"><strong>Marché de Saint-Joseph-de-Porterie</strong><span>place des Tonneliers, Nantes, Saint-Joseph-de-Porterie</span></span>
+            <a class="rdv-commande" href="https://app.cagette.net/group/19341" target="_blank" rel="noopener">Commander pour ce lieu<span class="visuellement-cache"> : Marché de Saint-Joseph-de-Porterie (nouvel onglet)</span></a>
+          </li></ul>
+        </div><div class="semaine-jour" id="semaine-jour-0" data-jour="0" data-lieux="">
+          <h3 class="jour-titre">Dimanche</h3>
+          <p class="rdv-aucun">Pas de vente ce jour-là : le fournil prépare la suite.</p>
+        </div>
+      </div>
+    </div>
+    <figure class="semaine-carte" data-visuel>
+      <svg viewBox="0 0 600 700" role="img" aria-labelledby="semaine-carte-titre" data-fx="trace">
+        <title id="semaine-carte-titre">Plan schématique du fournil et des marchés autour de l’Erdre</title>
+        <defs><g id="semaine-pin"><path fill="#F8EE62" stroke="#2A1E16" stroke-width="2" fill-rule="evenodd" d="M0 0 L-14 -22 A17 17 0 1 1 14 -22 Z M0 -42 A8 8 0 1 0 .01 -42 Z"/></g></defs>
+        <g class="carte-contenu" data-effet="semaine">
+        <circle class="carte-cercle" cx="149" cy="274" r="150"/><circle class="carte-cercle" cx="149" cy="274" r="300"/>
+        <path class="carte-loire" d="M-10 668 C 90 650 180 690 300 676 S 470 650 610 672" fill="none"/>
+        <path class="carte-erdre" data-fx-trait d="M492 18 C 478 90 452 150 430 215 C 414 262 398 300 394 330 C 390 360 372 392 356 426 C 342 456 338 500 342 548 C 346 590 340 630 334 676" fill="none"/>
+        <ellipse class="carte-lac" cx="404" cy="296" rx="16" ry="34" transform="rotate(18 404 296)"/>
+        <text class="carte-riviere" x="448" y="176">L’Erdre</text>
+        <text class="carte-riviere" x="20" y="646">La Loire</text>
+        <g class="carte-lieu carte-lieu--fournil" data-lieu="fournil" transform="translate(149 274)">
+          <circle class="carte-point" r="9" data-repere/>
+          <g class="carte-pin" data-audit-ignorer aria-hidden="true"><g class="carte-pin-chute"><use href="#semaine-pin"/></g></g>
+        </g><g class="carte-lieu" data-lieu="suce" transform="translate(392 326)">
+          <circle class="carte-point" r="6" data-repere/>
+          <g class="carte-pin" data-audit-ignorer aria-hidden="true"><g class="carte-pin-chute"><use href="#semaine-pin"/></g></g>
+        </g><g class="carte-lieu" data-lieu="bouchaud" transform="translate(264 640)">
+          <circle class="carte-point" r="6" data-repere/>
+          <g class="carte-pin" data-audit-ignorer aria-hidden="true"><g class="carte-pin-chute"><use href="#semaine-pin"/></g></g>
+        </g><g class="carte-lieu" data-lieu="nort" transform="translate(485 66)">
+          <circle class="carte-point" r="6" data-repere/>
+          <g class="carte-pin" data-audit-ignorer aria-hidden="true"><g class="carte-pin-chute"><use href="#semaine-pin"/></g></g>
+        </g><g class="carte-lieu" data-lieu="chapelle" transform="translate(325 450)">
+          <circle class="carte-point" r="6" data-repere/>
+          <g class="carte-pin" data-audit-ignorer aria-hidden="true"><g class="carte-pin-chute"><use href="#semaine-pin"/></g></g>
+        </g><g class="carte-lieu" data-lieu="chantilly" transform="translate(132 549)">
+          <circle class="carte-point" r="6" data-repere/>
+          <g class="carte-pin" data-audit-ignorer aria-hidden="true"><g class="carte-pin-chute"><use href="#semaine-pin"/></g></g>
+        </g><g class="carte-lieu" data-lieu="porterie" transform="translate(440 560)">
+          <circle class="carte-point" r="6" data-repere/>
+          <g class="carte-pin" data-audit-ignorer aria-hidden="true"><g class="carte-pin-chute"><use href="#semaine-pin"/></g></g>
+        </g>
+        <text class="carte-nom" x="167" y="300" text-anchor="start">Grandchamp</text><text class="carte-nom" x="414" y="364" text-anchor="start">Sucé</text><text class="carte-nom" x="250" y="630" text-anchor="end">Bouchaud</text><text class="carte-nom" x="470" y="104" text-anchor="end">Nort</text><text class="carte-nom" x="310" y="478" text-anchor="end">La Chapelle</text><text class="carte-nom" x="148" y="584" text-anchor="start">Petit-Chantilly</text><text class="carte-nom" x="456" y="596" text-anchor="start">St-Joseph</text>
+        </g>
+      </svg>
+      <figcaption>Plan schématique, sans échelle.</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="fondateurs" id="boulangers">
+  <div class="conteneur duo">
+    <figure class="media fondateurs-media" data-anime="rideau" style="--cadrage:50% 52%">
+  <picture>
+    <img src="/assets/images/fondateurs-1280.webp" srcset="/assets/images/fondateurs-640.webp 640w, /assets/images/fondateurs-960.webp 960w, /assets/images/fondateurs-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 45vw" alt="Roland Lamoureux et Christophe Nevoux, cofondateurs, au fournil devant les pains du jour" width="1280" height="1600" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div class="duo-texte">
+      <p class="surtitre" data-anime>Les boulangers</p>
+      <h2 class="titre-section" data-anime="lignes">Roland et <em>Christophe</em></h2>
+      <p data-anime>Tout a commencé par une rencontre à la sortie de l’école de leurs enfants. Ils voulaient apporter, ici, une réponse concrète aux enjeux de l’environnement.</p>
+      <p data-anime>Ils ont tout repris à zéro : une reconversion complète, guidée par des méthodes naturelles, le bon sens et la passion du pain.</p>
+      <blockquote class="citation" data-anime><p>Ici on redécouvre les plaisirs simples et généreux du pain !</p></blockquote>
+      <p data-anime><a href="/fournil#histoire" class="lien-fleche" data-libelle="Le fournil">Découvrir le fournil</a></p>
+    </div>
+  </div>
+</section>
+<section class="commande" id="commande">
+  <div class="conteneur duo duo--inverse">
+    <div class="duo-texte">
+      <p class="surtitre" data-anime>Commander en ligne</p>
+      <h2 class="titre-section" data-anime="lignes">Réservez votre pain, <em>24 h sur 24</em></h2>
+      <p data-anime>La commande passe par Cagette, notre partenaire. Vous retirez votre pain au fournil ou au marché, à la date choisie.</p>
+      <ol class="etapes-num" data-anime="cascade">
+        <li>Choisissez le lieu et la date de retrait</li><li>Inscrivez-vous ou connectez-vous</li><li>Choisissez vos pains dans la boutique</li><li>Payez en ligne par carte bancaire</li>
+      </ol>
+      <p class="petit-titre" data-anime>Retrait au fournil ou dans trois marchés</p>
+      <ul class="boutiques" data-anime="cascade"><li>
+    <a class="boutique" href="https://app.cagette.net/group/14933" target="_blank" rel="noopener">
+      <img src="/assets/images/repere.svg" alt="" width="24" height="32">
+      <span><strong>Le fournil</strong><span>29, avenue du Général de Gaulle, Grandchamp-des-Fontaines</span></span>
+      <span class="boutique-fleche" aria-hidden="true">↗</span><span class="visuellement-cache">(nouvel onglet)</span>
+    </a></li><li>
+    <a class="boutique" href="https://app.cagette.net/group/19339" target="_blank" rel="noopener">
+      <img src="/assets/images/repere.svg" alt="" width="24" height="32">
+      <span><strong>Marché de Bouchaud</strong><span>rue Bouchaud, Nantes, Bouchaud – Croix-Rouge</span></span>
+      <span class="boutique-fleche" aria-hidden="true">↗</span><span class="visuellement-cache">(nouvel onglet)</span>
+    </a></li><li>
+    <a class="boutique" href="https://app.cagette.net/group/19340" target="_blank" rel="noopener">
+      <img src="/assets/images/repere.svg" alt="" width="24" height="32">
+      <span><strong>Marché du Petit-Chantilly</strong><span>rue de Kindia, Orvault, Petit-Chantilly</span></span>
+      <span class="boutique-fleche" aria-hidden="true">↗</span><span class="visuellement-cache">(nouvel onglet)</span>
+    </a></li><li>
+    <a class="boutique" href="https://app.cagette.net/group/19341" target="_blank" rel="noopener">
+      <img src="/assets/images/repere.svg" alt="" width="24" height="32">
+      <span><strong>Marché de Saint-Joseph-de-Porterie</strong><span>place des Tonneliers, Nantes, Saint-Joseph-de-Porterie</span></span>
+      <span class="boutique-fleche" aria-hidden="true">↗</span><span class="visuellement-cache">(nouvel onglet)</span>
+    </a></li></ul>
+    </div>
+    <figure class="media commande-media" data-fx="parallaxe" style="--cadrage:51% 30%;--cadrage-mobile:51% 30%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/marche-etal-mobile-640.webp 640w, /assets/images/marche-etal-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 42vw">
+    <img src="/assets/images/marche-etal-1000.webp" srcset="/assets/images/marche-etal-640.webp 640w, /assets/images/marche-etal-1000.webp 1000w" sizes="(max-width: 760px) 100vw, 42vw" alt="Le boulanger de Panisfaire, tablier jaune, sert un client à l&#39;étal du marché" width="1000" height="1250" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+</section>
+<section class="pros-bande sombre" id="pros">
+  <div class="conteneur duo">
+    <figure class="media pros-media" data-fx="zoom" style="--cadrage:38% 52%">
+  <picture>
+    <img src="/assets/images/epi-vert-800.webp" srcset="/assets/images/epi-vert-640.webp 640w, /assets/images/epi-vert-800.webp 800w" sizes="(max-width: 760px) 100vw, 34vw" alt="Épi de blé encore vert, en gros plan" width="800" height="1067" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div class="duo-texte">
+      <p class="surtitre" data-anime>Professionnels</p>
+      <h2 class="titre-section" data-anime="lignes">Restaurants, cantines, <em>comités d’entreprise</em></h2>
+      <p data-anime>Un pain bio et local sur vos tables, qui compte dans la part de produits bio demandée par la loi EGAlim. Et des paniers gourmands pour vos salariés.</p>
+      <p data-anime><a href="/professionnels" class="bouton" data-libelle="Professionnels" data-survol="magnetique">L’offre professionnels</a></p>
+    </div>
+  </div>
+</section>
+<section class="labels" id="labels">
+  <div class="conteneur labels-grille">
+    <div>
+      <p class="surtitre" data-anime>Labels et partenaires</p>
+      <h2 class="titre-section" data-anime="lignes">Certifié bio, <em>ancré ici</em></h2>
+    </div>
+    <ul class="labels-liste" data-anime="cascade">
+      <li><img src="/assets/images/logo-ab-240.webp" alt="" width="240" height="145" loading="lazy"><span>Certifié Agriculture Biologique par Certipaq Bio (FR-BIO-09)</span></li>
+      <li><img src="/assets/images/logo-circuit-240.webp" alt="" width="240" height="150" loading="lazy"><span>Label « Circuit court et territoire durable »</span></li>
+      <li><span class="label-etoile" aria-hidden="true" data-visuel></span><span>Entreprise Remarquable du réseau Initiative France</span></li>
+    </ul>
+  </div>
+  <div class="ruban-zone">
+    <div class="ruban" id="ruban-partenaires" data-boucle-css data-ruban aria-label="Partenaires du fournil" role="region">
+      <p><span>Grenier Bio d’Ici</span><span>École Internationale de Boulangerie</span><span>INBP</span><span>Initiative France</span><span>CIGALES Pays de la Loire</span><span>France Active · Fondes</span><span>Interbio Pays de la Loire</span><span>Route de la Bio</span><span>Entrepreneurs Bio Pays de la Loire</span><span>Camani Films</span><span aria-hidden="true" class="ruban-double"><span>Grenier Bio d’Ici</span><span>École Internationale de Boulangerie</span><span>INBP</span><span>Initiative France</span><span>CIGALES Pays de la Loire</span><span>France Active · Fondes</span><span>Interbio Pays de la Loire</span><span>Route de la Bio</span><span>Entrepreneurs Bio Pays de la Loire</span><span>Camani Films</span></span></p>
+    </div>
+    <button type="button" class="ruban-pause" data-pause-pour="ruban-partenaires" data-libelle-pause="Pause" data-libelle-lecture="Lecture"><span data-libelle-bouton>Pause</span></button>
+  </div>
+</section>
+<section class="appel" id="fin">
+  <div class="conteneur appel-grille">
+    <div class="appel-rond" data-effet="sourire"><figure class="media appel-media" style="--cadrage:48% 50%;--cadrage-mobile:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/boule-sourire-mobile-640.webp 640w, /assets/images/boule-sourire-mobile-1080.webp 1080w" sizes="(max-width: 760px) 70vw, 34vw">
+    <img src="/assets/images/boule-sourire-1440.webp" srcset="/assets/images/boule-sourire-640.webp 640w, /assets/images/boule-sourire-960.webp 960w, /assets/images/boule-sourire-1440.webp 1440w" sizes="(max-width: 760px) 70vw, 34vw" alt="Boule de campagne farinée dont les coups de lame dessinent un sourire" width="1440" height="1440" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+    <div class="appel-texte">
+      <h2 class="titre-section" data-anime="lignes">À ce soir <em>au fournil</em> ?</h2>
+      <p data-anime>29, avenue du Général de Gaulle, à Grandchamp-des-Fontaines. La vitrine donne sur le fournil : on peut nous voir travailler.</p>
+      <p class="appel-statut" data-anime><span class="statut " data-statut><span class="statut-point" aria-hidden="true"></span><span data-statut-texte>Fournil ouvert lundi, mardi, mercredi et vendredi, de 16 h 30 à 19 h.</span></span><script>window.panisStatut&&panisStatut(document.currentScript.previousElementSibling)</script></p>
+      <p class="actions" data-anime><a href="/contact" class="bouton" data-libelle="Contact" data-survol="magnetique">Venir au fournil</a> <a href="/marches#commander" class="bouton bouton--contour" data-libelle="Marchés et commande">Commander en ligne</a></p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-panisfaire-clair-signature.png" alt="Boulangerie artisanale biologique et locale" width="378" height="442" loading="lazy">
+    </div>
+    <div>
+      <p class="pied-titre">Nous trouver</p>
+      <p>29, avenue du Général de Gaulle, 44119 Grandchamp-des-Fontaines<br><a href="tel:+33240776532">02 40 77 65 32</a><br><span class="selection">contact@panisfaire.fr</span></p>
+      <p class="pied-horaires">Fournil ouvert lundi, mardi, mercredi et vendredi, de 16 h 30 à 19 h.</p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p class="pied-titre">Sommaire</p>
+      <ul><li><a href="/" data-libelle="Accueil" aria-current="page">Accueil</a></li><li><a href="/pains" data-libelle="Nos pains">Nos pains</a></li><li><a href="/marches" data-libelle="Marchés et commande">Marchés et commande</a></li><li><a href="/fournil" data-libelle="Le fournil">Le fournil</a></li><li><a href="/professionnels" data-libelle="Professionnels">Professionnels</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Suivre le fournil</p>
+      <ul>
+        <li><a href="https://www.facebook.com/Panisfaire-ma-boulangerie-grandeur-nature-110432666974107" target="_blank" rel="noopener">Panisfaire sur Facebook <span class="visuellement-cache">(nouvel onglet)</span></a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas">
+    <p>Mentions légales · à compléter</p>
+    <p>Politique de confidentialité · à compléter</p>
+    <p>Maquette de démonstration : formulaires et commandes simulés, rien n’est envoyé.</p>
+    <p>© Panisfaire SARL</p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33240776532">Appeler</a>
+  <a class="bouton" href="/marches#commander" data-libelle="Marchés et commande">Commander</a>
+</div>
+</body>
+</html>

@@ -1,0 +1,1566 @@
+{
+  "echecs": [
+    {
+      "niveau": "echec",
+      "controle": "image de partage",
+      "detail": "fichier introuvable : /assets/partage/contact-fr.jpg",
+      "etape": "fichiers",
+      "page": "contact.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "image de partage",
+      "detail": "fichier introuvable : /assets/partage/fournil-fr.jpg",
+      "etape": "fichiers",
+      "page": "fournil.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "image de partage",
+      "detail": "fichier introuvable : /assets/partage/accueil-fr.jpg",
+      "etape": "fichiers",
+      "page": "index.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "image de partage",
+      "detail": "fichier introuvable : /assets/partage/marches-fr.jpg",
+      "etape": "fichiers",
+      "page": "marches.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "image de partage",
+      "detail": "fichier introuvable : /assets/partage/pains-fr.jpg",
+      "etape": "fichiers",
+      "page": "pains.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "image de partage",
+      "detail": "fichier introuvable : /assets/partage/professionnels-fr.jpg",
+      "etape": "fichiers",
+      "page": "professionnels.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : information clé hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "section#debut > div.hero-texte.conteneur:nth-of-type(2) > p.hero-statut:nth-of-type(4) > span.statut.statut--clair « Fournil ouvert jusqu’à 19 h »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "10.6 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.semaine-texte > div.semaine-jours.fx-fini:nth-of-type(1) > button.jour.est-aujourdhui:nth-of-type(2) > span.jour-aujourdhui:nth-of-type(3) « Aujourd’hui »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "titres dans l’ordre",
+      "detail": "h1 suivi de h3",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur > ul.trois.fx-fini > li.trois-item.trois-item--levain:nth-of-type(1) > h3 « Le levain naturel »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "titres dans l’ordre",
+      "detail": "h1 suivi de h3",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur > ul.trois > li.trois-item.trois-item--levain:nth-of-type(1) > h3 « Le levain naturel »",
+      "lieux": [
+        "390×844 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : information clé hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "320×568",
+      "mode": "sansJs",
+      "selecteur": "section#debut > div.hero-texte.conteneur:nth-of-type(2) > p.hero-statut:nth-of-type(4) > span.statut.statut--clair « Fournil ouvert lundi, mardi, mercredi et vendredi, »",
+      "lieux": [
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par g.carte-lieu.carte-lieu--fournil:nth-of-type(1) > g.carte-pin > g.carte-pin-chute > use",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "figure.semaine-carte > svg > g.carte-lieu.carte-lieu--fournil:nth-of-type(1) > circle.carte-point",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par g.carte-lieu.actif:nth-of-type(2) > g.carte-pin > g.carte-pin-chute > use",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "figure.semaine-carte > svg > g.carte-lieu.actif:nth-of-type(2) > circle.carte-point",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par g.carte-lieu.actif:nth-of-type(3) > g.carte-pin > g.carte-pin-chute > use",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "figure.semaine-carte > svg > g.carte-lieu.actif:nth-of-type(3) > circle.carte-point",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par g.carte-lieu:nth-of-type(4) > g.carte-pin > g.carte-pin-chute > use",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "figure.semaine-carte > svg > g.carte-lieu:nth-of-type(4) > circle.carte-point",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par g.carte-lieu:nth-of-type(5) > g.carte-pin > g.carte-pin-chute > use",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "figure.semaine-carte > svg > g.carte-lieu:nth-of-type(5) > circle.carte-point",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par g.carte-lieu:nth-of-type(6) > g.carte-pin > g.carte-pin-chute > use",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "figure.semaine-carte > svg > g.carte-lieu:nth-of-type(6) > circle.carte-point",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par g.carte-lieu:nth-of-type(7) > g.carte-pin > g.carte-pin-chute > use",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "figure.semaine-carte > svg > g.carte-lieu:nth-of-type(7) > circle.carte-point",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : information clé hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "section#debut > div.conteneur.tete-grille > div.tete-texte:nth-of-type(1) > p.tete-info:nth-of-type(3) « Fournil ouvert lundi, mardi, mercredi et vendredi, »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : information clé hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "div.conteneur.tete-grille > div.tete-texte > p:nth-of-type(4) > span.statut.statut--ouvert « Fournil ouvert jusqu’à 19 h »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "107 × 20 px",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.conteneur.coordonnees-grille > div.coord:nth-of-type(3) > p > a « 02 40 77 65 32 »",
+      "lieux": [
+        "390×844 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "175 × 20 px",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.conteneur.coordonnees-grille > div.coord:nth-of-type(6) > p > a « Panisfaire sur Facebook (nouvel onglet) »",
+      "lieux": [
+        "390×844 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "2.51:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "table.horaires.horaires--compact > tbody > tr.aujourdhui:nth-of-type(2) > th « Mardi »",
+      "lieux": [
+        "390×844 normal",
+        "844×390 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "2.51:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "table.horaires.horaires--compact > tbody > tr.aujourdhui:nth-of-type(2) > td « 16 h 30 – 19 h »",
+      "lieux": [
+        "390×844 normal",
+        "844×390 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "mains-farine (3/5, faible, 39 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.conteneur.duo > figure.media.ecrire-media > picture > img « Mains qui versent l'eau dans la fontaine de farine »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec form.formulaire > div.champ-duo:nth-of-type(2) > div.champ:nth-of-type(2) > label « Sujet »",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "form.formulaire > div.champ-duo:nth-of-type(2) > div.champ:nth-of-type(1) > label « Téléphone (facultatif) »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "1.39:1 sur les 10 % de la photo les moins favorables (minimum 3:1)",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.conteneur.tete-grille > figure.itineraire > svg > text.carte-nom.carte-nom--fort:nth-of-type(2)",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "mains-farine (3/5, faible, 52 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.duo > figure.media.ecrire-media > picture > img « Mains qui versent l'eau dans la fontaine de farine »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "1.32:1 sur les 10 % de la photo les moins favorables (minimum 3:1)",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.conteneur.tete-grille > figure.itineraire > svg > text.carte-nom:nth-of-type(3)",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "accessibilité (axe) : color-contrast",
+      "detail": "Elements must meet minimum color contrast ratio thresholds",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": ".aujourdhui > th ; .aujourdhui > td",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "1.13:1 sur les 10 % de la photo les moins favorables (minimum 3:1)",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.tete-grille > figure.itineraire > svg > text.carte-nom.carte-nom--fort:nth-of-type(1)",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "1.00:1 sur les 10 % de la photo les moins favorables (minimum 3:1)",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.tete-grille > figure.itineraire > svg > text.carte-nom.carte-nom--fort:nth-of-type(2)",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "1.00:1 sur les 10 % de la photo les moins favorables (minimum 3:1)",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.tete-grille > figure.itineraire > svg > text.carte-nom:nth-of-type(3)",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : information clé hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/fournil",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "section#debut > div.conteneur.tete-plein-texte:nth-of-type(2) > p.tete-info:nth-of-type(4) « Certifié bio · Circuit court et territoire durable »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "2.34:1 sur les 10 % de la photo les moins favorables (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/fournil",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#debut > div.conteneur.tete-plein-texte:nth-of-type(2) > p.surtitre:nth-of-type(1) « LE FOURNIL PANISFAIRE »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "1.92:1 sur les 10 % de la photo les moins favorables (minimum 3:1)",
+      "etape": "mesures",
+      "page": "/fournil",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#debut > div.conteneur.tete-plein-texte:nth-of-type(2) > h1.tete-titre.tete-titre--geant « Grandeur Nature »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "2.41:1 sur les 10 % de la photo les moins favorables (minimum 3:1)",
+      "etape": "mesures",
+      "page": "/fournil",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#debut > div.conteneur.tete-plein-texte:nth-of-type(2) > h1.tete-titre.tete-titre--geant > em « Nature »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "coupé par section#debut « Illustration générée LE FOURNIL PANISFAIRE Grandeu »",
+      "etape": "mesures",
+      "page": "/fournil",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "section#debut > div.tete-fond:nth-of-type(1) > figure.media.tete-fond-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "4.16:1 sur les 10 % de la photo les moins favorables (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/fournil",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#debut > div.conteneur.tete-plein-texte:nth-of-type(2) > p.tete-info:nth-of-type(4) « Certifié bio · Circuit court et territoire durable »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "10.6 px",
+      "etape": "mesures",
+      "page": "/marches",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.semaine-texte > div.semaine-jours.fx-fini:nth-of-type(1) > button.jour.est-aujourdhui:nth-of-type(2) > span.jour-aujourdhui:nth-of-type(3) « Aujourd’hui »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "844×390 normal",
+        "390×844 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par g.carte-lieu.carte-lieu--fournil:nth-of-type(1) > g.carte-pin > g.carte-pin-chute > use",
+      "etape": "mesures",
+      "page": "/marches",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "figure.semaine-carte > svg > g.carte-lieu.carte-lieu--fournil:nth-of-type(1) > circle.carte-point",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par g.carte-lieu.actif:nth-of-type(2) > g.carte-pin > g.carte-pin-chute > use",
+      "etape": "mesures",
+      "page": "/marches",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "figure.semaine-carte > svg > g.carte-lieu.actif:nth-of-type(2) > circle.carte-point",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par g.carte-lieu.actif:nth-of-type(3) > g.carte-pin > g.carte-pin-chute > use",
+      "etape": "mesures",
+      "page": "/marches",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "figure.semaine-carte > svg > g.carte-lieu.actif:nth-of-type(3) > circle.carte-point",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par g.carte-lieu:nth-of-type(4) > g.carte-pin > g.carte-pin-chute > use",
+      "etape": "mesures",
+      "page": "/marches",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "figure.semaine-carte > svg > g.carte-lieu:nth-of-type(4) > circle.carte-point",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par g.carte-lieu:nth-of-type(5) > g.carte-pin > g.carte-pin-chute > use",
+      "etape": "mesures",
+      "page": "/marches",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "figure.semaine-carte > svg > g.carte-lieu:nth-of-type(5) > circle.carte-point",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par g.carte-lieu:nth-of-type(6) > g.carte-pin > g.carte-pin-chute > use",
+      "etape": "mesures",
+      "page": "/marches",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "figure.semaine-carte > svg > g.carte-lieu:nth-of-type(6) > circle.carte-point",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par g.carte-lieu:nth-of-type(7) > g.carte-pin > g.carte-pin-chute > use",
+      "etape": "mesures",
+      "page": "/marches",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "figure.semaine-carte > svg > g.carte-lieu:nth-of-type(7) > circle.carte-point",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : information clé hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/pains",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "section#debut > div.conteneur.tete-grille > div.tete-texte:nth-of-type(1) > p.tete-info:nth-of-type(4) « Farines bio d’ici · levain maison · sel de Guérand »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : information clé hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/professionnels",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "section#debut > div.conteneur.tete-plein-texte:nth-of-type(2) > p.tete-info:nth-of-type(4) « Certifié Agriculture Biologique · Circuit court »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "coupé par section#debut « Illustration générée PROFESSIONNELS Du bon pain po »",
+      "etape": "mesures",
+      "page": "/professionnels",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "section#debut > div.tete-fond:nth-of-type(1) > figure.media.tete-fond-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "3.22:1 sur les 10 % de la photo les moins favorables (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/professionnels",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#debut > div.conteneur.tete-plein-texte:nth-of-type(2) > p.surtitre:nth-of-type(1) « PROFESSIONNELS »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "2.19:1 sur les 10 % de la photo les moins favorables (minimum 3:1)",
+      "etape": "mesures",
+      "page": "/professionnels",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#debut > div.conteneur.tete-plein-texte:nth-of-type(2) > h1.tete-titre « Du bon pain pour vos tables »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "1.83:1 sur les 10 % de la photo les moins favorables (minimum 3:1)",
+      "etape": "mesures",
+      "page": "/professionnels",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#debut > div.conteneur.tete-plein-texte:nth-of-type(2) > h1.tete-titre > em « pour vos tables »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "2.85:1 sur les 10 % de la photo les moins favorables (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/professionnels",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#debut > div.conteneur.tete-plein-texte:nth-of-type(2) > p.masque-ecran-bas:nth-of-type(2) « Restaurants engagés, restauration collective, comi »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "4.06:1 sur les 10 % de la photo les moins favorables (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/professionnels",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#debut > div.conteneur.tete-plein-texte:nth-of-type(2) > p.tete-info:nth-of-type(4) « Certifié Agriculture Biologique · Circuit court »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "clavier",
+      "detail": "le focus arrive sur un élément caché",
+      "etape": "parcours",
+      "page": "/",
+      "taille": "1366×768",
+      "selecteur": "a « Pains de campagne\n          Ca »",
+      "lieux": [
+        "1366×768"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "positions non recalculées après un changement de hauteur",
+      "detail": "décalage de 29 px",
+      "etape": "parcours",
+      "page": "/",
+      "taille": "1366×768",
+      "selecteur": "LunLundiAujourd’hui",
+      "lieux": [
+        "1366×768"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "positions non recalculées après un changement de hauteur",
+      "detail": "décalage de 5 px",
+      "etape": "parcours",
+      "page": "/",
+      "taille": "1366×768",
+      "selecteur": "VenVendrediAujourd’hui",
+      "lieux": [
+        "1366×768"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "positions non recalculées après un changement de hauteur",
+      "detail": "décalage de 5 px",
+      "etape": "parcours",
+      "page": "/",
+      "taille": "1366×768",
+      "selecteur": "SamSamediAujourd’hui",
+      "lieux": [
+        "1366×768"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "positions non recalculées après un changement de hauteur",
+      "detail": "décalage de 29 px",
+      "etape": "parcours",
+      "page": "/marches",
+      "taille": "1366×768",
+      "selecteur": "LunLundiAujourd’hui",
+      "lieux": [
+        "1366×768"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "positions non recalculées après un changement de hauteur",
+      "detail": "décalage de 5 px",
+      "etape": "parcours",
+      "page": "/marches",
+      "taille": "1366×768",
+      "selecteur": "VenVendrediAujourd’hui",
+      "lieux": [
+        "1366×768"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "positions non recalculées après un changement de hauteur",
+      "detail": "décalage de 5 px",
+      "etape": "parcours",
+      "page": "/marches",
+      "taille": "1366×768",
+      "selecteur": "SamSamediAujourd’hui",
+      "lieux": [
+        "1366×768"
+      ]
+    }
+  ],
+  "aRegarder": [
+    {
+      "niveau": "regarder",
+      "controle": "« à compléter » visible",
+      "detail": "1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)",
+      "etape": "fichiers",
+      "page": "contact.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "« à compléter » visible",
+      "detail": "1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)",
+      "etape": "fichiers",
+      "page": "professionnels.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : effet signature qui ne se manipule pas (point 1)",
+      "detail": "aucun élément data-grille=\"manipuler\" sur l’accueil : objet à attraper, faire tourner ou glisser (module objet-a-faire-tourner, lumiere-au-pointeur…)",
+      "etape": "grille",
+      "page": "/",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : rien ne relie les sections (point 4)",
+      "detail": "sur aucune page : élément du métier qui relie les sections et les pages (fil dans la marge, objet unique qui change, lumière qui passe, carte, folio, frise), marqué data-grille=\"fil\"",
+      "etape": "grille",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : aucun titre ne fait l’événement (point 5)",
+      "detail": "sur aucune page : titre fabriqué par le métier, axe de police animé ou titre joué avec l’image (modules axes-au-defilement, titre-cousu, texte-grave-en-direct), marqué data-grille=\"typo\"",
+      "etape": "grille",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : action principale sans retour physique (point 7)",
+      "detail": "ajout au panier, réservation, envoi ou filtre : quelque chose de l’objet part, se pose ou se transforme (module envol-vers-le-panier, tampon « reçu »), marqué data-grille=\"retour\"",
+      "etape": "grille",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ul.trois.fx-fini > li.trois-item:nth-of-type(3) > figure.media.trois-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.5 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ul.vitrine-piste > li.pain:nth-of-type(1) > a.pain-lien > span.pain-cat « PAINS DE CAMPAGNE »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.5 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ul.vitrine-piste > li.pain:nth-of-type(2) > a.pain-lien > span.pain-cat « PAINS DE CAMPAGNE »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.5 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ul.vitrine-piste > li.pain:nth-of-type(3) > a.pain-lien > span.pain-cat « PAINS DE CAMPAGNE »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.5 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ul.vitrine-piste > li.pain:nth-of-type(4) > a.pain-lien > span.pain-cat « PAINS DE CAMPAGNE »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.5 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ul.vitrine-piste > li.pain:nth-of-type(5) > a.pain-lien > span.pain-cat « PAINS DE CARACTÈRE »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.5 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ul.vitrine-piste > li.pain:nth-of-type(6) > a.pain-lien > span.pain-cat « PAINS DE CARACTÈRE »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.5 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ul.vitrine-piste > li.pain:nth-of-type(7) > a.pain-lien > span.pain-cat « PAINS DE CARACTÈRE »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.5 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ul.vitrine-piste > li.pain:nth-of-type(9) > a.pain-lien > span.pain-cat « BRIOCHE ET BISCUITS »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.5 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ul.vitrine-piste > li.pain:nth-of-type(10) > a.pain-lien > span.pain-cat « BRIOCHE ET BISCUITS »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.filiere-etapes:nth-of-type(2) > article.etape:nth-of-type(1) > figure.media.etape-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.filiere-etapes:nth-of-type(2) > article.etape:nth-of-type(2) > figure.media.etape-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.filiere-etapes:nth-of-type(2) > article.etape:nth-of-type(3) > figure.media.etape-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.tete-grille > div.tete-photo:nth-of-type(2) > figure.media.tete-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#coordonnees « ADRESSE 29, avenue du Général de Gaulle, 44119 Gra »",
+      "lieux": [
+        "390×844 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/fournil",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > div.tete-fond:nth-of-type(1) > figure.media.tete-fond-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/fournil",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#levain > div.levain-fond:nth-of-type(1) > figure.media.levain-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/fournil",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ul.trois-cartes > li.carte-filiere:nth-of-type(1) > figure.media.carte-filiere-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/fournil",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ul.trois-cartes > li.carte-filiere:nth-of-type(2) > figure.media.carte-filiere-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/fournil",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ul.trois-cartes > li.carte-filiere:nth-of-type(3) > figure.media.carte-filiere-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/fournil",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#gestes > div.conteneur.gestes-grille > figure.media.geste:nth-of-type(3) > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/marches",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#commander « COMMANDER EN LIGNE Réservez, puis retirez La bouti »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "844×390 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.5 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/pains",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "li#pain-graines > p.pain-cat:nth-of-type(1) « PAINS DE CAMPAGNE »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.5 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/pains",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "li#pain-semi-complet > p.pain-cat:nth-of-type(1) « PAINS DE CAMPAGNE »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.5 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/pains",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "li#pain-brioche-huile > p.pain-cat:nth-of-type(1) « PAINS DE CAMPAGNE »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.5 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/pains",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "li#pain-noix-figues > p.pain-cat:nth-of-type(1) « PAINS DE CAMPAGNE »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.5 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/pains",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "li#pain-boule > p.pain-cat:nth-of-type(1) « PAINS DE CAMPAGNE »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.5 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/pains",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "li#pain-meteil > p.pain-cat:nth-of-type(1) « PAINS DE CARACTÈRE »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.5 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/pains",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "li#pain-sechskorn > p.pain-cat:nth-of-type(1) « PAINS DE CARACTÈRE »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.5 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/pains",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "li#pain-petit-epeautre > p.pain-cat:nth-of-type(1) « PAINS DE CARACTÈRE »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.5 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/pains",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "li#pain-brioche > p.pain-cat:nth-of-type(1) « BRIOCHE ET BISCUITS »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.5 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/pains",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "li#pain-cantuccini > p.pain-cat:nth-of-type(1) « BRIOCHE ET BISCUITS »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.5 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/pains",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "li#pain-seigle-choco > p.pain-cat:nth-of-type(1) « BRIOCHE ET BISCUITS »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/pains",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#epicerie > div.conteneur.duo > figure.media.epicerie-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/professionnels",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > div.tete-fond:nth-of-type(1) > figure.media.tete-fond-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "retour arrière : changement brusque",
+      "detail": "à 80 ms (différence 57 %) (films/retour-arrière-1366.png)",
+      "etape": "films",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "retour arrière",
+      "lieux": [
+        "1366×768 retour arrière"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "retour avant : changement brusque",
+      "detail": "à 54 ms (différence 55 %) (films/retour-avant-1366.png)",
+      "etape": "films",
+      "page": "/pains",
+      "taille": "1366×768",
+      "mode": "retour avant",
+      "lieux": [
+        "1366×768 retour avant"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "rechargement au milieu de la page",
+      "detail": "écran différent à la même position après rechargement (18.0 %), voir comparaisons/rechargement-*.png",
+      "etape": "parcours",
+      "page": "/",
+      "taille": "1366×768",
+      "lieux": [
+        "1366×768"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "rechargement au milieu de la page",
+      "detail": "écran différent à la même position après rechargement (6.8 %), voir comparaisons/rechargement-contact-*.png",
+      "etape": "parcours",
+      "page": "/contact",
+      "taille": "1366×768",
+      "lieux": [
+        "1366×768"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "rechargement au milieu de la page",
+      "detail": "écran différent à la même position après rechargement (8.6 %), voir comparaisons/rechargement-marches-*.png",
+      "etape": "parcours",
+      "page": "/marches",
+      "taille": "1366×768",
+      "lieux": [
+        "1366×768"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "rechargement au milieu de la page",
+      "detail": "écran différent à la même position après rechargement (6.5 %), voir comparaisons/rechargement-professionnels-*.png",
+      "etape": "parcours",
+      "page": "/professionnels",
+      "taille": "1366×768",
+      "lieux": [
+        "1366×768"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "effet qui ne bouge pas au défilement",
+      "detail": "filiere-cartes : il ne bouge ni au défilement ni tout seul à cette taille (effet au survol, au clic, ou réservé à l'ordinateur ?) ; il ne compte pas comme effet de section",
+      "etape": "mouvement",
+      "page": "/fournil",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ul.trois-cartes",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "effet qui ne bouge pas au défilement",
+      "detail": "vitrine : il ne bouge ni au défilement ni tout seul à cette taille (effet au survol, au clic, ou réservé à l'ordinateur ?) ; il ne compte pas comme effet de section",
+      "etape": "mouvement",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "ul.vitrine-piste",
+      "lieux": [
+        "390×844 normal"
+      ]
+    }
+  ],
+  "nonLances": [
+    {
+      "controle": "Safari (WebKit)",
+      "raison": "WebKit ne peut pas s’installer ici : vérification à faire dans Safari sur le Mac (liste dans le rapport)",
+      "etape": "safari"
+    }
+  ],
+  "oks": {
+    "vercel.json": 1,
+    ".vercelignore": 1,
+    "robots.txt": 1,
+    "numéro de version": 1,
+    "langues": 1,
+    "grille wouahou": 3,
+    "mesures": 42,
+    "films d’ouverture": 12,
+    "films de transition": 12,
+    "bords de l’écran": 6,
+    "intro accélérable et passable": 7,
+    "menu": 1,
+    "clavier": 7,
+    "liens et boutons": 7,
+    "liens profonds": 16,
+    "liens vers la page en cours": 6,
+    "changements de hauteur": 6,
+    "fluidité": 12,
+    "défilement selon l’appareil": 5,
+    "mouvement": 12,
+    "effets du plan": 15,
+    "souris immobile": 8,
+    "vitesse": 6,
+    "captures": 1
+  },
+  "infos": [
+    "Numéro de version des fichiers : ?v=1",
+    "Journal v1 : 2 étape(s) notée(s), 10 min de travail pour 30 min de budget, 16 min d’attente de l’utilisateur.",
+    "Audit rapide : étapes lourdes sur /, /contact, /fournil, /marches, /pains, /professionnels.",
+    "Accessibilité : axe-core 4.12.1 en plus des contrôles intégrés.",
+    "Balayage des largeurs : non fait en audit rapide.",
+    "Ouverture / (1366×768) : 2512 ms depuis le premier octet",
+    "Ouverture /contact (1366×768) : 2426 ms depuis le premier octet",
+    "film de l'ouverture /contact 1366×768 : réussi à la tentative 2 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)",
+    "Ouverture /fournil (1366×768) : 2458 ms depuis le premier octet",
+    "Ouverture /marches (1366×768) : 2493 ms depuis le premier octet",
+    "Ouverture /pains (1366×768) : 2457 ms depuis le premier octet",
+    "Ouverture /professionnels (1366×768) : 2468 ms depuis le premier octet",
+    "Ouverture / (390×844) : 2494 ms depuis le premier octet",
+    "film de l'ouverture / 390×844 : réussi à la tentative 3 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)",
+    "Ouverture /contact (390×844) : 2420 ms depuis le premier octet",
+    "Ouverture /fournil (390×844) : 2460 ms depuis le premier octet",
+    "film de l'ouverture /fournil 390×844 : réussi à la tentative 2 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)",
+    "Ouverture /marches (390×844) : 2463 ms depuis le premier octet",
+    "film de l'ouverture /marches 390×844 : réussi à la tentative 2 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)",
+    "Ouverture /pains (390×844) : 2484 ms depuis le premier octet",
+    "Ouverture /professionnels (390×844) : 2448 ms depuis le premier octet",
+    "bords de l’écran /fournil 1366×768 : réussi à la tentative 2 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)",
+    "Bords de l’écran : 526 images d’intro, 24 de voile et 162 de menu jugées (panneau immobile couvrant tout l’écran), barre de défilement classique de 15 px.",
+    "Aucun parcours propre au projet (_audit/parcours.mjs) : filtres, calculateurs, panier, réservation, fenêtres testés seulement par les contrôles généraux.",
+    "Tient dans l'écran / : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /contact : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /fournil : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /marches : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /pains : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /professionnels : aucune section épinglée ou plein écran.",
+    "Fluidité / 1366×768 (molette) : 2 % d'images lentes sur 422, tâche la plus longue 51 ms",
+    "Fluidité /contact 1366×768 (molette) : 0 % d'images lentes sur 181, tâche la plus longue 0 ms",
+    "Fluidité /fournil 1366×768 (molette) : 0 % d'images lentes sur 331, tâche la plus longue 0 ms",
+    "Fluidité /marches 1366×768 (molette) : 0 % d'images lentes sur 288, tâche la plus longue 0 ms",
+    "Fluidité /pains 1366×768 (molette) : 0 % d'images lentes sur 330, tâche la plus longue 0 ms",
+    "Fluidité /professionnels 1366×768 (molette) : 0 % d'images lentes sur 230, tâche la plus longue 0 ms",
+    "Fluidité / 390×844 (doigt) : 0 % d'images lentes sur 1432, tâche la plus longue 0 ms",
+    "Fluidité /contact 390×844 (doigt) : 0 % d'images lentes sur 1409, tâche la plus longue 0 ms",
+    "Fluidité /fournil 390×844 (doigt) : 0 % d'images lentes sur 1344, tâche la plus longue 0 ms",
+    "Fluidité /marches 390×844 (doigt) : 0 % d'images lentes sur 1354, tâche la plus longue 0 ms",
+    "Fluidité /pains 390×844 (doigt) : 0 % d'images lentes sur 1340, tâche la plus longue 0 ms",
+    "Fluidité /professionnels 390×844 (doigt) : 0 % d'images lentes sur 1341, tâche la plus longue 0 ms",
+    "Vitesse / : 1.34 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /contact : 0.46 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /fournil : 0.51 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /marches : 0.78 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /pains : 0.54 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /professionnels : 0.56 s de calcul au chargement (téléphone ralenti)."
+  ],
+  "grille": [
+    {
+      "cle": "manipuler",
+      "nom": "1. L’effet signature se manipule",
+      "statut": "absent",
+      "detail": "aucun data-grille=\"manipuler\" sur l’accueil"
+    },
+    {
+      "cle": "intro",
+      "nom": "2. L’intro devient la page",
+      "statut": "présent",
+      "detail": "objet d’ouverture sur 6 page(s), versObjet dans l’intro"
+    },
+    {
+      "cle": "voile",
+      "nom": "3. La transition reprend le motif",
+      "statut": "présent",
+      "detail": "voile en iris"
+    },
+    {
+      "cle": "fil",
+      "nom": "4. Quelque chose relie les sections et les pages",
+      "statut": "absent",
+      "detail": "sur aucune page"
+    },
+    {
+      "cle": "typo",
+      "nom": "5. Un titre fait l’événement sur chaque page",
+      "statut": "absent",
+      "detail": "sur aucune page"
+    },
+    {
+      "cle": "scene",
+      "nom": "6. La scène est un geste du métier",
+      "statut": "sans objet",
+      "detail": "aucune scène épinglée marquée ni galerie générique"
+    },
+    {
+      "cle": "retour",
+      "nom": "7. L’action principale a un retour physique",
+      "statut": "absent",
+      "detail": "sur aucune page"
+    }
+  ]
+}

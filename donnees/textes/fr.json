@@ -1,0 +1,463 @@
+{
+  "commun": {
+    "navigation": "Navigation principale",
+    "menu": "Menu",
+    "fermer": "Fermer",
+    "actionEntete": "Commander",
+    "appeler": "Appeler",
+    "sommaire": "Sommaire",
+    "retourHaut": "Retour en haut",
+    "maquette": "Maquette de démonstration : formulaires et commandes simulés, rien n’est envoyé.",
+    "evitement": "Aller au contenu",
+    "mentionIa": "Illustration générée",
+    "pause": "Pause",
+    "lecture": "Lecture",
+    "introLigne": "Boulangerie bio au levain",
+    "logoAccueil": "Panisfaire, retour à l’accueil",
+    "signature": "Boulangerie artisanale biologique et locale",
+    "mentions": "Mentions légales",
+    "confidentialite": "Politique de confidentialité",
+    "aCompleter": "à compléter",
+    "nousTrouver": "Nous trouver",
+    "suivre": "Suivre le fournil",
+    "facebook": "Panisfaire sur Facebook",
+    "nouvelOnglet": "(nouvel onglet)",
+    "horairesFournil": "Fournil ouvert lundi, mardi, mercredi et vendredi, de 16 h 30 à 19 h.",
+    "emailTexte": "E-mail",
+    "commandeEmail": "Commandes par e-mail"
+  },
+  "statut": {
+    "ouvert": "Fournil ouvert jusqu’à 19 h",
+    "bientot": "Fournil ouvert ce soir dès 16 h 30",
+    "demain": "Le fournil vous attend demain dès 16 h 30",
+    "plusTard": "Le fournil vous attend {jour} dès 16 h 30",
+    "ferie": "Jour férié : appelez le fournil pour les horaires",
+    "marcheMatin": "Ce matin au marché de {ville}",
+    "marcheSoir": "Ce soir au marché de {ville}",
+    "marcheAujourdhui": "Aujourd’hui au marché"
+  },
+  "semaine": {
+    "surtitre": "Fournil et marchés",
+    "titre": "Où trouver le pain <em>cette semaine</em>",
+    "texte": "Le fournil de Grandchamp-des-Fontaines et six marchés autour de l’Erdre. Choisissez un jour.",
+    "aujourdhui": "Aujourd’hui",
+    "aucun": "Pas de vente ce jour-là : le fournil prépare la suite.",
+    "matin": "le matin",
+    "soir": "le soir",
+    "fournilHoraires": "de 16 h 30 à 19 h",
+    "commander": "Commander pour ce lieu",
+    "carteTitre": "Plan schématique du fournil et des marchés autour de l’Erdre",
+    "carteNote": "Plan schématique, sans échelle.",
+    "erdre": "L’Erdre",
+    "loire": "La Loire",
+    "jours": "Jours de la semaine"
+  },
+  "pages": {
+    "accueil": {
+      "titre": "Panisfaire : boulangerie bio au levain à Grandchamp-des-Fontaines",
+      "description": "Pains au levain naturel, farines bio de Loire-Atlantique et de Vendée, sel de Guérande. Au fournil de Grandchamp-des-Fontaines et sur six marchés autour de l’Erdre.",
+      "nav": "Accueil",
+      "partageAlt": "Panisfaire, ma boulangerie grandeur Nature : miches au levain dans le four",
+      "accroche": "Ma boulangerie grandeur Nature"
+    },
+    "pains": {
+      "titre": "Nos pains au levain : Panisfaire",
+      "description": "Campagne, méteil, petit-épeautre, riz-sarrasin, brioche et biscuits : les recettes du fournil Panisfaire, leurs ingrédients et l’épicerie bio.",
+      "nav": "Nos pains",
+      "partageAlt": "Les pains au levain de Panisfaire",
+      "accroche": "Nos pains au levain"
+    },
+    "marches": {
+      "titre": "Marchés, horaires et commande : Panisfaire",
+      "description": "Le fournil de Grandchamp-des-Fontaines, six marchés autour de l’Erdre et la commande en ligne avec retrait au fournil ou au marché.",
+      "nav": "Marchés et commande",
+      "partageAlt": "Le pain de Panisfaire à l’étal du marché",
+      "accroche": "Où trouver notre pain"
+    },
+    "fournil": {
+      "titre": "Le fournil : Panisfaire, boulangerie grandeur Nature",
+      "description": "Roland Lamoureux et Christophe Nevoux, le levain naturel, le blé bio de Loire-Atlantique et de Vendée, le sel de Guérande : l’histoire du fournil.",
+      "nav": "Le fournil",
+      "partageAlt": "Champ de blé au lever du jour : le fournil Panisfaire",
+      "accroche": "Grandeur Nature"
+    },
+    "professionnels": {
+      "titre": "Professionnels : pain bio au levain pour la restauration et les CSE, Panisfaire",
+      "description": "Restaurants engagés, restauration collective et loi EGAlim, paniers CSE : le pain bio au levain de Panisfaire pour les professionnels.",
+      "nav": "Professionnels",
+      "partageAlt": "Corbeilles à pain prêtes sur la passe d’une cuisine",
+      "accroche": "Pour vos tables"
+    },
+    "contact": {
+      "titre": "Contact et accès : Panisfaire, Grandchamp-des-Fontaines",
+      "description": "Adresse, téléphone, horaires du fournil et formulaire de contact de Panisfaire, à Grandchamp-des-Fontaines.",
+      "nav": "Contact",
+      "partageAlt": "Plan d’accès au fournil Panisfaire",
+      "accroche": "Passez au fournil"
+    },
+    "404": {
+      "titre": "Page introuvable : Panisfaire",
+      "description": "Cette page n’existe pas ou plus.",
+      "nav": "Page introuvable",
+      "partageAlt": "Page introuvable",
+      "accroche": "Page introuvable"
+    }
+  },
+  "accueil": {
+    "hero": {
+      "surtitre": "Boulangerie bio au levain · Grandchamp-des-Fontaines",
+      "titre1": "Ma boulangerie",
+      "titre2": "grandeur <em>Nature</em>",
+      "texte": "Des pains au levain naturel, des farines bio de Loire-Atlantique et de Vendée, du sel de Guérande. Pétris au fournil, vendus au fournil et sur les marchés de l’Erdre.",
+      "action": "Où trouver le pain",
+      "commander": "Commander en ligne",
+      "alt": "Miches au levain grignées qui finissent de cuire dans le four du fournil"
+    },
+    "promesse": {
+      "surtitre": "Ce qu’il y a dans nos pains",
+      "citation": "Moins de sel, moins de sucre, moins de gluten, mais toujours plus de gourmandises !",
+      "signature": "Roland et Christophe, boulangers",
+      "levainTitre": "Le levain naturel",
+      "levainTexte": "Fait maison au fournil, il fait lever tous nos pains, en prenant son temps.",
+      "bleTitre": "Le blé bio d’ici",
+      "bleTexte": "Des farines bio de Loire-Atlantique et de Vendée, sans OGM ni intrants chimiques, de la culture à la mouture.",
+      "selTitre": "Le sel de Guérande",
+      "selTexte": "Sel marin IGP de Guérande, de Saint-Molf, et une eau nano-filtrée."
+    },
+    "vitrine": {
+      "surtitre": "La vitrine",
+      "titre": "Neuf pains, une brioche, <em>des biscuits</em>",
+      "texte": "Une gamme courte, au levain naturel, qui ne limite pas la gourmandise.",
+      "tout": "Voir les douze recettes",
+      "region": "Vitrine des pains, faites glisser"
+    },
+    "filiere": {
+      "surtitre": "Du champ au fournil",
+      "titre": "Un pain qui a <em>très peu voyagé</em>",
+      "texte": "Une filière agri-artisanale : des producteurs bio d’ici, une farine sans additif, un levain maison et un fournil que l’on voit depuis la vitrine.",
+      "e1Titre": "Le champ",
+      "e1Texte": "Le blé pousse chez les producteurs bio de Grenier Bio d’Ici, en Loire-Atlantique et en Vendée.",
+      "e2Titre": "La farine",
+      "e2Texte": "Biologique, sans OGM ni intrants chimiques, de la culture à la mouture.",
+      "e3Titre": "Le levain",
+      "e3Texte": "Notre levain naturel, fait maison : il donne au pain son goût et sa tenue.",
+      "e4Titre": "Le fournil",
+      "e4Texte": "Pétrir, façonner, grigner, cuire : tout se fait sous vos yeux, derrière la vitrine.",
+      "lien": "L’histoire du fournil"
+    },
+    "fondateurs": {
+      "surtitre": "Les boulangers",
+      "titre": "Roland et <em>Christophe</em>",
+      "texte1": "Tout a commencé par une rencontre à la sortie de l’école de leurs enfants. Ils voulaient apporter, ici, une réponse concrète aux enjeux de l’environnement.",
+      "texte2": "Ils ont tout repris à zéro : une reconversion complète, guidée par des méthodes naturelles, le bon sens et la passion du pain.",
+      "citation": "Ici on redécouvre les plaisirs simples et généreux du pain !",
+      "alt": "Roland Lamoureux et Christophe Nevoux, cofondateurs, au fournil devant les pains du jour",
+      "lien": "Découvrir le fournil"
+    },
+    "commande": {
+      "surtitre": "Commander en ligne",
+      "titre": "Réservez votre pain, <em>24 h sur 24</em>",
+      "texte": "La commande passe par Cagette, notre partenaire. Vous retirez votre pain au fournil ou au marché, à la date choisie.",
+      "e1": "Choisissez le lieu et la date de retrait",
+      "e2": "Inscrivez-vous ou connectez-vous",
+      "e3": "Choisissez vos pains dans la boutique",
+      "e4": "Payez en ligne par carte bancaire",
+      "lieux": "Retrait au fournil ou dans trois marchés",
+      "alt": "Le boulanger de Panisfaire, tablier jaune, sert un client à l’étal du marché"
+    },
+    "pros": {
+      "surtitre": "Professionnels",
+      "titre": "Restaurants, cantines, <em>comités d’entreprise</em>",
+      "texte": "Un pain bio et local sur vos tables, qui compte dans la part de produits bio demandée par la loi EGAlim. Et des paniers gourmands pour vos salariés.",
+      "lien": "L’offre professionnels",
+      "alt": "Épis de blé mûrs fraîchement récoltés"
+    },
+    "labels": {
+      "surtitre": "Labels et partenaires",
+      "titre": "Certifié bio, <em>ancré ici</em>",
+      "ab": "Certifié Agriculture Biologique par Certipaq Bio (FR-BIO-09)",
+      "circuit": "Label « Circuit court et territoire durable »",
+      "remarquable": "Entreprise Remarquable du réseau Initiative France",
+      "ruban": "Partenaires du fournil",
+      "lien": "Tous nos partenaires"
+    },
+    "fin": {
+      "titre": "À ce soir <em>au fournil</em> ?",
+      "texte": "29, avenue du Général de Gaulle, à Grandchamp-des-Fontaines. La vitrine donne sur le fournil : on peut nous voir travailler.",
+      "itineraire": "Venir au fournil",
+      "commander": "Commander en ligne",
+      "alt": "Boule de campagne farinée dont les coups de lame dessinent un sourire"
+    }
+  },
+  "pains": {
+    "tete": {
+      "surtitre": "La gamme du fournil",
+      "titre1": "Nos pains",
+      "titre2": "au <em>levain</em>",
+      "texte": "Neuf pains au levain naturel, une brioche et deux biscuits, avec leurs ingrédients. Une gamme courte et naturelle, qui ne limite pas votre gourmandise.",
+      "action": "Commander en ligne",
+      "info": "Farines bio d’ici · levain maison · sel de Guérande",
+      "alt": "Miches au levain aux grignes en épi et en spirale, sorties du four"
+    },
+    "catalogue": {
+      "titre": "Toute la gamme",
+      "filtres": "Filtrer les recettes",
+      "tous": "Tout voir",
+      "ingredients": "Ingrédients",
+      "compte": "{n} recettes",
+      "commander": "Commander"
+    },
+    "epicerie": {
+      "surtitre": "En plus du pain",
+      "titre": "L’épicerie <em>bio et locale</em>",
+      "texte": "De quoi compléter le panier : des produits bio, choisis près d’ici ou issus du commerce équitable.",
+      "bientot": "Bientôt : graines et légumineuses bio.",
+      "alt": "Étagères d’épicerie : miel, confitures, sacs de farine et œufs"
+    },
+    "allergenes": {
+      "surtitre": "Allergènes",
+      "titre": "Les allergènes, <em>pain par pain</em>",
+      "texte": "Le tableau des allergènes de toute la gamme est disponible au fournil et sur demande, par téléphone ou par e-mail.",
+      "traces": "Tous nos produits sont fabriqués au même fournil : des traces d’allergènes sont possibles dans toute la production.",
+      "appeler": "Demander le tableau"
+    },
+    "fin": {
+      "titre": "Réservez <em>votre fournée</em>",
+      "texte": "Commandez en ligne et retirez votre pain au fournil ou au marché, à la date choisie.",
+      "commander": "Commander en ligne",
+      "marches": "Voir les marchés",
+      "alt": "Figues tranchées au coupe-pâte sur le plan de travail en bois"
+    }
+  },
+  "marches": {
+    "tete": {
+      "surtitre": "Fournil et marchés",
+      "titre1": "Où trouver",
+      "titre2": "<em>notre pain</em>",
+      "texte": "Au fournil de Grandchamp-des-Fontaines quatre soirs par semaine, et sur six marchés autour de l’Erdre et à Nantes.",
+      "action": "Commander en ligne",
+      "alt": "Le boulanger de Panisfaire, tablier jaune, sert un client à l’étal du marché"
+    },
+    "fournil": {
+      "surtitre": "Le fournil",
+      "titre": "Le fournil, <em>quatre soirs</em> par semaine",
+      "texte": "Au 29, avenue du Général de Gaulle, à Grandchamp-des-Fontaines. Pain, brioche, biscuits et épicerie bio.",
+      "horairesTitre": "Horaires du fournil",
+      "ouvert": "16 h 30 – 19 h",
+      "ferme": "Fermé",
+      "note": "Le fournil est fermé le jeudi, le temps d’un recrutement.",
+      "alt": "Les boulangers au travail, vus à travers la vitrine du fournil",
+      "itineraire": "Plan d’accès"
+    },
+    "commander": {
+      "surtitre": "Commander en ligne",
+      "titre": "Réservez, puis <em>retirez</em>",
+      "texte": "La boutique en ligne est ouverte 24 h sur 24 sur Cagette, notre partenaire. Chaque lieu de retrait a sa boutique : choisissez la vôtre.",
+      "e1": "Choisissez le lieu et la date de retrait",
+      "e2": "Inscrivez-vous ou connectez-vous",
+      "e3": "Choisissez vos pains",
+      "e4": "Payez en ligne par carte",
+      "boutique": "Ouvrir la boutique",
+      "boutiqueDe": "Ouvrir la boutique de retrait : {lieu}"
+    },
+    "autrement": {
+      "surtitre": "Sans internet",
+      "titre": "Par téléphone, <em>au fournil</em> ou par e-mail",
+      "telephone": "Par téléphone ou au fournil, aux heures d’ouverture.",
+      "email": "Par e-mail, à l’adresse des commandes :",
+      "fetes": "Pour les fêtes et cérémonies, parlons-en à l’avance : la boule de campagne nature se fait sur commande."
+    },
+    "fin": {
+      "titre": "Le pain vous <em>attend</em>",
+      "texte": "Une question sur une commande, un marché, une fête ? Appelez le fournil ou écrivez-nous.",
+      "contact": "Nous écrire",
+      "pains": "Voir nos pains",
+      "alt": "Pain de campagne aux graines tranché"
+    }
+  },
+  "fournil": {
+    "tete": {
+      "surtitre": "Le fournil Panisfaire",
+      "titre1": "Grandeur",
+      "titre2": "<em>Nature</em>",
+      "texte": "Localiser l’économie du territoire et proposer, en toute indépendance, le meilleur de la nature d’ici : c’est le projet du fournil.",
+      "action": "Découvrir nos pains",
+      "info": "Certifié bio · Circuit court et territoire durable · Entreprise Remarquable",
+      "alt": "Champ de blé mûr au lever du jour, entre les haies du bocage"
+    },
+    "histoire": {
+      "surtitre": "L’histoire",
+      "titre": "Une rencontre <em>à la sortie de l’école</em>",
+      "texte1": "Roland Lamoureux et Christophe Nevoux se sont rencontrés à la sortie de l’école de leurs enfants. Ils partageaient une envie : répondre, ici, aux enjeux de l’environnement et du développement durable.",
+      "texte2": "Ils ont fait une reconversion complète vers la boulangerie, guidés par la recherche de méthodes naturelles et de bon sens. Leurs références : l’École Internationale de Boulangerie, pour le levain naturel en filière bio, et l’Institut National de la Boulangerie Pâtisserie.",
+      "texte3": "Aujourd’hui, Panisfaire sert les particuliers, les restaurants et les distributeurs, avec une filière agri-artisanale fondée sur la qualité, l’autonomie et la coopération.",
+      "alt": "Roland Lamoureux et Christophe Nevoux, cofondateurs, au fournil devant les pains du jour"
+    },
+    "levain": {
+      "surtitre": "La méthode",
+      "titre": "Tout au <em>levain naturel</em>",
+      "texte": "Tous nos pains lèvent au levain naturel, fait au fournil. Selon nous, c’est ce qui leur donne plus de saveur et une meilleure conservation.",
+      "texte2": "La brioche, le pain brioché et le riz-sarrasin reçoivent en plus un peu de levure fraîche sans gluten.",
+      "alt": "Bocal de levain naturel plein de bulles sur le plan de travail fariné"
+    },
+    "filiere": {
+      "surtitre": "La filière",
+      "titre": "D’où vient <em>chaque ingrédient</em>",
+      "bleTitre": "Le blé",
+      "bleTexte": "Les céréales viennent des producteurs bio réunis dans l’association Grenier Bio d’Ici Loire-Atlantique Vendée.",
+      "farineTitre": "La farine",
+      "farineTexte": "Biologique, sans OGM, sans intrants chimiques ni additifs, de la culture à la mouture.",
+      "selTitre": "Le sel et l’eau",
+      "selTexte": "Sel marin de Guérande IGP, de Saint-Molf, et une eau nano-filtrée.",
+      "citation": "Nos matières premières sont locales et/ou équitables."
+    },
+    "gestes": {
+      "surtitre": "La vitrine",
+      "titre": "On peut <em>nous voir travailler</em>",
+      "texte": "Le fournil donne sur la rue : à travers la vitrine, vous voyez la pâte pétrie, façonnée, grignée, enfournée. La transparence, jusque dans le geste.",
+      "a1": "Les boulangers au travail, vus à travers la vitrine du fournil",
+      "a2": "Figues tranchées au coupe-pâte sur le plan de travail en bois",
+      "a3": "Mains d’un boulanger qui façonnent une boule de pâte crue sur le plan fariné"
+    },
+    "partenaires": {
+      "surtitre": "Labels et partenaires",
+      "titre": "Ceux qui <em>font la filière</em> avec nous",
+      "ab": "Agriculture Biologique, certifié par Certipaq Bio (FR-BIO-09)",
+      "circuit": "Circuit court et territoire durable",
+      "remarquable": "Entreprise Remarquable, réseau Initiative France"
+    },
+    "fin": {
+      "titre": "Le meilleur, <em>c’est encore de goûter</em>",
+      "texte": "Passez au fournil, ou retrouvez-nous sur l’un des six marchés de la semaine.",
+      "marches": "Où trouver le pain",
+      "pains": "Nos pains",
+      "alt": "Pain de petit-épeautre pur, entier et entamé"
+    }
+  },
+  "professionnels": {
+    "tete": {
+      "surtitre": "Professionnels",
+      "titre1": "Du bon pain",
+      "titre2": "<em>pour vos tables</em>",
+      "texte": "Restaurants engagés, restauration collective, comités d’entreprise : un pain bio au levain, fait à Grandchamp-des-Fontaines avec des farines d’ici.",
+      "action": "Demander un devis",
+      "info": "Certifié Agriculture Biologique · Circuit court",
+      "alt": "Passe de cuisine d’un restaurant d’entreprise, corbeilles à pain prêtes"
+    },
+    "offres": {
+      "surtitre": "Ce que nous proposons",
+      "titre": "Quatre façons <em>de travailler ensemble</em>",
+      "o1Titre": "Restaurant engagé",
+      "o1Texte": "Un pain bio et local au levain pour accompagner votre cuisine. Les recettes, les jours et les volumes se décident ensemble.",
+      "o2Titre": "Qualité et santé",
+      "o2Texte": "Levain naturel, fermentations longues, farines bio sans additif : un pain simple, à la liste d’ingrédients courte.",
+      "o3Titre": "Bio local et loi EGAlim",
+      "o3Texte": "Notre pain est certifié Agriculture Biologique : il compte dans la part bio que la loi demande à la restauration collective.",
+      "o4Titre": "Paniers CSE",
+      "o4Texte": "Des paniers gourmands bio et locaux pour vos salariés, à composer avec nous selon la saison.",
+      "a1": "Méteil seigle et froment coupé en deux, croûte très cuite",
+      "a2": "Pain de campagne semi-complet entamé",
+      "a3": "Sechskornbrot, pains moulés couverts de graines",
+      "a4": "Cantuccini aux amandes, tranchés en biais"
+    },
+    "egalim": {
+      "surtitre": "La loi EGAlim",
+      "titre": "Ce que la loi demande <em>à la restauration collective</em>",
+      "texte": "Depuis le 1er janvier 2022, les restaurants collectifs publics doivent servir, en valeur d’achat, au moins 50 % de produits durables et de qualité, dont au moins 20 % de produits biologiques. Depuis le 1er janvier 2024, l’obligation vaut pour tous les restaurants collectifs, publics et privés.",
+      "j1": "de produits durables et de qualité",
+      "j2": "de produits issus de l’agriculture biologique",
+      "source": "Source : loi n° 2018-938 du 30 octobre 2018 dite EGAlim, complétée par la loi Climat et résilience.",
+      "note": "Notre pain, certifié bio, entre dans les deux parts."
+    },
+    "devis": {
+      "surtitre": "Demande de devis",
+      "titre": "Parlons de <em>vos besoins</em>",
+      "texte": "Trois questions pour préparer un premier échange. Nous vous rappelons pour fixer recettes, jours et volumes.",
+      "e1": "Votre établissement",
+      "type": "Type d’établissement",
+      "t1": "Restaurant",
+      "t2": "Restauration collective (cantine, EHPAD, entreprise)",
+      "t3": "Comité d’entreprise ou CSE",
+      "t4": "Épicerie ou distribution",
+      "etablissement": "Nom de l’établissement",
+      "commune": "Commune",
+      "e2": "Vos besoins",
+      "frequence": "Fréquence",
+      "f1": "Chaque semaine",
+      "f2": "Plusieurs fois par semaine",
+      "f3": "Ponctuellement (événement, fêtes)",
+      "volume": "Volume estimé",
+      "v1": "Quelques pains",
+      "v2": "Une à deux corbeilles par jour",
+      "v3": "Plus, à préciser",
+      "e3": "Vos coordonnées",
+      "nom": "Nom et prénom",
+      "email": "E-mail",
+      "telephone": "Téléphone",
+      "message": "Précisions (facultatif)",
+      "envoyer": "Envoyer la demande",
+      "donnees": "Vos coordonnées servent uniquement à répondre à votre demande.",
+      "envoye": "Demande simulée : rien n’a été envoyé. Sur le site définitif, le fournil vous rappellerait."
+    },
+    "fin": {
+      "titre": "Goûtez avant <em>de décider</em>",
+      "texte": "Le plus simple pour choisir : passer au fournil, ou nous appeler pour organiser une dégustation.",
+      "appeler": "Appeler le fournil",
+      "pains": "Voir la gamme",
+      "alt": "Pain riz-sarrasin coupé, mie claire et fondante"
+    }
+  },
+  "contact": {
+    "tete": {
+      "surtitre": "Contact",
+      "titre1": "Passez",
+      "titre2": "<em>au fournil</em>",
+      "texte": "29, avenue du Général de Gaulle, 44119 Grandchamp-des-Fontaines, au nord de Nantes.",
+      "action": "Nous écrire",
+      "carteTitre": "Plan schématique : de Nantes au fournil de Grandchamp-des-Fontaines",
+      "nantes": "Nantes",
+      "grandchamp": "Grandchamp-des-Fontaines",
+      "fournil": "Le fournil"
+    },
+    "coordonnees": {
+      "titre": "Coordonnées",
+      "adresse": "Adresse",
+      "telephone": "Téléphone",
+      "email": "E-mail",
+      "commandes": "Commandes",
+      "horaires": "Horaires du fournil",
+      "reseaux": "Réseaux"
+    },
+    "formulaire": {
+      "surtitre": "Nous écrire",
+      "titre": "Une question, <em>une commande spéciale</em> ?",
+      "texte": "Pour un pain, une fête, une commande de groupe ou un partenariat. Réponse par e-mail ou par téléphone.",
+      "nom": "Nom et prénom",
+      "email": "E-mail",
+      "telephone": "Téléphone (facultatif)",
+      "sujet": "Sujet",
+      "s1": "Une question sur nos pains",
+      "s2": "Fêtes et cérémonies",
+      "s3": "Professionnels",
+      "s4": "Autre",
+      "message": "Votre message",
+      "envoyer": "Envoyer",
+      "donnees": "Vos coordonnées servent uniquement à vous répondre.",
+      "envoye": "Message simulé : rien n’a été envoyé. Sur le site définitif, le fournil vous répondrait.",
+      "alt": "Mains qui versent l’eau dans la fontaine de farine"
+    }
+  },
+  "introuvable": {
+    "titre": "Cette page n’est pas <em>sortie du four</em>",
+    "texte": "Elle n’existe pas, ou plus. Le pain, lui, est toujours là.",
+    "retour": "Retour à l’accueil",
+    "pains": "Voir nos pains",
+    "alt": "Panier de pousse vide et fariné, la pâte est déjà partie"
+  },
+  "formulaire": {
+    "requis": "Ce champ est à remplir.",
+    "email": "Adresse e-mail à vérifier (exemple : nom@domaine.fr).",
+    "telephone": "Numéro à vérifier (10 chiffres).",
+    "confidentialite": "Politique de confidentialité : à compléter."
+  }
+}

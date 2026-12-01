@@ -1,0 +1,186 @@
+{
+  "lieux": {
+    "fournil": {
+      "nom": "Le fournil",
+      "ville": "Grandchamp-des-Fontaines",
+      "adresse": "29, avenue du Général de Gaulle",
+      "x": 149,
+      "y": 274,
+      "cagette": "https://app.cagette.net/group/14933",
+      "fournil": true,
+      "court": "Grandchamp",
+      "lx": 167,
+      "ly": 300,
+      "ancre": "start"
+    },
+    "suce": {
+      "nom": "Marché de Sucé-sur-Erdre",
+      "ville": "Sucé-sur-Erdre",
+      "x": 392,
+      "y": 326,
+      "court": "Sucé",
+      "lx": 414,
+      "ly": 364,
+      "ancre": "start"
+    },
+    "bouchaud": {
+      "nom": "Marché de Bouchaud",
+      "ville": "Nantes, Bouchaud – Croix-Rouge",
+      "adresse": "rue Bouchaud",
+      "x": 264,
+      "y": 640,
+      "cagette": "https://app.cagette.net/group/19339",
+      "court": "Bouchaud",
+      "lx": 250,
+      "ly": 630,
+      "ancre": "end"
+    },
+    "nort": {
+      "nom": "Marché de Nort-sur-Erdre",
+      "ville": "Nort-sur-Erdre",
+      "x": 485,
+      "y": 66,
+      "court": "Nort",
+      "lx": 470,
+      "ly": 104,
+      "ancre": "end"
+    },
+    "chapelle": {
+      "nom": "Marché de La Chapelle-sur-Erdre",
+      "ville": "La Chapelle-sur-Erdre",
+      "x": 325,
+      "y": 450,
+      "court": "La Chapelle",
+      "lx": 310,
+      "ly": 478,
+      "ancre": "end"
+    },
+    "chantilly": {
+      "nom": "Marché du Petit-Chantilly",
+      "ville": "Orvault, Petit-Chantilly",
+      "adresse": "rue de Kindia",
+      "x": 132,
+      "y": 549,
+      "cagette": "https://app.cagette.net/group/19340",
+      "court": "Petit-Chantilly",
+      "lx": 148,
+      "ly": 584,
+      "ancre": "start"
+    },
+    "porterie": {
+      "nom": "Marché de Saint-Joseph-de-Porterie",
+      "ville": "Nantes, Saint-Joseph-de-Porterie",
+      "adresse": "place des Tonneliers",
+      "x": 440,
+      "y": 560,
+      "cagette": "https://app.cagette.net/group/19341",
+      "court": "St-Joseph",
+      "lx": 456,
+      "ly": 596,
+      "ancre": "start"
+    }
+  },
+  "jours": [
+    {
+      "n": 1,
+      "nom": "Lundi",
+      "court": "Lun",
+      "rdv": [
+        {
+          "lieu": "fournil",
+          "moment": "soir"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "nom": "Mardi",
+      "court": "Mar",
+      "rdv": [
+        {
+          "lieu": "suce",
+          "moment": "matin"
+        },
+        {
+          "lieu": "bouchaud",
+          "moment": "soir"
+        },
+        {
+          "lieu": "fournil",
+          "moment": "soir"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "nom": "Mercredi",
+      "court": "Mer",
+      "rdv": [
+        {
+          "lieu": "fournil",
+          "moment": "soir"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "nom": "Jeudi",
+      "court": "Jeu",
+      "rdv": []
+    },
+    {
+      "n": 5,
+      "nom": "Vendredi",
+      "court": "Ven",
+      "rdv": [
+        {
+          "lieu": "nort",
+          "moment": "matin"
+        },
+        {
+          "lieu": "chapelle",
+          "moment": "matin"
+        },
+        {
+          "lieu": "suce",
+          "moment": "soir"
+        },
+        {
+          "lieu": "chantilly",
+          "moment": "soir"
+        },
+        {
+          "lieu": "fournil",
+          "moment": "soir"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "nom": "Samedi",
+      "court": "Sam",
+      "rdv": [
+        {
+          "lieu": "porterie",
+          "moment": "matin"
+        }
+      ]
+    },
+    {
+      "n": 0,
+      "nom": "Dimanche",
+      "court": "Dim",
+      "rdv": []
+    }
+  ],
+  "fournil": {
+    "jours": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "ouvre": "16:30",
+    "ferme": "19:00"
+  }
+}

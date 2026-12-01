@@ -1,0 +1,399 @@
+[
+ {
+  "source": "recu/etalonne/lundi-vendredi-16h30-19h.jpg",
+  "nom": "ouverture-four",
+  "role": "ouverture",
+  "alt": "Miches au levain grignées qui finissent de cuire dans le four du fournil",
+  "beaute": 5,
+  "mobile": "1:1",
+  "source_mobile": "recu/etalonne/four-miche-carre.jpg",
+  "zone_texte": "gauche",
+  "page": "accueil"
+ },
+ {
+  "source": "recu/etalonne/lundi-vendredi-16h30-19h-2.jpg",
+  "nom": "marche-etal",
+  "role": "ouverture",
+  "alt": "Le boulanger de Panisfaire, tablier jaune, sert un client à l'étal du marché",
+  "beaute": 4,
+  "ratio": "4:5",
+  "mobile": "4:5",
+  "cadrage": [
+   62,
+   30
+  ],
+  "page": "marches",
+  "largeurs": [
+   640,
+   1000
+  ]
+ },
+ {
+  "source": "recu/etalonne/roland-lamoureux-christophe-nevoux.jpg",
+  "nom": "fondateurs",
+  "role": "portrait",
+  "alt": "Roland Lamoureux et Christophe Nevoux, cofondateurs, au fournil devant les pains du jour",
+  "beaute": 4,
+  "ratio": "4:5",
+  "largeurs": [
+   640,
+   960,
+   1280
+  ]
+ },
+ {
+  "source": "recu/etalonne/pains-levain-naturel.jpg",
+  "nom": "pains-ouverture",
+  "role": "ouverture",
+  "alt": "Miches au levain aux grignes en épi et en spirale, sorties du four",
+  "beaute": 4,
+  "ratio": "1:1",
+  "mobile": "1:1",
+  "page": "pains"
+ },
+ {
+  "source": "recu/etalonne/boule-pain-campagne-nature.jpg",
+  "nom": "boule-sourire",
+  "role": "section-fond",
+  "alt": "Boule de campagne farinée dont les coups de lame dessinent un sourire",
+  "beaute": 5,
+  "ratio": "1:1",
+  "largeurs": [
+   640,
+   960,
+   1440
+  ]
+ },
+ {
+  "source": "recu/etalonne/tranchage-figues-qualite-optimum.jpg",
+  "nom": "geste-figues",
+  "role": "galerie",
+  "alt": "Figues tranchées au coupe-pâte sur le plan de travail en bois",
+  "beaute": 4,
+  "ratio": "3:2"
+ },
+ {
+  "source": "recu/etalonne/recolte-ble.jpg",
+  "nom": "ble-recolte",
+  "role": "galerie",
+  "alt": "Épis de blé mûrs fraîchement récoltés",
+  "beaute": 4,
+  "ratio": "3:2"
+ },
+ {
+  "source": "recu/etalonne/peut-nous-voir-travailler.jpg",
+  "nom": "vitrine-fournil",
+  "role": "galerie",
+  "alt": "Les boulangers au travail, vus à travers la vitrine du fournil",
+  "beaute": 3,
+  "ratio": "3:2",
+  "cadrage": [
+   40,
+   40
+  ]
+ },
+ {
+  "source": "recu/etalonne/partenaires-panisfaire.jpg",
+  "nom": "epi-vert",
+  "role": "vignette",
+  "alt": "Épi de blé encore vert, en gros plan",
+  "beaute": 4,
+  "ratio": "3:4"
+ },
+ {
+  "source": "recu/etalonne/artisans-boulangers-biologiques.jpg",
+  "nom": "mains-farine",
+  "role": "vignette",
+  "alt": "Mains qui versent l'eau dans la fontaine de farine",
+  "beaute": 3,
+  "ratio": "4:3"
+ },
+ {
+  "source": "recu/etalonne/pain-campagne-graines.jpg",
+  "nom": "p-graines",
+  "role": "produit",
+  "alt": "Pain de campagne aux graines tranché, mie parsemée de graines",
+  "beaute": 4,
+  "ratio": "1:1",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ]
+ },
+ {
+  "source": "recu/etalonne/pain-campagne-semi-complet.jpg",
+  "nom": "p-semi-complet",
+  "role": "produit",
+  "alt": "Pain de campagne semi-complet entamé, tranches à la mie brune",
+  "beaute": 4,
+  "ratio": "1:1",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ]
+ },
+ {
+  "source": "recu/etalonne/pain-campagne-brioche-huile.jpg",
+  "nom": "p-brioche-huile",
+  "role": "produit",
+  "alt": "Pains de campagne briochés à l'huile, moulés et tranchés",
+  "beaute": 4,
+  "ratio": "1:1",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ]
+ },
+ {
+  "source": "recu/etalonne/pain-campagne-noix-figues.jpg",
+  "nom": "p-noix-figues",
+  "role": "produit",
+  "alt": "Tranche de pain aux noix, figues et raisins",
+  "beaute": 4,
+  "ratio": "1:1",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ]
+ },
+ {
+  "source": "recu/etalonne/meteil-seigle-froment.jpg",
+  "nom": "p-meteil",
+  "role": "produit",
+  "alt": "Méteil seigle et froment coupé en deux, croûte très cuite",
+  "beaute": 4,
+  "ratio": "1:1",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ]
+ },
+ {
+  "source": "recu/etalonne/sechskornbrot-pain-seigle-6.jpg",
+  "nom": "p-sechskorn",
+  "role": "produit",
+  "alt": "Sechskornbrot, pains moulés couverts de graines",
+  "beaute": 4,
+  "ratio": "1:1",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ]
+ },
+ {
+  "source": "recu/etalonne/petit-epeautre-pur.jpg",
+  "nom": "p-petit-epeautre",
+  "role": "produit",
+  "alt": "Pain de petit-épeautre pur, entier et entamé",
+  "beaute": 4,
+  "ratio": "1:1",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ]
+ },
+ {
+  "source": "recu/etalonne/pain-riz-sarrasin-naturellement.jpg",
+  "nom": "p-riz-sarrasin",
+  "role": "produit",
+  "alt": "Pain riz-sarrasin coupé, mie claire et fondante",
+  "beaute": 4,
+  "ratio": "1:1",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ]
+ },
+ {
+  "source": "recu/etalonne/boule-pain-campagne-nature.jpg",
+  "nom": "p-boule",
+  "role": "produit",
+  "alt": "Boule de campagne nature farinée et grignée",
+  "beaute": 4,
+  "ratio": "1:1",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ]
+ },
+ {
+  "source": "recu/etalonne/brioche-levain-2.jpg",
+  "nom": "p-brioche",
+  "role": "produit",
+  "alt": "Brioches au levain dorées sur la grille",
+  "beaute": 4,
+  "ratio": "1:1",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ]
+ },
+ {
+  "source": "recu/etalonne/croquant-cantuccini-italie-se.jpg",
+  "nom": "p-cantuccini",
+  "role": "produit",
+  "alt": "Cantuccini aux amandes, tranchés en biais",
+  "beaute": 4,
+  "ratio": "1:1",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ]
+ },
+ {
+  "source": "recu/etalonne/biscuits.jpg",
+  "nom": "p-seigle-choco",
+  "role": "produit",
+  "alt": "Biscuits ronds bruns du fournil, en tas",
+  "beaute": 4,
+  "ratio": "1:1",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ]
+ },
+ {
+  "source": "recu/site/panisfaire-recu/logo-clair.png",
+  "nom": "logo-clair",
+  "role": "logo",
+  "alt": "Panisfaire, boulangerie artisanale biologique et locale"
+ },
+ {
+  "source": "recu/site/panisfaire-recu/logo-ab-francais-europeen.jpg",
+  "nom": "logo-ab",
+  "role": "logo",
+  "alt": "Logo AB et logo bio européen, certifié par Certipaq Bio FR-BIO-09"
+ },
+ {
+  "source": "recu/grok/fournil-ouverture.jpg",
+  "nom": "grok/fournil-ouverture",
+  "role": "ouverture",
+  "page": "Le fournil",
+  "emplacement": "Ouverture plein cadre, titre à gauche",
+  "priorite": "Indispensable",
+  "consigne_scene": "Wide view at dawn over gently rolling bocage farmland of western France: a ripe wheat field in the foreground, old hedgerows and a few oak trees, thin mist in the low ground, soft golden light grazing the ears, a wide calm band of pale sky on the left third, no buildings, no road, no people, no machinery.",
+  "alt": "Champ de blé mûr au lever du jour, entre les haies du bocage",
+  "zone_texte": "gauche",
+  "mobile": true,
+  "source_mobile": "recu/grok/fournil-ouverture-portrait.jpg",
+  "beaute": 5
+ },
+ {
+  "source": "recu/grok/champ.jpg",
+  "nom": "grok/champ",
+  "role": "galerie",
+  "page": "Accueil et Le fournil",
+  "emplacement": "Étape 1 de « Du champ au fournil »",
+  "priorite": "Indispensable",
+  "consigne_scene": "Close view of ripe organic wheat ears at golden hour, slightly backlit, a blurred line of hedgerow and oak trees behind, a few poppies at the edge, shallow depth of field, no people.",
+  "alt": "Épis de blé mûrs au soleil du soir, haie bocagère en arrière-plan",
+  "ratio": "3:2",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/meule.jpg",
+  "nom": "grok/meule",
+  "role": "galerie",
+  "page": "Accueil et Le fournil",
+  "emplacement": "Étape 2 « La farine »",
+  "priorite": "Conseillée",
+  "consigne_scene": "A small heap of freshly stone-ground wholemeal flour on a pale oak board, a few whole wheat grains scattered beside it, a rough grey millstone edge just visible at the top of the frame, flour dust in the side light, no hands, no bag, no label.",
+  "alt": "Farine fraîchement moulue sur une planche, à côté de grains de blé",
+  "ratio": "3:2",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/levain.jpg",
+  "nom": "grok/levain",
+  "role": "section-fond",
+  "page": "Accueil et Le fournil",
+  "emplacement": "Étape 3 « Le levain » et grand fond de la page Le fournil",
+  "priorite": "Indispensable",
+  "consigne_scene": "A wide plain glass jar of bubbly sourdough starter on a flour-dusted oak worktable, the starter risen with dozens of small bubbles visible through the glass, a linen cloth folded beside it, a wooden spoon resting nearby, a calm empty area on the right half, no label on the jar, no hands.",
+  "alt": "Bocal de levain naturel plein de bulles sur le plan de travail fariné",
+  "zone_texte": "droite",
+  "ratio": "16:9",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/faconnage.jpg",
+  "nom": "grok/faconnage",
+  "role": "galerie",
+  "page": "Le fournil",
+  "emplacement": "Galerie « On peut nous voir travailler »",
+  "priorite": "Conseillée",
+  "consigne_scene": "Over-the-shoulder view of a baker's two floured hands gently shaping one round ball of raw dough on a flour-dusted wooden bench, a dough scraper lying nearby, forearms in rolled white sleeves, face out of frame, one simple gesture.",
+  "alt": "Mains d'un boulanger qui façonnent une boule de pâte crue sur le plan fariné",
+  "ratio": "3:2",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/sel.jpg",
+  "nom": "grok/sel",
+  "role": "galerie",
+  "page": "Le fournil",
+  "emplacement": "Filière : le sel marin",
+  "priorite": "Conseillée",
+  "consigne_scene": "Traditional Atlantic salt marsh at golden hour: shallow rectangular clay salt pans reflecting the sky, a small mound of grey sea salt crystals on the clay bank in the foreground, a wooden salt rake lying flat beside it, no people, no buildings, no signs.",
+  "alt": "Marais salant au soir, petit tas de sel gris au bord d'un œillet",
+  "ratio": "3:2",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/pros-ouverture.jpg",
+  "nom": "grok/pros-ouverture",
+  "role": "ouverture",
+  "page": "Professionnels",
+  "emplacement": "Ouverture plein cadre, titre à gauche",
+  "priorite": "Indispensable",
+  "consigne_scene": "A bright professional kitchen pass in a company restaurant in the morning, stainless steel counter with three empty wicker bread baskets lined with raw linen, a stack of clean white plates, soft daylight from a large window, the left half calm and uncluttered, nobody in the room, no logo, no menu board.",
+  "alt": "Passe de cuisine d'un restaurant d'entreprise, corbeilles à pain en lin prêtes",
+  "zone_texte": "gauche",
+  "mobile": true,
+  "source_mobile": "recu/grok/pros-ouverture-portrait.jpg",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/epicerie.jpg",
+  "nom": "grok/epicerie",
+  "role": "galerie",
+  "page": "Nos pains",
+  "emplacement": "Section « L’épicerie bio et locale »",
+  "priorite": "Conseillée",
+  "consigne_scene": "Rustic pale wooden shelves in a small village grocery: unlabelled glass jars of golden honey and dark jam, plain kraft paper flour sacks with no print, a basket of brown eggs, a small bowl of grey sea salt, soft window light, no labels, no prices, no brand.",
+  "alt": "Étagères d'épicerie : miel, confitures, sacs de farine et œufs",
+  "ratio": "3:2",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/page-404.jpg",
+  "nom": "grok/page-404",
+  "role": "404",
+  "page": "404",
+  "emplacement": "Image en tête de la page introuvable",
+  "priorite": "Conseillée",
+  "consigne_scene": "An empty round linen-lined proofing basket dusted with flour on a pale oak table, a little flour scattered around it as if the dough had just left, a dough scraper resting beside it, gentle humour, calm empty area at the top.",
+  "alt": "Panier de pousse vide et fariné, la pâte est déjà partie",
+  "zone_texte": "haut",
+  "ratio": "16:9",
+  "beaute": 4
+ },
+ {
+  "source": "recu/site/panisfaire-recu/circuitcourt-territoire-sans-fond.png",
+  "nom": "logo-circuit",
+  "role": "logo",
+  "alt": "Label Circuit court et territoire durable"
+ }
+]

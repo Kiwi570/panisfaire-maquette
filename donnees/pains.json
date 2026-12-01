@@ -1,0 +1,62 @@
+{
+  "categories": [
+    { "cle": "campagne", "nom": "Pains de campagne" },
+    { "cle": "caractere", "nom": "Pains de caractère" },
+    { "cle": "sans-ble", "nom": "Sans blé" },
+    { "cle": "gourmand", "nom": "Brioche et biscuits" }
+  ],
+  "produits": [
+    { "id": "graines", "nom": "Campagne aux graines", "categorie": "campagne", "image": "p-graines", "vitrine": true,
+      "texte": "Lin, courge et tournesol : des arômes grillés, une mie entre croquant et moelleux. Le pain à tout faire.",
+      "ingredients": "Farine de blé T65, levain de seigle, graines de lin, de courge et de tournesol, sel de Guérande." },
+    { "id": "semi-complet", "nom": "Campagne semi-complet", "categorie": "campagne", "image": "p-semi-complet", "vitrine": true,
+      "texte": "Farine T80 et son de blé : une mie plus brune, un goût franc de céréale.",
+      "ingredients": "Farine de blé T80, levain de seigle, son, sel de Guérande." },
+    { "id": "brioche-huile", "nom": "Campagne brioché à l’huile", "categorie": "campagne", "image": "p-brioche-huile", "vitrine": true,
+      "texte": "Huile d’olive fruitée de Calabre et une pointe de sucre de canne : un pain de mie qui reste moelleux. Idéal en croque-monsieur.",
+      "ingredients": "Farine de blé T65, levain de seigle, huile d’olive fruitée de Calabre, levure fraîche sans gluten, sel de Guérande, sucre de canne." },
+    { "id": "noix-figues", "nom": "Noix, figues, raisins", "categorie": "campagne", "image": "p-noix-figues", "vitrine": true,
+      "texte": "Noix du Périgord, figues et raisins de Corinthe : le pain d’automne, pour le fromage et le sucré-salé.",
+      "ingredients": "Farine de blé T65, levain de seigle, noix du Périgord, figues de Turquie, raisins de Corinthe, sel de Guérande." },
+    { "id": "boule", "nom": "Boule de campagne nature", "categorie": "campagne", "image": "p-boule", "vitrine": false,
+      "texte": "La boule nature, grignée à la main. Sur commande.",
+      "ingredients": "Détail des ingrédients au fournil." },
+    { "id": "meteil", "nom": "Méteil seigle et froment", "categorie": "caractere", "image": "p-meteil", "vitrine": true,
+      "texte": "Seigle T150 et froment : un pain de caractère, du terroir ligérien, qui aime les produits de la mer.",
+      "ingredients": "Farine de blé T65, farine de seigle T150, levain de seigle, sel de Guérande." },
+    { "id": "sechskorn", "nom": "Sechskornbrot", "categorie": "caractere", "image": "p-sechskorn", "vitrine": true,
+      "texte": "Le pain aux graines de tradition allemande : lin, courge, tournesol et avoine, jusque sur la croûte.",
+      "ingredients": "Farine de blé T65, seigle, graines de lin, de courge, de tournesol et d’avoine, levain de seigle, sel de Guérande." },
+    { "id": "petit-epeautre", "nom": "Petit-épeautre pur", "categorie": "caractere", "image": "p-petit-epeautre", "vitrine": true,
+      "texte": "Petit-épeautre semi-complet et son propre levain : un pain très aromatique, qui accompagne le foie gras.",
+      "ingredients": "Petit-épeautre semi-complet, levain de petit-épeautre, sel de Guérande." },
+    { "id": "riz-sarrasin", "nom": "Riz-sarrasin", "categorie": "sans-ble", "image": "p-riz-sarrasin", "vitrine": true,
+      "texte": "Farines de riz et de sarrasin, levain de riz : une mie humide et fondante, sans farine de blé.",
+      "ingredients": "Farines de riz et de sarrasin, levain de riz, levure fraîche sans gluten, sel de Guérande, psyllium, huile d’olive fruitée de Toscane." },
+    { "id": "brioche", "nom": "Brioche nature au levain", "categorie": "gourmand", "image": "p-brioche", "vitrine": true,
+      "texte": "Beurre, œufs frais et sucre de canne, sur levain : moelleuse et de bonne garde, pour le petit-déjeuner ou le goûter.",
+      "ingredients": "Farine de blé T65, levain de seigle, levure fraîche sans gluten, œufs frais, beurre, sucre de canne, sel de Guérande." },
+    { "id": "cantuccini", "nom": "Cantuccini", "categorie": "gourmand", "image": "p-cantuccini", "vitrine": true,
+      "texte": "Amandes, beurre et sucre de canne complet : le biscuit croquant à l’italienne, fait ici.",
+      "ingredients": "Farine de blé T65, beurre, sucre de canne complet, œufs frais, amandes, poudre à lever, sel de Guérande." },
+    { "id": "seigle-choco", "nom": "Biscuits seigle-choco", "categorie": "gourmand", "image": "p-seigle-choco", "vitrine": false,
+      "texte": "Le seigle et le chocolat, réunis dans un biscuit.",
+      "ingredients": "Farine de blé T65, seigle, beurre, sucre de canne, œufs, poudre à lever, sel de Guérande." }
+  ],
+  "epicerie": [
+    "Farines bio", "Œufs bio", "Miels et confitures bio", "Cafés et tisanes bio", "Fromages bio", "Sel marin IGP bio",
+    "Huiles bio de tournesol oléique et de colza", "Micro-cave bio : kombucha, bières et vins naturels sans sulfites"
+  ],
+  "partenaires": [
+    { "nom": "Grenier Bio d’Ici", "role": "Les producteurs de blé bio de Loire-Atlantique et de Vendée" },
+    { "nom": "École Internationale de Boulangerie", "role": "Référence du levain naturel en filière bio" },
+    { "nom": "INBP", "role": "Institut National de la Boulangerie Pâtisserie" },
+    { "nom": "Initiative France", "role": "Label Entreprise Remarquable" },
+    { "nom": "CIGALES Pays de la Loire", "role": "Épargne solidaire locale" },
+    { "nom": "France Active · Fondes", "role": "Financement solidaire" },
+    { "nom": "Interbio Pays de la Loire", "role": "Filière bio régionale" },
+    { "nom": "Route de la Bio", "role": "Réseau bio des Pays de la Loire" },
+    { "nom": "Entrepreneurs Bio Pays de la Loire", "role": "Réseau d’entreprises bio" },
+    { "nom": "Camani Films", "role": "Films et capsules vidéo" }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-01T16:05:41.897Z",
+  "plan": "/home/claude/panisfaire-maquette/plan-images.json",
+  "attendus": 11,
+  "recus": 11,
+  "planches": [
+    "planche.jpg"
+  ],
+  "inconnus": [],
+  "manquants": [],
+  "a_regenerer": [
+    {
+      "fichier": "fournil-ouverture-portrait.jpg",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "consigne_corrigee": "Wide view at dawn over gently rolling bocage farmland of western France: a ripe wheat field in the foreground, old hedgerows and a few oak trees, thin mist in the low ground, soft golden light grazing the ears, a wide calm band of pale sky on the left third, no buildings, no road, no people, no machinery. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Photorealistic editorial still life for a high-end craft workshop, warm, honest and natural mood, palette of warm flour cream, rye-crust brown, ripe wheat gold and a small touch of soft lemon yellow, soft low early-morning side light, tactile flour-dusted pale oak, raw linen, ripe wheat and rough grey stone, set in the bocage countryside and a small organic sourdough bakery of western France on a calm early morning, soft raking light that reveals the texture of the material, gentle shadows, shallow depth of field, subtle film grain, calm and tactile, modern minimal composition with generous negative space. No finished piece, no artwork, no product presented as the craftsman's own work, no branded machine, no tattoo designs, no people's faces. The bocage countryside and a small organic sourdough bakery of western France landscape only, described by its real features: no tea plantation, no rice terraces, no high mountains, no tropical vegetation, no power lines, no pylons, no modern buildings. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "levain.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "A wide plain glass jar of bubbly sourdough starter on a flour-dusted oak worktable, the starter risen with dozens of small bubbles visible through the glass, a linen cloth folded beside it, a wooden spoon resting nearby, a calm empty area on the right half, no label on the jar, no hands. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, calm empty area in the right third of the frame for a title. Photorealistic editorial still life for a high-end craft workshop, warm, honest and natural mood, palette of warm flour cream, rye-crust brown, ripe wheat gold and a small touch of soft lemon yellow, soft low early-morning side light, tactile flour-dusted pale oak, raw linen, ripe wheat and rough grey stone, set in the bocage countryside and a small organic sourdough bakery of western France on a calm early morning, soft raking light that reveals the texture of the material, gentle shadows, shallow depth of field, subtle film grain, calm and tactile, modern minimal composition with generous negative space. No finished piece, no artwork, no product presented as the craftsman's own work, no branded machine, no tattoo designs, no people's faces. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "pros-ouverture-portrait.jpg",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "consigne_corrigee": "A bright professional kitchen pass in a company restaurant in the morning, stainless steel counter with three empty wicker bread baskets lined with raw linen, a stack of clean white plates, soft daylight from a large window, the left half calm and uncluttered, nobody in the room, no logo, no menu board. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Photorealistic editorial still life for a high-end craft workshop, warm, honest and natural mood, palette of warm flour cream, rye-crust brown, ripe wheat gold and a small touch of soft lemon yellow, soft low early-morning side light, tactile flour-dusted pale oak, raw linen, ripe wheat and rough grey stone, set in the bocage countryside and a small organic sourdough bakery of western France on a calm early morning, soft raking light that reveals the texture of the material, gentle shadows, shallow depth of field, subtle film grain, calm and tactile, modern minimal composition with generous negative space. No finished piece, no artwork, no product presented as the craftsman's own work, no branded machine, no tattoo designs, no people's faces. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "page-404.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "An empty round linen-lined proofing basket dusted with flour on a pale oak table, a little flour scattered around it as if the dough had just left, a dough scraper resting beside it, gentle humour, calm empty area at the top. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Photorealistic editorial still life for a high-end craft workshop, warm, honest and natural mood, palette of warm flour cream, rye-crust brown, ripe wheat gold and a small touch of soft lemon yellow, soft low early-morning side light, tactile flour-dusted pale oak, raw linen, ripe wheat and rough grey stone, set in the bocage countryside and a small organic sourdough bakery of western France on a calm early morning, soft raking light that reveals the texture of the material, gentle shadows, shallow depth of field, subtle film grain, calm and tactile, modern minimal composition with generous negative space. No finished piece, no artwork, no product presented as the craftsman's own work, no branded machine, no tattoo designs, no people's faces. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    }
+  ],
+  "images": [
+    {
+      "nom": "grok/fournil-ouverture",
+      "attendu": "fournil-ouverture.jpg",
+      "fichier": "fournil-ouverture.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": []
+    },
+    {
+      "nom": "grok/fournil-ouverture",
+      "mobile": true,
+      "attendu": "fournil-ouverture-portrait.jpg",
+      "fichier": "fournil-ouverture-portrait.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1320,
+      "hauteur": 2347,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "Wide view at dawn over gently rolling bocage farmland of western France: a ripe wheat field in the foreground, old hedgerows and a few oak trees, thin mist in the low ground, soft golden light grazing the ears, a wide calm band of pale sky on the left third, no buildings, no road, no people, no machinery. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Photorealistic editorial still life for a high-end craft workshop, warm, honest and natural mood, palette of warm flour cream, rye-crust brown, ripe wheat gold and a small touch of soft lemon yellow, soft low early-morning side light, tactile flour-dusted pale oak, raw linen, ripe wheat and rough grey stone, set in the bocage countryside and a small organic sourdough bakery of western France on a calm early morning, soft raking light that reveals the texture of the material, gentle shadows, shallow depth of field, subtle film grain, calm and tactile, modern minimal composition with generous negative space. No finished piece, no artwork, no product presented as the craftsman's own work, no branded machine, no tattoo designs, no people's faces. The bocage countryside and a small organic sourdough bakery of western France landscape only, described by its real features: no tea plantation, no rice terraces, no high mountains, no tropical vegetation, no power lines, no pylons, no modern buildings. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/champ",
+      "attendu": "champ.jpg",
+      "fichier": "champ.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": []
+    },
+    {
+      "nom": "grok/meule",
+      "attendu": "meule.jpg",
+      "fichier": "meule.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/levain",
+      "attendu": "levain.jpg",
+      "fichier": "levain.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A wide plain glass jar of bubbly sourdough starter on a flour-dusted oak worktable, the starter risen with dozens of small bubbles visible through the glass, a linen cloth folded beside it, a wooden spoon resting nearby, a calm empty area on the right half, no label on the jar, no hands. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, calm empty area in the right third of the frame for a title. Photorealistic editorial still life for a high-end craft workshop, warm, honest and natural mood, palette of warm flour cream, rye-crust brown, ripe wheat gold and a small touch of soft lemon yellow, soft low early-morning side light, tactile flour-dusted pale oak, raw linen, ripe wheat and rough grey stone, set in the bocage countryside and a small organic sourdough bakery of western France on a calm early morning, soft raking light that reveals the texture of the material, gentle shadows, shallow depth of field, subtle film grain, calm and tactile, modern minimal composition with generous negative space. No finished piece, no artwork, no product presented as the craftsman's own work, no branded machine, no tattoo designs, no people's faces. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/faconnage",
+      "attendu": "faconnage.jpg",
+      "fichier": "faconnage.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/sel",
+      "attendu": "sel.jpg",
+      "fichier": "sel.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": []
+    },
+    {
+      "nom": "grok/pros-ouverture",
+      "attendu": "pros-ouverture.jpg",
+      "fichier": "pros-ouverture.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": []
+    },
+    {
+      "nom": "grok/pros-ouverture",
+      "mobile": true,
+      "attendu": "pros-ouverture-portrait.jpg",
+      "fichier": "pros-ouverture-portrait.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1320,
+      "hauteur": 2347,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A bright professional kitchen pass in a company restaurant in the morning, stainless steel counter with three empty wicker bread baskets lined with raw linen, a stack of clean white plates, soft daylight from a large window, the left half calm and uncluttered, nobody in the room, no logo, no menu board. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Photorealistic editorial still life for a high-end craft workshop, warm, honest and natural mood, palette of warm flour cream, rye-crust brown, ripe wheat gold and a small touch of soft lemon yellow, soft low early-morning side light, tactile flour-dusted pale oak, raw linen, ripe wheat and rough grey stone, set in the bocage countryside and a small organic sourdough bakery of western France on a calm early morning, soft raking light that reveals the texture of the material, gentle shadows, shallow depth of field, subtle film grain, calm and tactile, modern minimal composition with generous negative space. No finished piece, no artwork, no product presented as the craftsman's own work, no branded machine, no tattoo designs, no people's faces. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/epicerie",
+      "attendu": "epicerie.jpg",
+      "fichier": "epicerie.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": []
+    },
+    {
+      "nom": "grok/page-404",
+      "attendu": "page-404.jpg",
+      "fichier": "page-404.jpg",
+      "priorite": "Conseillée",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "An empty round linen-lined proofing basket dusted with flour on a pale oak table, a little flour scattered around it as if the dough had just left, a dough scraper resting beside it, gentle humour, calm empty area at the top. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Photorealistic editorial still life for a high-end craft workshop, warm, honest and natural mood, palette of warm flour cream, rye-crust brown, ripe wheat gold and a small touch of soft lemon yellow, soft low early-morning side light, tactile flour-dusted pale oak, raw linen, ripe wheat and rough grey stone, set in the bocage countryside and a small organic sourdough bakery of western France on a calm early morning, soft raking light that reveals the texture of the material, gentle shadows, shallow depth of field, subtle film grain, calm and tactile, modern minimal composition with generous negative space. No finished piece, no artwork, no product presented as the craftsman's own work, no branded machine, no tattoo designs, no people's faces. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    }
+  ]
+}

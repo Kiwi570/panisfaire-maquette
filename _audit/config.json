@@ -1,0 +1,31 @@
+{
+ "siteActuel": "www.panisfaire.fr",
+ "pagesTypes": [
+  "/",
+  "/pains",
+  "/marches",
+  "/fournil",
+  "/professionnels",
+  "/contact"
+ ],
+ "effets": [
+  "four",
+  "levain",
+  "vitrine",
+  "filiere",
+  "semaine",
+  "sourire",
+  "coup-de-lame",
+  "repere-du-jour",
+  "lever-du-jour",
+  "passe",
+  "jauges-egalim",
+  "repere-devis",
+  "itineraire",
+  "panier-vide",
+  "chaleur"
+ ],
+ "grille": {
+  "dispenses": {}
+ }
+}

@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="fr" data-v="1" data-curseur>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Professionnels : pain bio au levain pour la restauration et les CSE, Panisfaire</title>
+<meta name="description" content="Restaurants engagés, restauration collective et loi EGAlim, paniers CSE : le pain bio au levain de Panisfaire pour les professionnels.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://panisfaire-maquette.vercel.app/professionnels">
+<style>:root{--fond:#F6F0E4;--texte:#2A1E16;--voile-fond:#2A1E16;--ouverture-fond:#2A1E16;--menu-fond:#F6F0E4}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<script>(function(){var D={"f":[1,2,3,5],"j":{"0":"dimanche","1":"lundi","2":"mardi","3":"mercredi","4":"jeudi","5":"vendredi","6":"samedi"},"m":{"2":["Sucé-sur-Erdre"],"5":["Nort-sur-Erdre","La Chapelle-sur-Erdre"],"6":["Nantes, Saint-Joseph-de-Porterie"]},"t":{"ouvert":"Fournil ouvert jusqu’à 19 h","bientot":"Fournil ouvert ce soir dès 16 h 30","demain":"Le fournil vous attend demain dès 16 h 30","plusTard":"Le fournil vous attend {jour} dès 16 h 30","ferie":"Jour férié : appelez le fournil pour les horaires","marcheMatin":"Ce matin au marché de {ville}"}};
+function paris(){var p={};new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Paris',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23',weekday:'short'}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});var wd={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[p.weekday];return{a:+p.year,mo:+p.month,d:+p.day,h:+p.hour,mi:+p.minute,j:wd}}
+function paques(a){var b=a%19,c=Math.floor(a/100),d=a%100,e=Math.floor(c/4),f=c%4,g=Math.floor((c+8)/25),h=Math.floor((c-g+1)/3),i=(19*b+c-e-h+15)%30,k=Math.floor(d/4),l=d%4,m=(32+2*f+2*k-i-l)%7,n=Math.floor((b+11*i+22*m)/451),mo=Math.floor((i+m-7*n+114)/31),j=((i+m-7*n+114)%31)+1;return Date.UTC(a,mo-1,j)}
+function ferie(t){var x=Date.UTC(t.a,t.mo-1,t.d),fixes=['1-1','5-1','5-8','7-14','8-15','11-1','11-11','12-25'];if(fixes.indexOf(t.mo+'-'+t.d)>=0)return true;var p=paques(t.a),jr=864e5;return [1,39,50].some(function(n){return x===p+n*jr})}
+window.panisJour=function(){return paris().j};
+window.panisStatut=function(el){if(!el)return;var t=paris(),m=t.h*60+t.mi,s='',ouvert=false,fo=D.f.indexOf(t.j)>=0;
+if(ferie(t)){s=D.t.ferie}else if(fo&&m>=990&&m<1140){s=D.t.ouvert;ouvert=true}else if(D.m[t.j]&&m<780){s=D.t.marcheMatin.replace('{ville}',D.m[t.j][0])}else if(fo&&m<990){s=D.t.bientot}else{for(var k=1;k<8;k++){var n=(t.j+k)%7;if(D.f.indexOf(n)>=0){s=k===1?D.t.demain:D.t.plusTard.replace('{jour}',D.j[n]);break}}}
+var tx=el.querySelector('[data-statut-texte]');if(tx&&s)tx.textContent=s;el.classList.toggle('statut--ouvert',ouvert)};})();</script>
+<link rel="preload" href="/assets/polices/fraunces-latin-soft-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#F6F0E4">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Panisfaire">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Professionnels : pain bio au levain pour la restauration et les CSE, Panisfaire">
+<meta property="og:description" content="Restaurants engagés, restauration collective et loi EGAlim, paniers CSE : le pain bio au levain de Panisfaire pour les professionnels.">
+<meta property="og:url" content="https://panisfaire-maquette.vercel.app/professionnels">
+<meta property="og:image" content="https://panisfaire-maquette.vercel.app/assets/partage/professionnels-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Corbeilles à pain prêtes sur la passe d’une cuisine">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Bakery","name":"Panisfaire","description":"Boulangerie artisanale biologique et locale : pains au levain naturel, farines bio de Loire-Atlantique et de Vendée.","telephone":"+33 2 40 77 65 32","email":"contact@panisfaire.fr","address":{"@type":"PostalAddress","streetAddress":"29, avenue du Général de Gaulle","postalCode":"44119","addressLocality":"Grandchamp-des-Fontaines","addressCountry":"FR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Friday"],"opens":"16:30","closes":"19:00"}],"sameAs":["https://www.facebook.com/Panisfaire-ma-boulangerie-grandeur-nature-110432666974107"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/repere.svg" alt="" width="54" height="72"><span data-voile-libelle>Professionnels</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <span class="ouverture-chute"><img class="ouverture-logo" src="/assets/images/repere.svg" alt="" width="96" height="127" data-ouverture-objet></span>
+  <span class="ouverture-ombre"></span>
+  <p class="ouverture-nom">Panisfaire</p>
+  <p class="ouverture-ligne">Boulangerie bio au levain</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" data-libelle="Accueil" aria-label="Panisfaire, retour à l’accueil">
+      <img src="/assets/images/repere.svg" alt="" width="30" height="40"><span>Panisfaire</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/pains" data-libelle="Nos pains">Nos pains</a></li><li><a href="/marches" data-libelle="Marchés et commande">Marchés et commande</a></li><li><a href="/fournil" data-libelle="Le fournil">Le fournil</a></li><li><a href="/professionnels" data-libelle="Professionnels" aria-current="page">Professionnels</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/marches#commander" data-libelle="Marchés et commande">Commander</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/pains" class="menu-lien" data-libelle="Nos pains">Nos pains</a></li><li style="--i:2"><a href="/marches" class="menu-lien" data-libelle="Marchés et commande">Marchés et commande</a></li><li style="--i:3"><a href="/fournil" class="menu-lien" data-libelle="Le fournil">Le fournil</a></li><li style="--i:4"><a href="/professionnels" class="menu-lien" data-libelle="Professionnels" aria-current="page">Professionnels</a></li><li style="--i:5"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p class="menu-actions"><a class="bouton" href="/marches#commander" data-libelle="Marchés et commande">Commander</a> <a class="bouton bouton--contour" href="tel:+33240776532">Appeler 02 40 77 65 32</a></p>
+  <p class="menu-adresse">29, avenue du Général de Gaulle, 44119 Grandchamp-des-Fontaines<br>Fournil ouvert lundi, mardi, mercredi et vendredi, de 16 h 30 à 19 h.</p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="tete tete--plein tete--pros" id="debut">
+  <div class="tete-fond" data-effet="passe" style="background-image:url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA0JCgsKCA0LCgsODg0PEyAVExISEyccHhcgLikxMC4pLSwzOko+MzZGNywtQFdBRkxOUlNSMj5aYVpQYEpRUk//2wBDAQ4ODhMREyYVFSZPNS01T09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0//wAARCAAQABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwBZ9WszblI/LDEfxSAUzSbuJre7GQxlhKLsyQWJ6Zratm0uGLEccUeP4vLHH51jatPbLOZ4NZCyHHygZHHbAGKwNjYmv1hnjnmt54k2FMso9j2PtRXNW+txwTNLLH9qJXaFK7V/Wiiwmkf/2Q==)"><figure class="media tete-fond-media" data-grok style="--cadrage:58% 52%;--cadrage-mobile:48% 68%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/pros-ouverture-mobile-640.webp 640w, /assets/images/grok/pros-ouverture-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/grok/pros-ouverture-1280.webp" srcset="/assets/images/grok/pros-ouverture-640.webp 640w, /assets/images/grok/pros-ouverture-1280.webp 1280w, /assets/images/grok/pros-ouverture-1920.webp 1920w" sizes="100vw" alt="Passe de cuisine d&#39;un restaurant d&#39;entreprise, corbeilles à pain en lin prêtes" width="1280" height="853" fetchpriority="high" loading="eager" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure></div>
+  <div class="conteneur tete-plein-texte">
+    <p class="surtitre" data-anime>Professionnels</p>
+    <h1 class="tete-titre" data-anime="lignes" data-iris-centre>Du bon pain <em>pour vos tables</em></h1>
+    <p class="masque-ecran-bas" data-anime>Restaurants engagés, restauration collective, comités d’entreprise : un pain bio au levain, fait à Grandchamp-des-Fontaines avec des farines d’ici.</p>
+    <p class="actions" data-anime><a class="bouton" href="#devis" data-action-principale data-survol="magnetique">Demander un devis</a></p>
+    <p class="tete-info" data-info-cle>Certifié Agriculture Biologique · Circuit court</p>
+  </div>
+</section>
+<section class="offres" id="offres">
+  <div class="conteneur">
+    <p class="surtitre" data-anime>Ce que nous proposons</p>
+    <h2 class="titre-section" data-anime="lignes">Quatre façons <em>de travailler ensemble</em></h2>
+    <ul class="offres-grille" data-anime="cascade">
+      <li class="offre" data-survol="incline" data-survol-force="4">
+        <figure class="media offre-media" style="--cadrage:50% 35%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/p-meteil-1200.webp" srcset="/assets/images/p-meteil-480.webp 480w, /assets/images/p-meteil-800.webp 800w, /assets/images/p-meteil-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 24vw" alt="Méteil seigle et froment coupé en deux, croûte très cuite" width="1200" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="etape-num" aria-hidden="true">01</span>
+        <h3>Restaurant engagé</h3>
+        <p>Un pain bio et local au levain pour accompagner votre cuisine. Les recettes, les jours et les volumes se décident ensemble.</p>
+      </li><li class="offre" data-survol="incline" data-survol-force="4">
+        <figure class="media offre-media" style="--cadrage:50% 44%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/p-semi-complet-1200.webp" srcset="/assets/images/p-semi-complet-480.webp 480w, /assets/images/p-semi-complet-800.webp 800w, /assets/images/p-semi-complet-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 24vw" alt="Pain de campagne semi-complet entamé" width="1200" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="etape-num" aria-hidden="true">02</span>
+        <h3>Qualité et santé</h3>
+        <p>Levain naturel, fermentations longues, farines bio sans additif : un pain simple, à la liste d’ingrédients courte.</p>
+      </li><li class="offre" data-survol="incline" data-survol-force="4">
+        <figure class="media offre-media" style="--cadrage:52% 48%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/p-sechskorn-1200.webp" srcset="/assets/images/p-sechskorn-480.webp 480w, /assets/images/p-sechskorn-800.webp 800w, /assets/images/p-sechskorn-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 24vw" alt="Sechskornbrot, pains moulés couverts de graines" width="1200" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="etape-num" aria-hidden="true">03</span>
+        <h3>Bio local et loi EGAlim</h3>
+        <p>Notre pain est certifié Agriculture Biologique : il compte dans la part bio que la loi demande à la restauration collective.</p>
+      </li><li class="offre" data-survol="incline" data-survol-force="4">
+        <figure class="media offre-media" style="--cadrage:54% 52%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/p-cantuccini-1200.webp" srcset="/assets/images/p-cantuccini-480.webp 480w, /assets/images/p-cantuccini-800.webp 800w, /assets/images/p-cantuccini-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 24vw" alt="Cantuccini aux amandes, tranchés en biais" width="1200" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="etape-num" aria-hidden="true">04</span>
+        <h3>Paniers CSE</h3>
+        <p>Des paniers gourmands bio et locaux pour vos salariés, à composer avec nous selon la saison.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="egalim sombre" id="egalim">
+  <div class="conteneur duo">
+    <div class="jauges" data-effet="jauges-egalim" data-visuel>
+      <div class="jauge" style="--valeur:50"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="jauge-fond" cx="60" cy="60" r="52"/><circle class="jauge-arc" cx="60" cy="60" r="52" pathLength="100"/></svg><p><strong class="jauge-chiffre">50 %</strong><span>de produits durables et de qualité</span></p></div>
+      <div class="jauge jauge--bio" style="--valeur:20"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="jauge-fond" cx="60" cy="60" r="52"/><circle class="jauge-arc" cx="60" cy="60" r="52" pathLength="100"/></svg><p><strong class="jauge-chiffre">20 %</strong><span>de produits issus de l’agriculture biologique</span></p></div>
+    </div>
+    <div class="duo-texte">
+      <p class="surtitre" data-anime>La loi EGAlim</p>
+      <h2 class="titre-section" data-anime="lignes">Ce que la loi demande <em>à la restauration collective</em></h2>
+      <p data-anime>Depuis le 1er janvier 2022, les restaurants collectifs publics doivent servir, en valeur d’achat, au moins 50 % de produits durables et de qualité, dont au moins 20 % de produits biologiques. Depuis le 1er janvier 2024, l’obligation vaut pour tous les restaurants collectifs, publics et privés.</p>
+      <p class="egalim-note" data-anime>Notre pain, certifié bio, entre dans les deux parts.</p>
+      <p class="petit" data-anime>Source : loi n° 2018-938 du 30 octobre 2018 dite EGAlim, complétée par la loi Climat et résilience.</p>
+    </div>
+  </div>
+</section>
+<section class="devis" id="devis">
+  <div class="conteneur devis-grille">
+    <div class="devis-intro">
+      <p class="surtitre" data-anime>Demande de devis</p>
+      <h2 class="titre-section" data-anime="lignes">Parlons de <em>vos besoins</em></h2>
+      <p data-anime>Trois questions pour préparer un premier échange. Nous vous rappelons pour fixer recettes, jours et volumes.</p>
+      <img class="devis-repere" src="/assets/images/repere.svg" alt="" width="90" height="119" data-visuel data-effet="repere-devis">
+    </div>
+    <form class="formulaire" data-formulaire data-anime novalidate>
+      <fieldset><legend><span class="etape-num" aria-hidden="true">01</span> Votre établissement</legend>
+        <div class="champ"><label for="d-type">Type d’établissement</label><select id="d-type" name="type" required><option value="">—</option><option>Restaurant</option><option>Restauration collective (cantine, EHPAD, entreprise)</option><option>Comité d’entreprise ou CSE</option><option>Épicerie ou distribution</option></select></div>
+        <div class="champ-duo"><div class="champ"><label for="d-etab">Nom de l’établissement</label><input id="d-etab" name="etablissement" required autocomplete="organization"></div>
+        <div class="champ"><label for="d-commune">Commune</label><input id="d-commune" name="commune" autocomplete="address-level2"></div></div>
+      </fieldset>
+      <fieldset><legend><span class="etape-num" aria-hidden="true">02</span> Vos besoins</legend>
+        <div class="champ-duo"><div class="champ"><label for="d-freq">Fréquence</label><select id="d-freq" name="frequence"><option>Chaque semaine</option><option>Plusieurs fois par semaine</option><option>Ponctuellement (événement, fêtes)</option></select></div>
+        <div class="champ"><label for="d-vol">Volume estimé</label><select id="d-vol" name="volume"><option>Quelques pains</option><option>Une à deux corbeilles par jour</option><option>Plus, à préciser</option></select></div></div>
+      </fieldset>
+      <fieldset><legend><span class="etape-num" aria-hidden="true">03</span> Vos coordonnées</legend>
+        <div class="champ"><label for="d-nom">Nom et prénom</label><input id="d-nom" name="nom" required autocomplete="name"></div>
+        <div class="champ-duo"><div class="champ"><label for="d-email">E-mail</label><input id="d-email" name="email" type="email" required autocomplete="email"></div>
+        <div class="champ"><label for="d-tel">Téléphone</label><input id="d-tel" name="telephone" type="tel" autocomplete="tel"></div></div>
+        <div class="champ"><label for="d-msg">Précisions (facultatif)</label><textarea id="d-msg" name="message" rows="3"></textarea></div>
+      </fieldset>
+      <p class="mention-donnees">Vos coordonnées servent uniquement à répondre à votre demande. Politique de confidentialité : à compléter.</p>
+      <p><button class="bouton" type="submit">Envoyer la demande</button></p>
+      <p data-message-envoi data-texte="Demande simulée : rien n’a été envoyé. Sur le site définitif, le fournil vous rappellerait." tabindex="-1" hidden></p>
+    </form>
+  </div>
+</section>
+<section class="appel" id="fin">
+  <div class="conteneur appel-grille">
+    <div class="appel-rond" data-effet="sourire"><figure class="media appel-media" style="--cadrage:55% 51%">
+  <picture>
+    <img src="/assets/images/p-riz-sarrasin-1200.webp" srcset="/assets/images/p-riz-sarrasin-480.webp 480w, /assets/images/p-riz-sarrasin-800.webp 800w, /assets/images/p-riz-sarrasin-1200.webp 1200w" sizes="(max-width: 760px) 70vw, 34vw" alt="Pain riz-sarrasin coupé, mie claire et fondante" width="1200" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+    <div class="appel-texte">
+      <h2 class="titre-section" data-anime="lignes">Goûtez avant <em>de décider</em></h2>
+      <p data-anime>Le plus simple pour choisir : passer au fournil, ou nous appeler pour organiser une dégustation.</p>
+      <p class="actions" data-anime><a class="bouton" href="tel:+33240776532">Appeler le fournil</a> <a href="/pains" class="bouton bouton--contour" data-libelle="Nos pains">Voir la gamme</a></p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-panisfaire-clair-signature.png" alt="Boulangerie artisanale biologique et locale" width="378" height="442" loading="lazy">
+    </div>
+    <div>
+      <p class="pied-titre">Nous trouver</p>
+      <p>29, avenue du Général de Gaulle, 44119 Grandchamp-des-Fontaines<br><a href="tel:+33240776532">02 40 77 65 32</a><br><span class="selection">contact@panisfaire.fr</span></p>
+      <p class="pied-horaires">Fournil ouvert lundi, mardi, mercredi et vendredi, de 16 h 30 à 19 h.</p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p class="pied-titre">Sommaire</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/pains" data-libelle="Nos pains">Nos pains</a></li><li><a href="/marches" data-libelle="Marchés et commande">Marchés et commande</a></li><li><a href="/fournil" data-libelle="Le fournil">Le fournil</a></li><li><a href="/professionnels" data-libelle="Professionnels" aria-current="page">Professionnels</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Suivre le fournil</p>
+      <ul>
+        <li><a href="https://www.facebook.com/Panisfaire-ma-boulangerie-grandeur-nature-110432666974107" target="_blank" rel="noopener">Panisfaire sur Facebook <span class="visuellement-cache">(nouvel onglet)</span></a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas">
+    <p>Mentions légales · à compléter</p>
+    <p>Politique de confidentialité · à compléter</p>
+    <p>Maquette de démonstration : formulaires et commandes simulés, rien n’est envoyé.</p>
+    <p>© Panisfaire SARL</p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33240776532">Appeler</a>
+  <a class="bouton" href="/marches#commander" data-libelle="Marchés et commande">Commander</a>
+</div>
+</body>
+</html>
