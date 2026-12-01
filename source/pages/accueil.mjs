@@ -1,14 +1,14 @@
-/* Accueil de Panisfaire : le four, la promesse, la vitrine, du champ au fournil, la semaine, les boulangers,
-   la commande, les pros, les labels, l'appel final. Chaque section a au moins un effet au défilement. */
+/* Accueil de Panisfaire (v2, 7 sections) : le four, la tournée de la semaine, le jeu « Quel pain pour… ? »,
+   du champ au fournil, les boulangers, professionnels et labels, l'appel final. Chaque section a au moins un effet
+   au défilement ; deux se jouent (la tournée, les moments). */
 import { html } from '../../outils/gabarit.mjs';
-import { img, statut, semaine, boutiques, appelFinal } from '../gabarits/blocs.mjs';
+import { img, statut, semaine, appelFinal } from '../gabarits/blocs.mjs';
 
 export const page = { cle: 'accueil', fichier: 'index', imagePartage: 'ouverture-four-1280.webp' };
 
 export default (c) => {
   const P = c.donnees.pains;
-  const vitrine = P.produits.filter((p) => p.vitrine);
-  const cat = Object.fromEntries(P.categories.map((x) => [x.cle, x.nom]));
+  const parId = Object.fromEntries(P.produits.map((p) => [p.id, p]));
   return html`
 <section class="hero" id="debut">
   <div class="hero-photo" style="background-image:url(${c.donnees.flous['ouverture-four']})">
@@ -22,58 +22,38 @@ export default (c) => {
     <p class="hero-intro masque-ecran-bas" data-anime>${c.t('accueil.hero.texte')}</p>
     <p class="actions" data-anime>
       <a class="bouton" href="#semaine" data-action-principale data-survol="magnetique">${c.t('accueil.hero.action')}</a>
-      ${c.lien('marches', { ancre: 'commander', classe: 'bouton bouton--contour bouton--clair', texte: c.t('accueil.hero.commander') })}
+      ${c.lien('marches', { ancre: 'commander', classe: 'bouton bouton--contour bouton--clair', texte: c.t('accueil.hero.commander'), attrs: 'data-ouvre-commande' })}
     </p>
     <p class="hero-statut">${statut(c, 'statut--clair', true)}</p>
   </div>
 </section>
 
-<section class="promesse" id="promesse">
-  <div class="conteneur">
-    <h2 class="surtitre" data-anime>${c.t('accueil.promesse.surtitre')}</h2>
-    <blockquote class="promesse-citation">
-      <p data-anime="mots">${c.t('accueil.promesse.citation')}</p>
-      <footer data-anime>${c.t('accueil.promesse.signature')}</footer>
-    </blockquote>
-    <ul class="trois" data-anime="cascade">
-      <li class="trois-item trois-item--levain">
-        <div class="trois-visuel bulles" data-effet="levain" data-visuel aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
-        <h3>${c.t('accueil.promesse.levainTitre')}</h3><p>${c.t('accueil.promesse.levainTexte')}</p>
-      </li>
-      <li class="trois-item">
-        ${img(c, 'ble-recolte', { classe: 'trois-media', sizes: '(max-width: 760px) 40vw, 14vw' })}
-        <h3>${c.t('accueil.promesse.bleTitre')}</h3><p>${c.t('accueil.promesse.bleTexte')}</p>
-      </li>
-      <li class="trois-item">
-        ${img(c, 'grok/sel', { classe: 'trois-media', sizes: '(max-width: 760px) 40vw, 14vw' })}
-        <h3>${c.t('accueil.promesse.selTitre')}</h3><p>${c.t('accueil.promesse.selTexte')}</p>
-      </li>
-    </ul>
-  </div>
-</section>
+${semaine(c)}
 
-<section class="vitrine" id="vitrine" data-vitrine>
-  <div class="conteneur vitrine-tete">
-    <div>
-      <p class="surtitre" data-anime>${c.t('accueil.vitrine.surtitre')}</p>
-      <h2 class="titre-section" data-anime="lignes">${c.tb('accueil.vitrine.titre')}</h2>
+<section class="quel-pain" id="quel-pain" data-quel-pain data-grille="manipuler retour">
+  <div class="conteneur quel-pain-grille">
+    <div class="quel-pain-tete">
+      <p class="surtitre" data-anime>${c.t('accueil.quelPain.surtitre')}</p>
+      <h2 class="titre-section" data-anime="lignes">${c.tb('accueil.quelPain.titre')}</h2>
+      <p data-anime>${c.t('accueil.quelPain.texte')}</p>
+      <div class="moments" role="group" aria-label="${c.s('accueil.quelPain.choix')}" data-anime="cascade">
+        ${P.moments.map((m, i) => html`<button type="button" class="moment" data-moment="${m.cle}" aria-pressed="${i === 0 ? 'true' : 'false'}" aria-controls="moment-${m.cle}">${m.nom}</button>`)}
+      </div>
     </div>
-    <div>
-      <p data-anime>${c.t('accueil.vitrine.texte')}</p>
-      <p data-anime>${c.lien('pains', { ancre: 'catalogue', classe: 'lien-fleche', texte: c.t('accueil.vitrine.tout') })}</p>
+    <div class="four-scene">
+      <span class="four-bouche" aria-hidden="true" data-effet="quel-pain"></span>
+      <div class="resultats">
+        ${P.moments.map((m, i) => { const p = parId[m.pain]; return html`<article class="resultat${i === 0 ? ' actif' : ''}" id="moment-${m.cle}" data-resultat="${m.cle}">
+          <div class="resultat-photo">${img(c, p.image, { classe: 'resultat-media', sizes: '(max-width: 760px) 70vw, 30vw' })}</div>
+          <div class="resultat-texte">
+            <p class="pain-cat">${c.t('accueil.quelPain.idealPour')} · ${m.nom}</p>
+            <h3>${p.nom}</h3>
+            <p>${m.phrase}</p>
+            <p>${c.lien('pains', { ancre: 'pain-' + p.id, classe: 'lien-fleche', texte: c.t('accueil.quelPain.fiche') })}</p>
+          </div>
+        </article>`; })}
+      </div>
     </div>
-  </div>
-  <div class="vitrine-fenetre" tabindex="0" role="region" aria-label="${c.s('accueil.vitrine.region')}" data-galerie>
-    <ul class="vitrine-piste" data-effet="vitrine">
-      ${vitrine.map((p) => html`<li class="pain" data-fx="vitesse" data-fx-force="2">
-        <a class="pain-lien" href="${c.url('pains', 'pain-' + p.id)}" data-libelle="${c.libelle('pains')}">
-          ${img(c, p.image, { classe: 'pain-media', sizes: '(max-width: 760px) 70vw, 24vw' })}
-          <span class="pain-cat">${cat[p.categorie]}</span>
-          <h3>${p.nom}</h3>
-          <p>${p.texte}</p>
-        </a>
-      </li>`)}
-    </ul>
   </div>
 </section>
 
@@ -82,11 +62,12 @@ export default (c) => {
     <div class="filiere-tete">
       <p class="surtitre" data-anime>${c.t('accueil.filiere.surtitre')}</p>
       <h2 class="titre-section" data-anime="lignes">${c.tb('accueil.filiere.titre')}</h2>
+      <blockquote class="citation" data-anime><p>${c.t('accueil.promesse.citation')}</p><footer>${c.t('accueil.filiere.citationSignature')}</footer></blockquote>
       <p data-anime>${c.t('accueil.filiere.texte')}</p>
     </div>
     <div class="filiere-etapes">
       <span class="filiere-fil" aria-hidden="true"><span class="filiere-fil-trace" data-effet="filiere"></span></span>
-      ${[['grok/champ', 'e1'], ['grok/meule', 'e2'], ['grok/levain', 'e3'], ['vitrine-fournil', 'e4']].map(([im, e], i) => html`<article class="etape">
+      ${[['grok/champ', 'e1'], ['grok/meule', 'e2'], ['grok/levain', 'e3'], ['grok/faconnage', 'e4']].map(([im, e], i) => html`<article class="etape">
         ${img(c, im, { classe: 'etape-media', sizes: '(max-width: 560px) 100vw, (max-width: 900px) 50vw, 24vw', ratio: '4 / 5', attrs: 'data-fx="parallaxe" data-fx-force="8"' })}
         <div class="etape-texte">
           <span class="etape-num" aria-hidden="true">${String(i + 1).padStart(2, '0')}</span>
@@ -98,8 +79,6 @@ export default (c) => {
     <p class="filiere-lien" data-anime>${c.lien('fournil', { classe: 'bouton bouton--contour', texte: c.t('accueil.filiere.lien') })}</p>
   </div>
 </section>
-
-${semaine(c)}
 
 <section class="fondateurs" id="boulangers">
   <div class="conteneur duo">
@@ -115,22 +94,6 @@ ${semaine(c)}
   </div>
 </section>
 
-<section class="commande" id="commande">
-  <div class="conteneur duo duo--inverse">
-    <div class="duo-texte">
-      <p class="surtitre" data-anime>${c.t('accueil.commande.surtitre')}</p>
-      <h2 class="titre-section" data-anime="lignes">${c.tb('accueil.commande.titre')}</h2>
-      <p data-anime>${c.t('accueil.commande.texte')}</p>
-      <ol class="etapes-num" data-anime="cascade">
-        <li>${c.t('accueil.commande.e1')}</li><li>${c.t('accueil.commande.e2')}</li><li>${c.t('accueil.commande.e3')}</li><li>${c.t('accueil.commande.e4')}</li>
-      </ol>
-      <p class="petit-titre" data-anime>${c.t('accueil.commande.lieux')}</p>
-      ${boutiques(c)}
-    </div>
-    ${img(c, 'marche-etal', { classe: 'commande-media', sizes: '(max-width: 760px) 100vw, 42vw', attrs: 'data-fx="parallaxe"' })}
-  </div>
-</section>
-
 <section class="pros-bande sombre" id="pros">
   <div class="conteneur duo">
     ${img(c, 'epi-vert', { classe: 'pros-media', sizes: '(max-width: 760px) 100vw, 34vw', attrs: 'data-fx="zoom"' })}
@@ -141,15 +104,9 @@ ${semaine(c)}
       <p data-anime>${c.lien('professionnels', { classe: 'bouton', texte: c.t('accueil.pros.lien'), attrs: 'data-survol="magnetique"' })}</p>
     </div>
   </div>
-</section>
-
-<section class="labels" id="labels">
-  <div class="conteneur labels-grille">
-    <div>
-      <p class="surtitre" data-anime>${c.t('accueil.labels.surtitre')}</p>
-      <h2 class="titre-section" data-anime="lignes">${c.tb('accueil.labels.titre')}</h2>
-    </div>
-    <ul class="labels-liste" data-anime="cascade">
+  <div class="conteneur labels-bande">
+    <h3 class="labels-titre" data-anime>${c.t('accueil.labels.surtitre')}</h3>
+    <ul class="labels-liste labels-liste--ligne" data-anime="cascade">
       <li><img src="/assets/images/logo-ab-240.webp" alt="" width="240" height="145" loading="lazy"><span>${c.t('accueil.labels.ab')}</span></li>
       <li><img src="/assets/images/logo-circuit-240.webp" alt="" width="240" height="150" loading="lazy"><span>${c.t('accueil.labels.circuit')}</span></li>
       <li><span class="label-etoile" aria-hidden="true" data-visuel></span><span>${c.t('accueil.labels.remarquable')}</span></li>
@@ -165,7 +122,7 @@ ${semaine(c)}
 
 ${appelFinal(c, {
   titre: c.tb('accueil.fin.titre'), texte: c.t('accueil.fin.texte'), image: 'boule-sourire', avecStatut: true,
-  boutons: html`${c.lien('contact', { classe: 'bouton', texte: c.t('accueil.fin.itineraire'), attrs: 'data-survol="magnetique"' })} ${c.lien('marches', { ancre: 'commander', classe: 'bouton bouton--contour', texte: c.t('accueil.fin.commander') })}`,
+  boutons: html`${c.lien('contact', { classe: 'bouton', texte: c.t('accueil.fin.itineraire'), attrs: 'data-survol="magnetique"' })} ${c.lien('marches', { ancre: 'commander', classe: 'bouton bouton--contour', texte: c.t('accueil.fin.commander'), attrs: 'data-ouvre-commande' })}`,
 })}
 `;
 };

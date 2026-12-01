@@ -3,7 +3,7 @@
    trace, vitesse, magnétique, incline). Chaque effet propre porte data-effet="nom-du-plan" :
    four, levain, vitrine, filiere, semaine, sourire, coup-de-lame, repere-du-jour, lever-du-jour, passe,
    jauges-egalim, repere-devis, itineraire, panier-vide. */
-import { demarrer, versObjet, quand, aller, boucle } from './socle/index.js?v=1';
+import { demarrer, versObjet, quand, aller, boucle } from './socle/index.js?v=2';
 
 const gsap = window.gsap;
 const ST = window.ScrollTrigger;
@@ -85,32 +85,140 @@ function filiere() {
   mm.add('(max-width: 560px)', () => { gsap.fromTo(fil, { scaleY: 0, scaleX: 1 }, { scaleY: 1, scaleX: 1, ease: 'none', scrollTrigger: { ...st, start: 'top 70%', end: 'bottom 60%' } }); });
 }
 
-/* ---------- La semaine : jour d'aujourd'hui, repères qui tombent sur le plan de l'Erdre. ---------- */
+/* ---------- La tournée de la semaine : un curseur du lundi au dimanche ; le repère jaune part du fournil et voyage
+   d'un lieu à l'autre sur le plan de l'Erdre, chaque lieu s'allume à son passage. ---------- */
 function semaine() {
   $$('[data-semaine]').forEach((s) => {
-    const aujourdhui = window.panisJour ? window.panisJour() : new Date().getDay();
-    const boutons = $$('[data-jour-bouton]', s);
     const panneaux = $$('.semaine-jour', s);
-    const lieux = $$('.carte-lieu', s);
-    let vu = false;
-    const choisir = (n, poser = true) => {
+    const ordre = panneaux.map((p) => +p.dataset.jour);
+    const auj = window.panisJour ? window.panisJour() : new Date().getDay();
+    const curseur = $('.tournee-curseur', s), boutons = $$('[data-jour-bouton]', s);
+    const lieux = Object.fromEntries($$('.carte-lieu', s).map((g) => [g.dataset.lieu, g]));
+    const repere = $('.tournee-repere', s), trace = $('.tournee-trace', s);
+    const pos = (k) => ({ x: +lieux[k].dataset.x, y: +lieux[k].dataset.y });
+    let tl = null;
+    const afficher = (n) => {
       boutons.forEach((b) => b.setAttribute('aria-pressed', String(+b.dataset.jourBouton === n)));
-      let liste = [];
-      panneaux.forEach((p) => { const ok = +p.dataset.jour === n; p.classList.toggle('actif', ok); if (ok) liste = (p.dataset.lieux || '').split(' ').filter(Boolean); });
-      if (!poser) return;
-      lieux.forEach((g) => g.classList.remove('actif'));
-      void s.offsetWidth; /* relance l'animation de chute */
-      liste.forEach((k, i) => { const g = lieux.find((x) => x.dataset.lieu === k); if (g) { g.style.setProperty('--i', i); g.classList.add('actif'); } });
+      panneaux.forEach((p) => p.classList.toggle('actif', +p.dataset.jour === n));
+      const i = ordre.indexOf(n);
+      if (curseur && i >= 0) { curseur.value = String(i); curseur.setAttribute('aria-valuetext', panneaux[i].dataset.nom); curseur.style.setProperty('--p', (i / (ordre.length - 1)).toFixed(3)); }
     };
+    const jouer = (n, instant = false) => {
+      if (tl) tl.kill();
+      Object.values(lieux).forEach((g) => g.classList.remove('actif'));
+      const p = panneaux.find((x) => +x.dataset.jour === n);
+      const liste = ((p && p.dataset.lieux) || '').split(' ').filter(Boolean);
+      const etapes = liste.filter((k) => k !== 'fournil');
+      if (liste.includes('fournil')) etapes.push('fournil');
+      const pts = [pos('fournil'), ...etapes.map(pos)];
+      let d = `M${pts[0].x} ${pts[0].y}`;
+      for (let i = 1; i < pts.length; i++) {
+        const a = pts.at(i - 1), b = pts.at(i);
+        const mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2 - Math.hypot(b.x - a.x, b.y - a.y) * 0.22;
+        d += ` Q${mx.toFixed(0)} ${my.toFixed(0)} ${b.x} ${b.y}`;
+      }
+      trace.setAttribute('d', d);
+      const L = pts.length > 1 ? trace.getTotalLength() : 0;
+      trace.style.strokeDasharray = `${L} ${L + 10}`;
+      s.classList.toggle('tournee-repos', !etapes.length);
+      const allumer = (x, y) => etapes.forEach((k) => { const q = pos(k); if (Math.hypot(q.x - x, q.y - y) < 6) lieux[k].classList.add('actif'); });
+      const fin = pts.at(-1);
+      if (instant || !gsap || !L) {
+        trace.style.strokeDashoffset = '0';
+        repere.setAttribute('transform', `translate(${fin.x} ${fin.y})`);
+        etapes.forEach((k) => lieux[k].classList.add('actif'));
+        return;
+      }
+      const etat = { t: 0 };
+      tl = gsap.to(etat, {
+        t: 1, duration: 0.85 * etapes.length + 0.2, ease: 'power1.inOut',
+        onUpdate: () => {
+          const pt = trace.getPointAtLength(etat.t * L);
+          repere.setAttribute('transform', `translate(${pt.x.toFixed(1)} ${pt.y.toFixed(1)})`);
+          trace.style.strokeDashoffset = String(L * (1 - etat.t));
+          allumer(pt.x, pt.y);
+        },
+        onComplete: () => etapes.forEach((k) => lieux[k].classList.add('actif')),
+      });
+    };
+    const choisir = (n, anim = true) => { afficher(n); jouer(n, !anim); };
     boutons.forEach((b) => {
-      if (+b.dataset.jourBouton === aujourdhui) b.classList.add('est-aujourdhui');
-      b.addEventListener('click', () => choisir(+b.dataset.jourBouton, true));
+      if (+b.dataset.jourBouton === auj) b.classList.add('est-aujourdhui');
+      b.addEventListener('click', () => choisir(+b.dataset.jourBouton));
     });
-    choisir(aujourdhui, false);
-    ST.create({ trigger: s, start: 'top 65%', once: true, onEnter: () => { if (!vu) { vu = true; choisir(aujourdhui, true); } } });
-    s.__poser = () => { vu = true; choisir(aujourdhui, true); };
-    glisse($('[data-effet="semaine"]', s), 24, -24, s);
+    if (curseur) curseur.addEventListener('input', () => choisir(ordre.at(+curseur.value)));
+    afficher(auj);
+    ST.create({ trigger: s, start: 'top 60%', once: true, onEnter: () => jouer(auj) });
+    s.__poser = () => jouer(auj, true);
+    glisse($('[data-effet="semaine-carte"]', s), 18, -18, s);
   });
+}
+
+/* ---------- « Quel pain pour… ? » : on touche un moment, la miche sort du four et se pose avec sa fiche. ---------- */
+function quelPain() {
+  const q = $('[data-quel-pain]');
+  if (!q) return;
+  const boutons = $$('[data-moment]', q), res = $$('[data-resultat]', q);
+  const montrer = (cle, depart = false) => {
+    boutons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.moment === cle)));
+    res.forEach((r) => r.classList.toggle('actif', r.dataset.resultat === cle));
+    const r = res.find((x) => x.dataset.resultat === cle);
+    if (!r || !gsap) return;
+    const ph = $('.resultat-photo', r), tx = $('.resultat-texte', r);
+    if (depart) { gsap.fromTo(ph, { scale: 0.92, rotate: -4 }, { scale: 1, rotate: 0, duration: 0.8, ease: 'back.out(2)' }); return; }
+    gsap.fromTo(ph, { xPercent: -60, yPercent: -18, rotate: -16, scale: 0.78 }, { xPercent: 0, yPercent: 0, rotate: 0, scale: 1, duration: 0.85, ease: 'back.out(1.5)' });
+    gsap.fromTo(tx, { y: 14, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, delay: 0.25, ease: 'power2.out' });
+  };
+  boutons.forEach((b) => b.addEventListener('click', () => montrer(b.dataset.moment)));
+  ST.create({ trigger: q, start: 'top 55%', once: true, onEnter: () => montrer(boutons[0].dataset.moment, true) });
+  const bouche = $('[data-effet="quel-pain"]', q);
+  if (bouche) boucle(bouche, (dt, t) => {
+    bouche.style.opacity = (0.78 + 0.18 * Math.sin(t * 1.3)).toFixed(3);
+    bouche.style.transform = `scale(${(1 + 0.035 * Math.sin(t * 0.9)).toFixed(3)})`;
+  });
+}
+
+/* ---------- Bouton « Commander » : panneau des 4 lieux de retrait, qui mènent directement à Cagette. ---------- */
+function panneauCommande() {
+  const pan = $('#panneau-commande');
+  if (!pan) return;
+  const surMarches = /\/marches(\.html)?$/.test(location.pathname);
+  let declencheur = null;
+  /* Avec JavaScript, les liens « Commander » deviennent des boutons qui ouvrent le panneau (sans JavaScript, ils mènent
+     à la page Marchés). Sur la page Marchés, ils restent des liens vers la section de commande. */
+  if (!surMarches) $$('a[data-ouvre-commande]').forEach((a) => {
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = a.className; b.innerHTML = a.innerHTML; b.setAttribute('data-ouvre-commande', '');
+    a.replaceWith(b);
+  });
+  const liens = $$('[data-ouvre-commande]');
+  const ouvrir = (a) => {
+    declencheur = a; pan.hidden = false;
+    requestAnimationFrame(() => pan.classList.add('ouvert'));
+    liens.forEach((x) => x.setAttribute('aria-expanded', 'true'));
+    const premier = $('.boutique', pan); if (premier) premier.focus({ preventScroll: true });
+  };
+  const fermer = (rendre = true) => {
+    if (pan.hidden) return;
+    pan.classList.remove('ouvert');
+    liens.forEach((x) => x.setAttribute('aria-expanded', 'false'));
+    setTimeout(() => { if (!pan.classList.contains('ouvert')) pan.hidden = true; }, 260);
+    if (rendre && declencheur) declencheur.focus({ preventScroll: true });
+  };
+  if (!surMarches) liens.forEach((a) => {
+    a.setAttribute('aria-controls', 'panneau-commande'); a.setAttribute('aria-expanded', 'false'); a.setAttribute('aria-haspopup', 'dialog');
+    a.addEventListener('click', (e) => { e.preventDefault(); e.stopPropagation(); if (pan.hidden) ouvrir(a); else fermer(); });
+  });
+  $('[data-ferme-commande]', pan).addEventListener('click', () => fermer());
+  $$('a', pan).forEach((a) => a.addEventListener('click', () => fermer(false)));
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') fermer(); });
+  document.addEventListener('click', (e) => { if (!pan.hidden && !pan.contains(e.target) && !e.target.closest('[data-ouvre-commande]')) fermer(false); });
+}
+
+/* ---------- Nos pains : ingrédients repliés sur téléphone (ouverts sans JavaScript et sur grand écran). ---------- */
+function ingredients() {
+  if (!window.matchMedia('(max-width: 640px)').matches) return;
+  $$('.fiche-ingredients[open]').forEach((d) => d.removeAttribute('open'));
 }
 
 /* ---------- Appel final : la photo ronde se redresse au défilement (la boule « sourit »). ---------- */
@@ -212,7 +320,7 @@ function etatFinal() {
 demarrer({
   preparer() {
     if (!gsap || !ST) return;
-    const etapes = [four, levain, vitrine, filiere, semaine, sourire, egalim, ouverturesAuDefilement, catalogue, horaires];
+    const etapes = [four, levain, vitrine, filiere, semaine, quelPain, sourire, egalim, ouverturesAuDefilement, catalogue, horaires, panneauCommande];
     etapes.forEach((f) => { try { f(); } catch (err) { console.error('[panisfaire]', f.name, err); } });
   },
   /* Intro (2,3 s) : le repère du logo tombe et rebondit sur le seigle, le nom apparaît, puis le repère glisse jusqu'à

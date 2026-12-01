@@ -50,7 +50,9 @@
     "carteNote": "Plan schématique, sans échelle.",
     "erdre": "L’Erdre",
     "loire": "La Loire",
-    "jours": "Jours de la semaine"
+    "jours": "Jours de la semaine",
+    "curseur": "Faites glisser pour suivre la tournée",
+    "curseurLibelle": "Jour de la tournée"
   },
   "pages": {
     "accueil": {
@@ -111,7 +113,8 @@
       "texte": "Des pains au levain naturel, des farines bio de Loire-Atlantique et de Vendée, du sel de Guérande. Pétris au fournil, vendus au fournil et sur les marchés de l’Erdre.",
       "action": "Où trouver le pain",
       "commander": "Commander en ligne",
-      "alt": "Miches au levain grignées qui finissent de cuire dans le four du fournil"
+      "alt": "Miches au levain grignées qui finissent de cuire dans le four du fournil",
+      "texteCourt": "Pains au levain naturel, farines bio d’ici, sel de Guérande."
     },
     "promesse": {
       "surtitre": "Ce qu’il y a dans nos pains",
@@ -143,7 +146,8 @@
       "e3Texte": "Notre levain naturel, fait maison : il donne au pain son goût et sa tenue.",
       "e4Titre": "Le fournil",
       "e4Texte": "Pétrir, façonner, grigner, cuire : tout se fait sous vos yeux, derrière la vitrine.",
-      "lien": "L’histoire du fournil"
+      "lien": "L’histoire du fournil",
+      "citationSignature": "Roland et Christophe, boulangers"
     },
     "fondateurs": {
       "surtitre": "Les boulangers",
@@ -187,6 +191,14 @@
       "itineraire": "Venir au fournil",
       "commander": "Commander en ligne",
       "alt": "Boule de campagne farinée dont les coups de lame dessinent un sourire"
+    },
+    "quelPain": {
+      "surtitre": "Le jeu du fournil",
+      "titre": "Quel pain <em>pour…</em> ?",
+      "texte": "Touchez un moment de la journée : le bon pain sort du four.",
+      "choix": "Choisir un moment",
+      "fiche": "Voir la fiche",
+      "idealPour": "Idéal pour"
     }
   },
   "pains": {
@@ -205,7 +217,8 @@
       "tous": "Tout voir",
       "ingredients": "Ingrédients",
       "compte": "{n} recettes",
-      "commander": "Commander"
+      "commander": "Commander",
+      "idealPour": "Idéal pour"
     },
     "epicerie": {
       "surtitre": "En plus du pain",
@@ -459,5 +472,12 @@
     "email": "Adresse e-mail à vérifier (exemple : nom@domaine.fr).",
     "telephone": "Numéro à vérifier (10 chiffres).",
     "confidentialite": "Politique de confidentialité : à compléter."
+  },
+  "commande": {
+    "titre": "Commander en ligne",
+    "texte": "Choisissez votre lieu de retrait : la boutique s’ouvre sur Cagette, notre partenaire.",
+    "comment": "Comment ça marche",
+    "fermer": "Fermer",
+    "cePain": "Commander ce pain"
   }
 }

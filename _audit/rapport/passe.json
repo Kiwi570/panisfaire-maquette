@@ -1,15 +1,17 @@
 {
- "id": "20261201-174613-complet-partiel",
- "date": "2026-12-01T17:53:07.006Z",
- "niveau": "complet",
+ "id": "20261201-190115-standard-partiel",
+ "date": "2026-12-01T19:11:12.075Z",
+ "niveau": "standard",
  "pages": "toutes",
  "etapes": [
   "fichiers",
-  "mesures"
+  "mesures",
+  "parcours",
+  "films"
  ],
- "version": "1",
+ "version": "2",
  "echecs": 0,
- "aRegarder": 20,
+ "aRegarder": 23,
  "nonLances": 0,
  "manquants": 0,
  "statut": "complet"

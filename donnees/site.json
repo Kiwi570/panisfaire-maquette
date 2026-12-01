@@ -2,19 +2,42 @@
   "nom": "Panisfaire",
   "adresse": "https://panisfaire-maquette.vercel.app",
   "siteActuel": "www.panisfaire.fr",
-  "version": 1,
-  "langues": ["fr"],
-  "navigation": ["accueil", "pains", "marches", "fournil", "professionnels", "contact"],
-  "actionEntete": { "page": "marches", "ancre": "commander" },
-  "couleurs": { "fond": "#F6F0E4", "texte": "#2A1E16", "voile": "#2A1E16", "ouverture": "#2A1E16", "menu": "#F6F0E4", "theme": "#F6F0E4" },
+  "version": 2,
+  "langues": [
+    "fr"
+  ],
+  "navigation": [
+    "accueil",
+    "pains",
+    "marches",
+    "fournil",
+    "professionnels",
+    "contact"
+  ],
+  "actionEntete": {
+    "page": "marches",
+    "ancre": "commander"
+  },
+  "couleurs": {
+    "fond": "#F6F0E4",
+    "texte": "#2A1E16",
+    "voile": "#2A1E16",
+    "ouverture": "#2A1E16",
+    "menu": "#F6F0E4",
+    "theme": "#F6F0E4"
+  },
   "formeVoile": "iris",
   "contact": {
-    "telephone": "02 40 77 65 32", "telephoneLien": "+33240776532",
-    "email": "contact@panisfaire.fr", "emailCommande": "commande@panisfaire.fr",
+    "telephone": "02 40 77 65 32",
+    "telephoneLien": "+33240776532",
+    "email": "contact@panisfaire.fr",
+    "emailCommande": "commande@panisfaire.fr",
     "adresse": "29, avenue du Général de Gaulle, 44119 Grandchamp-des-Fontaines",
     "facebook": "https://www.facebook.com/Panisfaire-ma-boulangerie-grandeur-nature-110432666974107"
   },
-  "polices": ["/assets/polices/fraunces-latin-soft-normal.woff2"],
+  "polices": [
+    "/assets/polices/fraunces-latin-soft-normal.woff2"
+  ],
   "imagePartage": "ouverture-four-1280.webp",
   "curseur": true
 }

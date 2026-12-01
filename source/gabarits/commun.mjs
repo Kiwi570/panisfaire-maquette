@@ -12,7 +12,8 @@ function scriptStatut(c) {
   const jours = Object.fromEntries(S.jours.map((j) => [j.n, j.nom.toLowerCase()]));
   const matin = {};
   S.jours.forEach((j) => { const m = j.rdv.filter((r) => r.moment === 'matin').map((r) => S.lieux[r.lieu].ville); if (m.length) matin[j.n] = m; });
-  const T = { ouvert: c.s('statut.ouvert'), bientot: c.s('statut.bientot'), demain: c.s('statut.demain'), plusTard: c.s('statut.plusTard'), ferie: c.s('statut.ferie'), marcheMatin: c.s('statut.marcheMatin') };
+  const ins = (x) => x.replace(/(\d) h/g, '$1\u00a0h').replace(/ h (\d)/g, '\u00a0h\u00a0$1').replace(/h (\d)/g, 'h\u00a0$1');
+  const T = { ouvert: ins(c.s('statut.ouvert')), bientot: ins(c.s('statut.bientot')), demain: ins(c.s('statut.demain')), plusTard: ins(c.s('statut.plusTard')), ferie: ins(c.s('statut.ferie')), marcheMatin: ins(c.s('statut.marcheMatin')) };
   const D = JSON.stringify({ f: S.fournil.jours, j: jours, m: matin, t: T }).replace(/</g, '\\u003c');
   return `(function(){var D=${D};
 function paris(){var p={};new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Paris',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23',weekday:'short'}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});var wd={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[p.weekday];return{a:+p.year,mo:+p.month,d:+p.day,h:+p.hour,mi:+p.minute,j:wd}}
@@ -80,7 +81,7 @@ function entete(c) {
     </nav>
     <div class="entete-actions">
       ${autreLangue.map((a) => html`<a class="entete-langue" href="${a.url}" hreflang="${a.l}" lang="${a.l}" data-langue="${a.l}" aria-label="${c.s('commun.langueAutre')}">${a.l}</a>`)}
-      ${c.site.actionEntete ? html`<a class="bouton" href="${c.url(c.site.actionEntete.page, c.site.actionEntete.ancre || '')}" data-libelle="${c.libelle(c.site.actionEntete.page)}">${c.t('commun.actionEntete')}</a>` : ''}
+      ${c.site.actionEntete ? html`<a class="bouton" href="${c.url(c.site.actionEntete.page, c.site.actionEntete.ancre || '')}" data-libelle="${c.libelle(c.site.actionEntete.page)}" data-ouvre-commande>${c.t('commun.actionEntete')}</a>` : ''}
       <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="${c.s('commun.menu')}" data-libelle-fermer="${c.s('commun.fermer')}"><span data-libelle-bouton>${c.t('commun.menu')}</span></button>
       <a class="menu-sansjs" href="#menu" data-menu-lien>${c.t('commun.menu')}</a>
     </div>
@@ -101,6 +102,17 @@ function entete(c) {
   }
   if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
 })();</script>
+<div class="panneau-commande" id="panneau-commande" role="dialog" aria-modal="false" aria-labelledby="panneau-commande-titre" hidden data-recouvrement>
+  <div class="panneau-tete"><p class="panneau-titre" id="panneau-commande-titre">${c.t('commande.titre')}</p><button type="button" class="panneau-fermer" data-ferme-commande>${c.t('commande.fermer')}</button></div>
+  <p class="panneau-texte">${c.t('commande.texte')}</p>
+  <ul class="boutiques">${Object.values(c.donnees.semaine.lieux).filter((l) => l.cagette).map((l) => html`<li>
+    <a class="boutique" href="${l.cagette}" target="_blank" rel="noopener">
+      <img src="/assets/images/repere.svg" alt="" width="24" height="32">
+      <span><strong>${l.nom}</strong><span>${l.adresse ? l.adresse + ', ' : ''}${l.ville}</span></span>
+      <span class="boutique-fleche" aria-hidden="true">↗</span><span class="visuellement-cache">${c.t('commun.nouvelOnglet')}</span>
+    </a></li>`)}</ul>
+  <p class="panneau-lien">${c.lien('marches', { ancre: 'commander', classe: 'lien-fleche', texte: c.t('commande.comment') })}</p>
+</div>
 <span id="menu-ferme" aria-hidden="true"></span>
 <div id="menu" data-menu role="dialog" aria-modal="true" aria-label="${c.s('commun.menu')}">
   <p class="menu-sansjs-fermer"><a href="#menu-ferme">${c.t('commun.fermer')}</a></p>
@@ -148,7 +160,7 @@ function barre(c) {
   const a = c.site.actionEntete;
   return html`<div data-barre-fixe>
   <a class="bouton bouton--contour" href="tel:${c.site.contact.telephoneLien}">${c.t('commun.appeler')}</a>
-  ${a ? html`<a class="bouton" href="${c.url(a.page, a.ancre || '')}" data-libelle="${c.libelle(a.page)}">${c.t('commun.actionEntete')}</a>` : ''}
+  ${a ? html`<a class="bouton" href="${c.url(a.page, a.ancre || '')}" data-libelle="${c.libelle(a.page)}" data-ouvre-commande>${c.t('commun.actionEntete')}</a>` : ''}
 </div>`;
 }
 

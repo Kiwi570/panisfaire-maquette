@@ -7,6 +7,7 @@ export const page = { cle: 'pains', fichier: 'pains', imagePartage: 'pains-ouver
 export default (c) => {
   const P = c.donnees.pains;
   const cat = Object.fromEntries(P.categories.map((x) => [x.cle, x.nom]));
+  const moments = Object.fromEntries(P.moments.map((m) => [m.pain, m.nom]));
   return html`
 <section class="tete tete--scindee" id="debut">
   <div class="conteneur tete-grille">
@@ -40,9 +41,12 @@ export default (c) => {
         <p class="pain-cat">${cat[p.categorie]}</p>
         <h3>${p.nom}</h3>
         <p>${p.texte}</p>
-        <p class="fiche-ingredients"><strong>${c.t('pains.catalogue.ingredients')}</strong> ${p.ingredients}</p>
+        ${moments[p.id] ? html`<p class="fiche-ideal"><span>${c.t('pains.catalogue.idealPour')}</span> ${moments[p.id]}</p>` : ''}
+        <details class="fiche-ingredients" open><summary>${c.t('pains.catalogue.ingredients')}</summary><p>${p.ingredients}</p></details>
+        <p class="fiche-commande">${c.lien('marches', { ancre: 'commander', classe: 'lien-fleche', texte: c.t('commande.cePain'), attrs: 'data-ouvre-commande' })}</p>
       </li>`)}
     </ul>
+    <script>if (matchMedia('(max-width: 640px)').matches) document.querySelectorAll('.fiche-ingredients[open]').forEach(function (d) { d.removeAttribute('open'); });</script>
   </div>
 </section>
 

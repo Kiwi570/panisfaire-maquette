@@ -90,20 +90,13 @@ html.js[data-arrivee="intro"]:not(.secours) :is(.ouverture-nom, .ouverture-ligne
 .statut--ouvert .statut-point { background: #5BC27B; box-shadow: 0 0 0 4px rgba(91, 194, 123, .28); animation: pouls 2.4s ease-in-out infinite; }
 @keyframes pouls { 50% { box-shadow: 0 0 0 7px rgba(91, 194, 123, .08); } }
 @media (max-width: 760px) {
-  .hero { display: flex; flex-direction: column; align-items: stretch; justify-content: flex-start; padding: calc(var(--entete-h) + 20px) 0 0; background: var(--farine); color: var(--texte); }
-  .hero .surtitre { color: var(--croute); }
-  .hero h1 em { color: var(--croute); }
-  .hero-texte { order: 1; display: flex; flex-direction: column; }
-  .hero-statut { order: 3; margin: 0 0 4px; }
-  .hero .actions { order: 4; margin: .9em 0 0; }
-  .hero-intro { color: var(--texte-doux); }
-  .bouton--clair { color: var(--texte); }
-  .statut--clair { background: color-mix(in srgb, var(--texte) 8%, transparent); color: var(--texte); }
-  .hero-photo { position: relative; order: 2; inset: auto; margin: 8px var(--gouttiere) 0; aspect-ratio: 1; border-radius: var(--rayon); overflow: hidden; }
-  .hero-photo::after { display: none; }
-  .hero-cible { left: 20%; top: 12%; width: 60%; height: 64%; }
-  .hero-chaleur { left: 10%; top: 0; width: 90%; height: 90%; }
-  .hero-titre { font-size: clamp(2.5rem, 12vw, 3.6rem); }
+  .hero { padding: calc(var(--entete-h) + 20px) 0 calc(var(--barres-h) + 22px); }
+  .hero-photo::after { background: linear-gradient(0deg, rgba(28, 19, 13, .94) 0%, rgba(28, 19, 13, .82) 42%, rgba(28, 19, 13, .3) 70%, rgba(28, 19, 13, .05) 100%); }
+  .hero-intro { display: none; }
+  .hero-cible { left: 22%; top: 14%; width: 56%; height: 36%; }
+  .hero-chaleur { left: 0; top: 0; width: 100%; height: 60%; }
+  .hero-titre { font-size: clamp(2.5rem, 12.5vw, 3.6rem); }
+  .hero .actions { margin: 1em 0 .9em; }
 }
 @media (max-height: 820px) and (min-width: 761px) { .hero-titre { font-size: clamp(2.8rem, min(6.4vw, 11vh), 6rem); } .hero .actions { margin: 1em 0 .9em; } }
 @media (max-height: 500px) { .hero-titre { font-size: clamp(1.9rem, 9vh, 2.8rem); } .hero .actions { margin: .4em 0; } .hero .actions .bouton--contour { display: none; } .hero-statut { margin: 0; } }
@@ -508,3 +501,110 @@ html:not(.js) :is(.hero, .tete--plein) { min-height: calc(100svh - 120px); paddi
 html:not(.js) .tete { padding-top: 32px; }
 html:not(.js) .tete-grille { min-height: 0; }
 @media (max-height: 820px) and (min-width: 761px) { html:not(.js) .tete { padding-bottom: 24px; } html:not(.js) .tete-titre { font-size: clamp(2.4rem, 9vh, 4.4rem); } }
+
+/* ---------- v2 : la tournée de la semaine ---------- */
+.semaine-grille { grid-template-areas: "tete carte" "ctrl carte" "pan carte"; row-gap: 0; }
+.semaine-tete { grid-area: tete; }
+.semaine-carte { grid-area: carte; }
+.semaine-controles { grid-area: ctrl; margin: 22px 0 26px; }
+.semaine-panneaux { grid-area: pan; }
+.curseur-libelle { display: block; margin-bottom: 6px; font-size: .9rem; font-weight: 600; color: var(--jaune); }
+.tournee-curseur { -webkit-appearance: none; appearance: none; display: block; width: 100%; height: 44px; margin: 0; background: transparent; cursor: pointer; --p: 0; }
+.tournee-curseur::-webkit-slider-runnable-track { height: 6px; border-radius: 6px; background: linear-gradient(90deg, var(--jaune) calc(var(--p) * 100%), rgba(246, 240, 228, .22) 0); }
+.tournee-curseur::-moz-range-track { height: 6px; border-radius: 6px; background: linear-gradient(90deg, var(--jaune) calc(var(--p) * 100%), rgba(246, 240, 228, .22) 0); }
+.tournee-curseur::-webkit-slider-thumb { -webkit-appearance: none; width: 30px; height: 30px; margin-top: -12px; border-radius: 50%; background: var(--jaune); border: 4px solid var(--seigle); box-shadow: 0 0 0 2px var(--jaune), 0 6px 14px rgba(0, 0, 0, .4); }
+.tournee-curseur::-moz-range-thumb { width: 24px; height: 24px; border-radius: 50%; background: var(--jaune); border: 4px solid var(--seigle); box-shadow: 0 0 0 2px var(--jaune); }
+.tournee-curseur:focus-visible { outline: 3px solid var(--jaune); outline-offset: 4px; }
+.semaine-controles .semaine-jours { margin: 10px 0 0; }
+html:not(.js) .semaine-controles, html.secours .semaine-controles { display: none; }
+.tournee-trace { stroke: var(--jaune); stroke-width: 4; stroke-linecap: round; stroke-dasharray: 0 99999; opacity: .95; }
+.tournee-repere use { filter: drop-shadow(0 6px 6px rgba(0, 0, 0, .45)); }
+.semaine.tournee-repos .tournee-repere { opacity: .5; }
+html:not(.js) .tournee-repere, html.secours .tournee-repere { display: none; }
+.carte-lieu .carte-point { transform-box: fill-box; transform-origin: center; transition: transform .35s cubic-bezier(.3, 1.6, .5, 1), fill .2s; }
+.carte-lieu.actif .carte-point { fill: var(--jaune); opacity: 1; transform: scale(1.7); }
+@media (max-width: 900px) {
+  .semaine-grille { grid-template-columns: minmax(0, 1fr); grid-template-areas: "tete" "carte" "ctrl" "pan"; }
+  .semaine-carte svg { max-height: 46svh; }
+  .semaine-carte figcaption { text-align: left; }
+}
+
+/* ---------- v2 : « Quel pain pour… ? » ---------- */
+.quel-pain { padding-block: var(--section); }
+.quel-pain-grille { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: clamp(28px, 5vw, 80px); align-items: center; }
+.quel-pain-tete > p:not(.surtitre) { color: var(--texte-doux); font-size: 1.08rem; }
+.moments { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+.moment { min-height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid color-mix(in srgb, var(--seigle) 30%, transparent); background: var(--carte); font-weight: 600; transition: background-color .2s, color .2s, border-color .2s; }
+.moment:hover { border-color: var(--seigle); }
+.moment[aria-pressed="true"] { background: var(--seigle); color: var(--farine); border-color: var(--seigle); }
+html:not(.js) .moments, html.secours .moments { display: none; }
+.four-scene { position: relative; isolation: isolate; overflow: hidden; border-radius: calc(var(--rayon) * 2); background-color: var(--seigle); color: var(--farine); padding: clamp(24px, 3.5vw, 48px); min-height: clamp(380px, 46vw, 520px); display: grid; align-items: center; }
+.four-bouche { position: absolute; z-index: -1; left: 10%; top: -45%; width: 80%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(closest-side, rgba(255, 168, 72, .5), rgba(240, 120, 40, .18) 55%, rgba(240, 120, 40, 0) 100%); pointer-events: none; }
+.four-scene::after { content: ''; position: absolute; z-index: -1; left: 6%; right: 6%; top: 0; height: 16px; border-radius: 0 0 50% 50% / 0 0 100% 100%; background: rgba(0, 0, 0, .35); }
+.resultats { display: grid; }
+.resultat { grid-area: 1 / 1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(20px, 3vw, 40px); align-items: center; visibility: hidden; opacity: 0; transition: opacity .3s, visibility 0s .3s; }
+.resultat.actif { visibility: visible; opacity: 1; transition: opacity .3s; }
+html:not(.js) .resultat, html.secours .resultat { grid-area: auto; visibility: visible; opacity: 1; margin-bottom: 24px; }
+.resultat-photo { border-radius: calc(var(--rayon) + 6px); box-shadow: 0 34px 60px -24px rgba(0, 0, 0, .75); }
+.resultat-media { aspect-ratio: 1; border-radius: calc(var(--rayon) + 6px); }
+.resultat .pain-cat { margin: 0 0 6px; color: var(--jaune); }
+.resultat h3 { font-size: clamp(1.7rem, 2.6vw, 2.4rem); margin-bottom: .3em; }
+.resultat-texte > p:not(.pain-cat) { color: #E6DCCB; }
+.resultat .lien-fleche { color: var(--farine); }
+@media (max-width: 900px) {
+  .quel-pain-grille { grid-template-columns: minmax(0, 1fr); }
+  .moments { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-inline: calc(-1 * var(--gouttiere)); padding: 2px var(--gouttiere) 6px; }
+  .moments::-webkit-scrollbar { display: none; }
+  .moment { flex: none; }
+}
+@media (max-width: 560px) {
+  .resultat { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .resultat-photo { width: 72%; margin-inline: auto; }
+  .four-scene { min-height: 0; }
+}
+
+/* ---------- v2 : panneau « Commander » ---------- */
+.panneau-commande { position: fixed; z-index: 805; right: max(var(--gouttiere), calc((100vw - var(--largeur)) / 2)); top: calc(var(--entete-h) + 10px); width: min(430px, calc(100vw - 2 * var(--gouttiere))); max-height: calc(100svh - var(--entete-h) - 24px); overflow-y: auto; padding: 20px 20px 16px; border-radius: 22px; background: var(--farine); color: var(--seigle); box-shadow: 0 30px 80px -20px rgba(42, 30, 22, .55), 0 0 0 1px rgba(42, 30, 22, .1); opacity: 0; transform: translate3d(0, -10px, 0); transition: opacity .25s var(--courbe), transform .25s var(--courbe); }
+.panneau-commande.ouvert { opacity: 1; transform: none; }
+.panneau-tete { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.panneau-titre { margin: 0; font: 560 1.45rem/1.15 var(--police-titres); font-variation-settings: 'SOFT' 100; }
+.panneau-fermer { min-height: 44px; min-width: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid color-mix(in srgb, var(--seigle) 30%, transparent); background: transparent; font-weight: 600; }
+.panneau-texte { margin: 8px 0 12px; color: var(--texte-doux); font-size: .97rem; }
+.panneau-lien { margin: 10px 0 0; }
+@media (max-width: 760px) { .panneau-commande { top: auto; bottom: calc(var(--barres-h) + 10px); left: var(--gouttiere); right: var(--gouttiere); width: auto; max-height: calc(100svh - var(--entete-h) - var(--barres-h) - 24px); transform: translate3d(0, 12px, 0); } }
+
+/* ---------- v2 : Nos pains ---------- */
+.catalogue-tete { grid-template-columns: minmax(0, 1fr); }
+.fiche-ideal { margin: 0 8px .7em; font-size: .92rem; color: var(--texte-doux); }
+.fiche-ideal span { font-weight: 600; color: var(--croute); }
+.fiche-ingredients { margin: 0 8px; border-top: 1px solid var(--ligne); }
+.fiche-ingredients summary { display: flex; align-items: center; min-height: 44px; cursor: pointer; font-size: .82rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--texte); }
+.fiche-ingredients p { margin: 0 0 .8em; font-size: .92rem; color: var(--texte-doux); }
+.fiche-commande { margin: 4px 8px 0; }
+@media (max-width: 640px) {
+  .fiches { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .fiche { padding: 8px 8px 12px; border-radius: var(--rayon); }
+  .fiche .pain-cat { margin: 10px 4px 2px; font-size: .8rem; letter-spacing: .06em; }
+  .fiche h3 { font-size: 1.08rem; margin: 0 4px .3em; }
+  .fiche > p:not(.pain-cat):not(.fiche-ideal):not(.fiche-commande) { display: none; }
+  .fiche-ideal { margin: 0 4px .4em; font-size: .85rem; }
+  .fiche-ingredients, .fiche-commande { margin-inline: 4px; }
+  .fiche-commande .lien-fleche { font-size: .9rem; }
+  .filtres { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-inline: calc(-1 * var(--gouttiere)); padding: 2px var(--gouttiere) 6px; }
+  .filtres::-webkit-scrollbar { display: none; }
+  .filtre { flex: none; }
+}
+
+/* ---------- v2 : labels dans la bande professionnels ---------- */
+.labels-bande { margin-top: clamp(48px, 7vw, 88px); }
+.labels-titre { margin: 0 0 16px; font: 600 .82rem/1.4 var(--police-texte); letter-spacing: .14em; text-transform: uppercase; color: var(--jaune); }
+.sombre .labels-liste li { background: var(--carte); color: var(--seigle); }
+.pros-bande .ruban-zone { margin-top: clamp(40px, 6vw, 72px); border-color: rgba(246, 240, 228, .18); margin-bottom: calc(var(--section) * -1); }
+.fiche-ingredients summary { list-style: none; }
+.fiche-ingredients summary::-webkit-details-marker { display: none; }
+.fiche-ingredients summary::after { content: '+'; margin-left: auto; font-size: 1.2rem; font-weight: 400; color: var(--croute); }
+.fiche-ingredients[open] summary::after { content: '–'; }
+
+button.bouton { font: inherit; font-weight: 600; cursor: pointer; }
+button.lien-fleche { background: none; border: 0; border-bottom: 2px solid var(--jaune); padding: 0; color: inherit; font: inherit; font-weight: 600; cursor: pointer; }
+@media (max-width: 760px) and (max-height: 700px) { .hero .surtitre { display: none; } }

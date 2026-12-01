@@ -56,7 +56,7 @@
           "etape": "livraison",
           "budget": 5,
           "debut": "2026-12-01T18:50:00+01:00",
-          "fin": ""
+          "fin": "2026-12-01T19:05:00+01:00"
         }
       ],
       "attentes": [
@@ -100,6 +100,66 @@
       "effetsRetires": [],
       "grilleDispenses": {},
       "notes": "Le premier audit rapide a couvert les 7 pages d'un coup (25 min) : trop long ; deux audits standard ensuite."
+    },
+    {
+      "version": 2,
+      "skill": "v11.1",
+      "perimetre": [
+        "accueil",
+        "pains",
+        "marches",
+        "commun"
+      ],
+      "etapes": [
+        {
+          "etape": "audit UX et design (document)",
+          "budget": 20,
+          "debut": "2026-12-01T19:12:00+01:00",
+          "fin": "2026-12-01T19:29:00+01:00"
+        },
+        {
+          "etape": "construction v2 : accueil, jeux, panneau Commander, téléphone",
+          "budget": 95,
+          "debut": "2026-12-01T19:30:00+01:00",
+          "fin": "2026-12-01T19:38:00+01:00"
+        },
+        {
+          "etape": "audit standard et corrections",
+          "budget": 25,
+          "debut": "2026-12-01T19:38:30+01:00",
+          "fin": "2026-12-01T20:10:00+01:00"
+        },
+        {
+          "etape": "livraison",
+          "budget": 5,
+          "debut": "2026-12-01T20:10:00+01:00",
+          "fin": "2026-12-01T20:13:00+01:00"
+        }
+      ],
+      "attentes": [
+        {
+          "pour": "choix des priorités de la v2",
+          "debut": "2026-12-01T19:29:00+01:00",
+          "fin": "2026-12-01T19:30:00+01:00"
+        }
+      ],
+      "allersRetours": 1,
+      "modules": [],
+      "audit": {
+        "niveau": "standard (puis relance des étapes en échec)",
+        "echecsPremierPassage": 2,
+        "relances": 1,
+        "corrections": [
+          "information clé hors de l'écran en 320×568 sans JavaScript (surtitre masqué sur petit écran bas)",
+          "lien profond Commander intercepté : les liens deviennent des boutons qui ouvrent le panneau"
+        ]
+      },
+      "effetsRetires": [
+        "vitrine (remplacée par « Quel pain pour… ? »)",
+        "bulles du levain sur l'accueil (restent sur Le fournil)"
+      ],
+      "grilleDispenses": {},
+      "notes": "Heures de l'horloge du conteneur."
     }
   ]
 }

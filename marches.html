@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1" data-curseur>
+<html lang="fr" data-v="2" data-curseur>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -33,7 +33,7 @@ if (alt) location.replace(new URL(alt.href).pathname + location.search + locatio
 } catch (e) {}
 setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
 })();</script>
-<script>(function(){var D={"f":[1,2,3,5],"j":{"0":"dimanche","1":"lundi","2":"mardi","3":"mercredi","4":"jeudi","5":"vendredi","6":"samedi"},"m":{"2":["Sucé-sur-Erdre"],"5":["Nort-sur-Erdre","La Chapelle-sur-Erdre"],"6":["Nantes, Saint-Joseph-de-Porterie"]},"t":{"ouvert":"Fournil ouvert jusqu’à 19 h","bientot":"Fournil ouvert ce soir dès 16 h 30","demain":"Le fournil vous attend demain dès 16 h 30","plusTard":"Le fournil vous attend {jour} dès 16 h 30","ferie":"Jour férié : appelez le fournil pour les horaires","marcheMatin":"Ce matin au marché de {ville}"}};
+<script>(function(){var D={"f":[1,2,3,5],"j":{"0":"dimanche","1":"lundi","2":"mardi","3":"mercredi","4":"jeudi","5":"vendredi","6":"samedi"},"m":{"2":["Sucé-sur-Erdre"],"5":["Nort-sur-Erdre","La Chapelle-sur-Erdre"],"6":["Nantes, Saint-Joseph-de-Porterie"]},"t":{"ouvert":"Fournil ouvert jusqu’à 19 h","bientot":"Fournil ouvert ce soir dès 16 h 30","demain":"Le fournil vous attend demain dès 16 h 30","plusTard":"Le fournil vous attend {jour} dès 16 h 30","ferie":"Jour férié : appelez le fournil pour les horaires","marcheMatin":"Ce matin au marché de {ville}"}};
 function paris(){var p={};new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Paris',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23',weekday:'short'}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});var wd={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[p.weekday];return{a:+p.year,mo:+p.month,d:+p.day,h:+p.hour,mi:+p.minute,j:wd}}
 function paques(a){var b=a%19,c=Math.floor(a/100),d=a%100,e=Math.floor(c/4),f=c%4,g=Math.floor((c+8)/25),h=Math.floor((c-g+1)/3),i=(19*b+c-e-h+15)%30,k=Math.floor(d/4),l=d%4,m=(32+2*f+2*k-i-l)%7,n=Math.floor((b+11*i+22*m)/451),mo=Math.floor((i+m-7*n+114)/31),j=((i+m-7*n+114)%31)+1;return Date.UTC(a,mo-1,j)}
 function ferie(t){var x=Date.UTC(t.a,t.mo-1,t.d),fixes=['1-1','5-1','5-8','7-14','8-15','11-1','11-11','12-25'];if(fixes.indexOf(t.mo+'-'+t.d)>=0)return true;var p=paques(t.a),jr=864e5;return [1,39,50].some(function(n){return x===p+n*jr})}
@@ -42,14 +42,14 @@ window.panisStatut=function(el){if(!el)return;var t=paris(),m=t.h*60+t.mi,s='',o
 if(ferie(t)){s=D.t.ferie}else if(fo&&m>=990&&m<1140){s=D.t.ouvert;ouvert=true}else if(D.m[t.j]&&m<780){s=D.t.marcheMatin.replace('{ville}',D.m[t.j][0])}else if(fo&&m<990){s=D.t.bientot}else{for(var k=1;k<8;k++){var n=(t.j+k)%7;if(D.f.indexOf(n)>=0){s=k===1?D.t.demain:D.t.plusTard.replace('{jour}',D.j[n]);break}}}
 var tx=el.querySelector('[data-statut-texte]');if(tx&&s)tx.textContent=s;el.classList.toggle('statut--ouvert',ouvert)};})();</script>
 <link rel="preload" href="/assets/polices/fraunces-latin-soft-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#F6F0E4">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -84,7 +84,7 @@ var tx=el.querySelector('[data-statut-texte]');if(tx&&s)tx.textContent=s;el.clas
       <ul><li><a href="/pains" data-libelle="Nos pains">Nos pains</a></li><li><a href="/marches" data-libelle="Marchés et commande" aria-current="page">Marchés et commande</a></li><li><a href="/fournil" data-libelle="Le fournil">Le fournil</a></li><li><a href="/professionnels" data-libelle="Professionnels">Professionnels</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
     </nav>
     <div class="entete-actions">
-      <a class="bouton" href="/marches#commander" data-libelle="Marchés et commande">Commander</a>
+      <a class="bouton" href="/marches#commander" data-libelle="Marchés et commande" data-ouvre-commande>Commander</a>
       <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
       <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
     </div>
@@ -105,6 +105,32 @@ var tx=el.querySelector('[data-statut-texte]');if(tx&&s)tx.textContent=s;el.clas
   }
   if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
 })();</script>
+<div class="panneau-commande" id="panneau-commande" role="dialog" aria-modal="false" aria-labelledby="panneau-commande-titre" hidden data-recouvrement>
+  <div class="panneau-tete"><p class="panneau-titre" id="panneau-commande-titre">Commander en ligne</p><button type="button" class="panneau-fermer" data-ferme-commande>Fermer</button></div>
+  <p class="panneau-texte">Choisissez votre lieu de retrait : la boutique s’ouvre sur Cagette, notre partenaire.</p>
+  <ul class="boutiques"><li>
+    <a class="boutique" href="https://app.cagette.net/group/14933" target="_blank" rel="noopener">
+      <img src="/assets/images/repere.svg" alt="" width="24" height="32">
+      <span><strong>Le fournil</strong><span>29, avenue du Général de Gaulle, Grandchamp-des-Fontaines</span></span>
+      <span class="boutique-fleche" aria-hidden="true">↗</span><span class="visuellement-cache">(nouvel onglet)</span>
+    </a></li><li>
+    <a class="boutique" href="https://app.cagette.net/group/19339" target="_blank" rel="noopener">
+      <img src="/assets/images/repere.svg" alt="" width="24" height="32">
+      <span><strong>Marché de Bouchaud</strong><span>rue Bouchaud, Nantes, Bouchaud – Croix-Rouge</span></span>
+      <span class="boutique-fleche" aria-hidden="true">↗</span><span class="visuellement-cache">(nouvel onglet)</span>
+    </a></li><li>
+    <a class="boutique" href="https://app.cagette.net/group/19340" target="_blank" rel="noopener">
+      <img src="/assets/images/repere.svg" alt="" width="24" height="32">
+      <span><strong>Marché du Petit-Chantilly</strong><span>rue de Kindia, Orvault, Petit-Chantilly</span></span>
+      <span class="boutique-fleche" aria-hidden="true">↗</span><span class="visuellement-cache">(nouvel onglet)</span>
+    </a></li><li>
+    <a class="boutique" href="https://app.cagette.net/group/19341" target="_blank" rel="noopener">
+      <img src="/assets/images/repere.svg" alt="" width="24" height="32">
+      <span><strong>Marché de Saint-Joseph-de-Porterie</strong><span>place des Tonneliers, Nantes, Saint-Joseph-de-Porterie</span></span>
+      <span class="boutique-fleche" aria-hidden="true">↗</span><span class="visuellement-cache">(nouvel onglet)</span>
+    </a></li></ul>
+  <p class="panneau-lien"><a href="/marches#commander" class="lien-fleche" data-libelle="Marchés et commande">Comment ça marche</a></p>
+</div>
 <span id="menu-ferme" aria-hidden="true"></span>
 <div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
   <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
@@ -134,116 +160,115 @@ var tx=el.querySelector('[data-statut-texte]');if(tx&&s)tx.textContent=s;el.clas
 </section>
 <section class="semaine sombre" id="semaine" data-semaine data-grille="manipuler">
   <div class="conteneur semaine-grille">
-    <div class="semaine-texte">
+    <div class="semaine-tete">
       <p class="surtitre" data-anime>Fournil et marchés</p>
       <h2 class="titre-section" data-anime="lignes">Où trouver le pain <em>cette semaine</em></h2>
       <p data-anime>Le fournil de Grandchamp-des-Fontaines et six marchés autour de l’Erdre. Choisissez un jour.</p>
-      <div class="semaine-jours" role="group" aria-label="Jours de la semaine" data-anime="cascade">
-        <button type="button" class="jour" data-jour-bouton="1" aria-pressed="false" aria-controls="semaine-jour-1"><span class="jour-court" aria-hidden="true">Lun</span><span class="visuellement-cache">Lundi</span><span class="jour-aujourdhui" aria-hidden="true">Aujourd’hui</span></button><button type="button" class="jour" data-jour-bouton="2" aria-pressed="false" aria-controls="semaine-jour-2"><span class="jour-court" aria-hidden="true">Mar</span><span class="visuellement-cache">Mardi</span><span class="jour-aujourdhui" aria-hidden="true">Aujourd’hui</span></button><button type="button" class="jour" data-jour-bouton="3" aria-pressed="false" aria-controls="semaine-jour-3"><span class="jour-court" aria-hidden="true">Mer</span><span class="visuellement-cache">Mercredi</span><span class="jour-aujourdhui" aria-hidden="true">Aujourd’hui</span></button><button type="button" class="jour jour--vide" data-jour-bouton="4" aria-pressed="false" aria-controls="semaine-jour-4"><span class="jour-court" aria-hidden="true">Jeu</span><span class="visuellement-cache">Jeudi</span><span class="jour-aujourdhui" aria-hidden="true">Aujourd’hui</span></button><button type="button" class="jour" data-jour-bouton="5" aria-pressed="false" aria-controls="semaine-jour-5"><span class="jour-court" aria-hidden="true">Ven</span><span class="visuellement-cache">Vendredi</span><span class="jour-aujourdhui" aria-hidden="true">Aujourd’hui</span></button><button type="button" class="jour" data-jour-bouton="6" aria-pressed="false" aria-controls="semaine-jour-6"><span class="jour-court" aria-hidden="true">Sam</span><span class="visuellement-cache">Samedi</span><span class="jour-aujourdhui" aria-hidden="true">Aujourd’hui</span></button><button type="button" class="jour jour--vide" data-jour-bouton="0" aria-pressed="false" aria-controls="semaine-jour-0"><span class="jour-court" aria-hidden="true">Dim</span><span class="visuellement-cache">Dimanche</span><span class="jour-aujourdhui" aria-hidden="true">Aujourd’hui</span></button>
-      </div>
-      <div class="semaine-panneaux">
-        <div class="semaine-jour" id="semaine-jour-1" data-jour="1" data-lieux="fournil">
-          <h3 class="jour-titre">Lundi</h3>
-          <ul class="rdv-liste"><li class="rdv rdv--fournil">
-            <span class="rdv-moment">de 16 h 30 à 19 h</span>
-            <span class="rdv-lieu"><strong>Le fournil</strong><span>29, avenue du Général de Gaulle, Grandchamp-des-Fontaines</span></span>
-            <a class="rdv-commande" href="https://app.cagette.net/group/14933" target="_blank" rel="noopener">Commander pour ce lieu<span class="visuellement-cache"> : Le fournil (nouvel onglet)</span></a>
-          </li></ul>
-        </div><div class="semaine-jour" id="semaine-jour-2" data-jour="2" data-lieux="suce bouchaud fournil">
-          <h3 class="jour-titre">Mardi</h3>
-          <ul class="rdv-liste"><li class="rdv">
-            <span class="rdv-moment">le matin</span>
-            <span class="rdv-lieu"><strong>Marché de Sucé-sur-Erdre</strong><span>Sucé-sur-Erdre</span></span>
-          </li><li class="rdv">
-            <span class="rdv-moment">le soir</span>
-            <span class="rdv-lieu"><strong>Marché de Bouchaud</strong><span>rue Bouchaud, Nantes, Bouchaud – Croix-Rouge</span></span>
-            <a class="rdv-commande" href="https://app.cagette.net/group/19339" target="_blank" rel="noopener">Commander pour ce lieu<span class="visuellement-cache"> : Marché de Bouchaud (nouvel onglet)</span></a>
-          </li><li class="rdv rdv--fournil">
-            <span class="rdv-moment">de 16 h 30 à 19 h</span>
-            <span class="rdv-lieu"><strong>Le fournil</strong><span>29, avenue du Général de Gaulle, Grandchamp-des-Fontaines</span></span>
-            <a class="rdv-commande" href="https://app.cagette.net/group/14933" target="_blank" rel="noopener">Commander pour ce lieu<span class="visuellement-cache"> : Le fournil (nouvel onglet)</span></a>
-          </li></ul>
-        </div><div class="semaine-jour" id="semaine-jour-3" data-jour="3" data-lieux="fournil">
-          <h3 class="jour-titre">Mercredi</h3>
-          <ul class="rdv-liste"><li class="rdv rdv--fournil">
-            <span class="rdv-moment">de 16 h 30 à 19 h</span>
-            <span class="rdv-lieu"><strong>Le fournil</strong><span>29, avenue du Général de Gaulle, Grandchamp-des-Fontaines</span></span>
-            <a class="rdv-commande" href="https://app.cagette.net/group/14933" target="_blank" rel="noopener">Commander pour ce lieu<span class="visuellement-cache"> : Le fournil (nouvel onglet)</span></a>
-          </li></ul>
-        </div><div class="semaine-jour" id="semaine-jour-4" data-jour="4" data-lieux="">
-          <h3 class="jour-titre">Jeudi</h3>
-          <p class="rdv-aucun">Pas de vente ce jour-là : le fournil prépare la suite.</p>
-        </div><div class="semaine-jour" id="semaine-jour-5" data-jour="5" data-lieux="nort chapelle suce chantilly fournil">
-          <h3 class="jour-titre">Vendredi</h3>
-          <ul class="rdv-liste"><li class="rdv">
-            <span class="rdv-moment">le matin</span>
-            <span class="rdv-lieu"><strong>Marché de Nort-sur-Erdre</strong><span>Nort-sur-Erdre</span></span>
-          </li><li class="rdv">
-            <span class="rdv-moment">le matin</span>
-            <span class="rdv-lieu"><strong>Marché de La Chapelle-sur-Erdre</strong><span>La Chapelle-sur-Erdre</span></span>
-          </li><li class="rdv">
-            <span class="rdv-moment">le soir</span>
-            <span class="rdv-lieu"><strong>Marché de Sucé-sur-Erdre</strong><span>Sucé-sur-Erdre</span></span>
-          </li><li class="rdv">
-            <span class="rdv-moment">le soir</span>
-            <span class="rdv-lieu"><strong>Marché du Petit-Chantilly</strong><span>rue de Kindia, Orvault, Petit-Chantilly</span></span>
-            <a class="rdv-commande" href="https://app.cagette.net/group/19340" target="_blank" rel="noopener">Commander pour ce lieu<span class="visuellement-cache"> : Marché du Petit-Chantilly (nouvel onglet)</span></a>
-          </li><li class="rdv rdv--fournil">
-            <span class="rdv-moment">de 16 h 30 à 19 h</span>
-            <span class="rdv-lieu"><strong>Le fournil</strong><span>29, avenue du Général de Gaulle, Grandchamp-des-Fontaines</span></span>
-            <a class="rdv-commande" href="https://app.cagette.net/group/14933" target="_blank" rel="noopener">Commander pour ce lieu<span class="visuellement-cache"> : Le fournil (nouvel onglet)</span></a>
-          </li></ul>
-        </div><div class="semaine-jour" id="semaine-jour-6" data-jour="6" data-lieux="porterie">
-          <h3 class="jour-titre">Samedi</h3>
-          <ul class="rdv-liste"><li class="rdv">
-            <span class="rdv-moment">le matin</span>
-            <span class="rdv-lieu"><strong>Marché de Saint-Joseph-de-Porterie</strong><span>place des Tonneliers, Nantes, Saint-Joseph-de-Porterie</span></span>
-            <a class="rdv-commande" href="https://app.cagette.net/group/19341" target="_blank" rel="noopener">Commander pour ce lieu<span class="visuellement-cache"> : Marché de Saint-Joseph-de-Porterie (nouvel onglet)</span></a>
-          </li></ul>
-        </div><div class="semaine-jour" id="semaine-jour-0" data-jour="0" data-lieux="">
-          <h3 class="jour-titre">Dimanche</h3>
-          <p class="rdv-aucun">Pas de vente ce jour-là : le fournil prépare la suite.</p>
-        </div>
-      </div>
     </div>
     <figure class="semaine-carte" data-visuel>
       <svg viewBox="0 0 600 700" role="img" aria-labelledby="semaine-carte-titre" data-fx="trace">
         <title id="semaine-carte-titre">Plan schématique du fournil et des marchés autour de l’Erdre</title>
         <defs><g id="semaine-pin"><path fill="#F8EE62" stroke="#2A1E16" stroke-width="2" fill-rule="evenodd" d="M0 0 L-14 -22 A17 17 0 1 1 14 -22 Z M0 -42 A8 8 0 1 0 .01 -42 Z"/></g></defs>
-        <g class="carte-contenu" data-effet="semaine">
+        <g class="carte-contenu" data-effet="semaine-carte">
         <circle class="carte-cercle" cx="149" cy="274" r="150"/><circle class="carte-cercle" cx="149" cy="274" r="300"/>
         <path class="carte-loire" d="M-10 668 C 90 650 180 690 300 676 S 470 650 610 672" fill="none"/>
         <path class="carte-erdre" data-fx-trait d="M492 18 C 478 90 452 150 430 215 C 414 262 398 300 394 330 C 390 360 372 392 356 426 C 342 456 338 500 342 548 C 346 590 340 630 334 676" fill="none"/>
         <ellipse class="carte-lac" cx="404" cy="296" rx="16" ry="34" transform="rotate(18 404 296)"/>
         <text class="carte-riviere" x="448" y="176">L’Erdre</text>
         <text class="carte-riviere" x="20" y="646">La Loire</text>
-        <g class="carte-lieu carte-lieu--fournil" data-lieu="fournil" transform="translate(149 274)">
+        <path class="tournee-trace" d="M149 274" fill="none" data-audit-ignorer/>
+        <g class="carte-lieu carte-lieu--fournil" data-lieu="fournil" data-x="149" data-y="274" transform="translate(149 274)">
           <circle class="carte-point" r="9" data-repere/>
-          <g class="carte-pin" data-audit-ignorer aria-hidden="true"><g class="carte-pin-chute"><use href="#semaine-pin"/></g></g>
-        </g><g class="carte-lieu" data-lieu="suce" transform="translate(392 326)">
+        </g><g class="carte-lieu" data-lieu="suce" data-x="392" data-y="326" transform="translate(392 326)">
           <circle class="carte-point" r="6" data-repere/>
-          <g class="carte-pin" data-audit-ignorer aria-hidden="true"><g class="carte-pin-chute"><use href="#semaine-pin"/></g></g>
-        </g><g class="carte-lieu" data-lieu="bouchaud" transform="translate(264 640)">
+        </g><g class="carte-lieu" data-lieu="bouchaud" data-x="264" data-y="640" transform="translate(264 640)">
           <circle class="carte-point" r="6" data-repere/>
-          <g class="carte-pin" data-audit-ignorer aria-hidden="true"><g class="carte-pin-chute"><use href="#semaine-pin"/></g></g>
-        </g><g class="carte-lieu" data-lieu="nort" transform="translate(485 66)">
+        </g><g class="carte-lieu" data-lieu="nort" data-x="485" data-y="66" transform="translate(485 66)">
           <circle class="carte-point" r="6" data-repere/>
-          <g class="carte-pin" data-audit-ignorer aria-hidden="true"><g class="carte-pin-chute"><use href="#semaine-pin"/></g></g>
-        </g><g class="carte-lieu" data-lieu="chapelle" transform="translate(325 450)">
+        </g><g class="carte-lieu" data-lieu="chapelle" data-x="325" data-y="450" transform="translate(325 450)">
           <circle class="carte-point" r="6" data-repere/>
-          <g class="carte-pin" data-audit-ignorer aria-hidden="true"><g class="carte-pin-chute"><use href="#semaine-pin"/></g></g>
-        </g><g class="carte-lieu" data-lieu="chantilly" transform="translate(132 549)">
+        </g><g class="carte-lieu" data-lieu="chantilly" data-x="132" data-y="549" transform="translate(132 549)">
           <circle class="carte-point" r="6" data-repere/>
-          <g class="carte-pin" data-audit-ignorer aria-hidden="true"><g class="carte-pin-chute"><use href="#semaine-pin"/></g></g>
-        </g><g class="carte-lieu" data-lieu="porterie" transform="translate(440 560)">
+        </g><g class="carte-lieu" data-lieu="porterie" data-x="440" data-y="560" transform="translate(440 560)">
           <circle class="carte-point" r="6" data-repere/>
-          <g class="carte-pin" data-audit-ignorer aria-hidden="true"><g class="carte-pin-chute"><use href="#semaine-pin"/></g></g>
         </g>
         <text class="carte-nom" x="167" y="300" text-anchor="start">Grandchamp</text><text class="carte-nom" x="414" y="364" text-anchor="start">Sucé</text><text class="carte-nom" x="250" y="630" text-anchor="end">Bouchaud</text><text class="carte-nom" x="470" y="104" text-anchor="end">Nort</text><text class="carte-nom" x="310" y="478" text-anchor="end">La Chapelle</text><text class="carte-nom" x="148" y="584" text-anchor="start">Petit-Chantilly</text><text class="carte-nom" x="456" y="596" text-anchor="start">St-Joseph</text>
+        <g class="tournee-repere" data-audit-ignorer transform="translate(149 274)" aria-hidden="true"><g class="tournee-repere-corps" data-effet="semaine"><use href="#semaine-pin" transform="scale(1.45)"/></g></g>
         </g>
       </svg>
       <figcaption>Plan schématique, sans échelle.</figcaption>
     </figure>
+    <div class="semaine-controles">
+      <label class="curseur-libelle" for="semaine-curseur">Faites glisser pour suivre la tournée</label>
+      <input class="tournee-curseur" id="semaine-curseur" type="range" min="0" max="6" step="1" value="0" aria-valuetext="Lundi">
+      <div class="semaine-jours" role="group" aria-label="Jours de la semaine">
+        <button type="button" class="jour" data-jour-bouton="1" aria-pressed="false" aria-controls="semaine-jour-1"><span class="jour-court" aria-hidden="true">Lun</span><span class="visuellement-cache">Lundi</span><span class="jour-aujourdhui" aria-hidden="true">Aujourd’hui</span></button><button type="button" class="jour" data-jour-bouton="2" aria-pressed="false" aria-controls="semaine-jour-2"><span class="jour-court" aria-hidden="true">Mar</span><span class="visuellement-cache">Mardi</span><span class="jour-aujourdhui" aria-hidden="true">Aujourd’hui</span></button><button type="button" class="jour" data-jour-bouton="3" aria-pressed="false" aria-controls="semaine-jour-3"><span class="jour-court" aria-hidden="true">Mer</span><span class="visuellement-cache">Mercredi</span><span class="jour-aujourdhui" aria-hidden="true">Aujourd’hui</span></button><button type="button" class="jour jour--vide" data-jour-bouton="4" aria-pressed="false" aria-controls="semaine-jour-4"><span class="jour-court" aria-hidden="true">Jeu</span><span class="visuellement-cache">Jeudi</span><span class="jour-aujourdhui" aria-hidden="true">Aujourd’hui</span></button><button type="button" class="jour" data-jour-bouton="5" aria-pressed="false" aria-controls="semaine-jour-5"><span class="jour-court" aria-hidden="true">Ven</span><span class="visuellement-cache">Vendredi</span><span class="jour-aujourdhui" aria-hidden="true">Aujourd’hui</span></button><button type="button" class="jour" data-jour-bouton="6" aria-pressed="false" aria-controls="semaine-jour-6"><span class="jour-court" aria-hidden="true">Sam</span><span class="visuellement-cache">Samedi</span><span class="jour-aujourdhui" aria-hidden="true">Aujourd’hui</span></button><button type="button" class="jour jour--vide" data-jour-bouton="0" aria-pressed="false" aria-controls="semaine-jour-0"><span class="jour-court" aria-hidden="true">Dim</span><span class="visuellement-cache">Dimanche</span><span class="jour-aujourdhui" aria-hidden="true">Aujourd’hui</span></button>
+      </div>
+    </div>
+    <div class="semaine-panneaux">
+      <div class="semaine-jour" id="semaine-jour-1" data-jour="1" data-nom="Lundi" data-lieux="fournil">
+        <h3 class="jour-titre">Lundi</h3>
+        <ul class="rdv-liste"><li class="rdv rdv--fournil">
+          <span class="rdv-moment">de 16 h 30 à 19 h</span>
+          <span class="rdv-lieu"><strong>Le fournil</strong><span>29, avenue du Général de Gaulle, Grandchamp-des-Fontaines</span></span>
+          <a class="rdv-commande" href="https://app.cagette.net/group/14933" target="_blank" rel="noopener">Commander pour ce lieu<span class="visuellement-cache"> : Le fournil (nouvel onglet)</span></a>
+        </li></ul>
+      </div><div class="semaine-jour" id="semaine-jour-2" data-jour="2" data-nom="Mardi" data-lieux="suce bouchaud fournil">
+        <h3 class="jour-titre">Mardi</h3>
+        <ul class="rdv-liste"><li class="rdv">
+          <span class="rdv-moment">le matin</span>
+          <span class="rdv-lieu"><strong>Marché de Sucé-sur-Erdre</strong><span>Sucé-sur-Erdre</span></span>
+        </li><li class="rdv">
+          <span class="rdv-moment">le soir</span>
+          <span class="rdv-lieu"><strong>Marché de Bouchaud</strong><span>rue Bouchaud, Nantes, Bouchaud – Croix-Rouge</span></span>
+          <a class="rdv-commande" href="https://app.cagette.net/group/19339" target="_blank" rel="noopener">Commander pour ce lieu<span class="visuellement-cache"> : Marché de Bouchaud (nouvel onglet)</span></a>
+        </li><li class="rdv rdv--fournil">
+          <span class="rdv-moment">de 16 h 30 à 19 h</span>
+          <span class="rdv-lieu"><strong>Le fournil</strong><span>29, avenue du Général de Gaulle, Grandchamp-des-Fontaines</span></span>
+          <a class="rdv-commande" href="https://app.cagette.net/group/14933" target="_blank" rel="noopener">Commander pour ce lieu<span class="visuellement-cache"> : Le fournil (nouvel onglet)</span></a>
+        </li></ul>
+      </div><div class="semaine-jour" id="semaine-jour-3" data-jour="3" data-nom="Mercredi" data-lieux="fournil">
+        <h3 class="jour-titre">Mercredi</h3>
+        <ul class="rdv-liste"><li class="rdv rdv--fournil">
+          <span class="rdv-moment">de 16 h 30 à 19 h</span>
+          <span class="rdv-lieu"><strong>Le fournil</strong><span>29, avenue du Général de Gaulle, Grandchamp-des-Fontaines</span></span>
+          <a class="rdv-commande" href="https://app.cagette.net/group/14933" target="_blank" rel="noopener">Commander pour ce lieu<span class="visuellement-cache"> : Le fournil (nouvel onglet)</span></a>
+        </li></ul>
+      </div><div class="semaine-jour" id="semaine-jour-4" data-jour="4" data-nom="Jeudi" data-lieux="">
+        <h3 class="jour-titre">Jeudi</h3>
+        <p class="rdv-aucun">Pas de vente ce jour-là : le fournil prépare la suite.</p>
+      </div><div class="semaine-jour" id="semaine-jour-5" data-jour="5" data-nom="Vendredi" data-lieux="nort chapelle suce chantilly fournil">
+        <h3 class="jour-titre">Vendredi</h3>
+        <ul class="rdv-liste"><li class="rdv">
+          <span class="rdv-moment">le matin</span>
+          <span class="rdv-lieu"><strong>Marché de Nort-sur-Erdre</strong><span>Nort-sur-Erdre</span></span>
+        </li><li class="rdv">
+          <span class="rdv-moment">le matin</span>
+          <span class="rdv-lieu"><strong>Marché de La Chapelle-sur-Erdre</strong><span>La Chapelle-sur-Erdre</span></span>
+        </li><li class="rdv">
+          <span class="rdv-moment">le soir</span>
+          <span class="rdv-lieu"><strong>Marché de Sucé-sur-Erdre</strong><span>Sucé-sur-Erdre</span></span>
+        </li><li class="rdv">
+          <span class="rdv-moment">le soir</span>
+          <span class="rdv-lieu"><strong>Marché du Petit-Chantilly</strong><span>rue de Kindia, Orvault, Petit-Chantilly</span></span>
+          <a class="rdv-commande" href="https://app.cagette.net/group/19340" target="_blank" rel="noopener">Commander pour ce lieu<span class="visuellement-cache"> : Marché du Petit-Chantilly (nouvel onglet)</span></a>
+        </li><li class="rdv rdv--fournil">
+          <span class="rdv-moment">de 16 h 30 à 19 h</span>
+          <span class="rdv-lieu"><strong>Le fournil</strong><span>29, avenue du Général de Gaulle, Grandchamp-des-Fontaines</span></span>
+          <a class="rdv-commande" href="https://app.cagette.net/group/14933" target="_blank" rel="noopener">Commander pour ce lieu<span class="visuellement-cache"> : Le fournil (nouvel onglet)</span></a>
+        </li></ul>
+      </div><div class="semaine-jour" id="semaine-jour-6" data-jour="6" data-nom="Samedi" data-lieux="porterie">
+        <h3 class="jour-titre">Samedi</h3>
+        <ul class="rdv-liste"><li class="rdv">
+          <span class="rdv-moment">le matin</span>
+          <span class="rdv-lieu"><strong>Marché de Saint-Joseph-de-Porterie</strong><span>place des Tonneliers, Nantes, Saint-Joseph-de-Porterie</span></span>
+          <a class="rdv-commande" href="https://app.cagette.net/group/19341" target="_blank" rel="noopener">Commander pour ce lieu<span class="visuellement-cache"> : Marché de Saint-Joseph-de-Porterie (nouvel onglet)</span></a>
+        </li></ul>
+      </div><div class="semaine-jour" id="semaine-jour-0" data-jour="0" data-nom="Dimanche" data-lieux="">
+        <h3 class="jour-titre">Dimanche</h3>
+        <p class="rdv-aucun">Pas de vente ce jour-là : le fournil prépare la suite.</p>
+      </div>
+    </div>
   </div>
 </section>
 <section class="fournil-horaires" id="fournil">
@@ -361,7 +386,7 @@ var tx=el.querySelector('[data-statut-texte]');if(tx&&s)tx.textContent=s;el.clas
 </footer>
 <div data-barre-fixe>
   <a class="bouton bouton--contour" href="tel:+33240776532">Appeler</a>
-  <a class="bouton" href="/marches#commander" data-libelle="Marchés et commande">Commander</a>
+  <a class="bouton" href="/marches#commander" data-libelle="Marchés et commande" data-ouvre-commande>Commander</a>
 </div>
 </body>
 </html>
